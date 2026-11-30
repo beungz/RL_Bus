@@ -1,0 +1,85 @@
+{
+ "B_E": 99.15,
+ "B_L": 267.04,
+ "delta_asc_ev": {
+  "res": 2.518,
+  "thai": 1.851,
+  "for": 6.831
+ },
+ "delta_asc_lrt": {
+  "res": 6.783,
+  "thai": 4.986,
+  "for": 18.399
+ },
+ "note": "B_E, B_L: scale on each group's |b_time|; delta_asc = shift of the bus constant (utility) per group",
+ "targets": {
+  "otp_ev_plus_lrt_15_baht": {
+   "riders_day": 133235,
+   "fare": 30.0
+  },
+  "lrt_gain": {
+   "riders_gain_day": 75651,
+   "fare": 15.0
+  },
+  "otp_cases": {
+   "case3": {
+    "riders_day": 133235,
+    "fare": 30.0
+   },
+   "case4": {
+    "riders_day": 153594,
+    "fare": 0.0
+   }
+  }
+ },
+ "history": [
+  {
+   "round": 0,
+   "B_E": 99.15,
+   "B_L": 267.04,
+   "lrt_gain": 75651,
+   "otp_lrt_riders": 133234
+  },
+  {
+   "round": 1,
+   "B_E": 99.15,
+   "B_L": 267.04,
+   "lrt_gain": 75651,
+   "otp_lrt_riders": 133234
+  },
+  {
+   "round": 2,
+   "B_E": 99.15,
+   "B_L": 267.04,
+   "lrt_gain": 75651,
+   "otp_lrt_riders": 133234
+  },
+  {
+   "round": 3,
+   "B_E": 99.15,
+   "B_L": 267.04,
+   "lrt_gain": 75651,
+   "otp_lrt_riders": 133234
+  }
+ ],
+ "otp_riders_by_fare": {
+  "15": 219167,
+  "30": 133234
+ },
+ "asc_calibrated": {
+  "res_car": -7.543780488751153,
+  "res_moto": -2.442952912055154,
+  "res_none": -12.605899264085586,
+  "tour_thai": -10.915916532264276,
+  "tour_for": -7.646541544551981,
+  "hub": -11.72254718552573
+ },
+ "asc_new": {
+  "res_car": -0.7609677598693176,
+  "res_moto": 4.3398598168266815,
+  "res_none": -5.823086535203751,
+  "tour_thai": -5.930282136664911,
+  "tour_for": 10.75250558221804,
+  "hub": 6.676499941244291
+ }
+}

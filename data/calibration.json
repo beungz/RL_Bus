@@ -1,0 +1,1423 @@
+{
+ "tourist_beta_grid": [
+  {
+   "beta": 0.12,
+   "log_error_sd": 0.7775
+  }
+ ],
+ "tourist_beta": 0.12,
+ "history": [
+  {
+   "round": 0,
+   "class_ratio_obs_over_model": {
+    "car": 1.2,
+    "van": 0.76,
+    "moto": 1.28,
+    "bus": 0.96,
+    "truck": 0.89
+   },
+   "log_error_sd": 0.798,
+   "mean_vehicle_trip_km": 10.69,
+   "res_time_scale": 5.153,
+   "fit": {
+    "DOH": {
+     "n": 23,
+     "r2": -0.41,
+     "rmse_pct": 78.9,
+     "sum_model_over_obs": 0.97,
+     "geh_under_5": 0.17,
+     "geh_under_10": 0.3
+    },
+    "DRR": {
+     "n": 19,
+     "r2": -0.21,
+     "rmse_pct": 124.1,
+     "sum_model_over_obs": 0.53,
+     "geh_under_5": 0.21,
+     "geh_under_10": 0.26
+    },
+    "Mahidol_peak_pcu": {
+     "n": 9,
+     "r2": -0.62,
+     "rmse_pct": 57.1,
+     "sum_model_over_obs": 0.56,
+     "geh_under_5": 0.11,
+     "geh_under_10": 0.22
+    }
+   },
+   "summary": {
+    "pcu_trips_peak_hour": 43263,
+    "pcu_km_peak": 462940,
+    "pcu_hours_peak": 11223,
+    "pcu_hours_delay_peak": 1058,
+    "links_vc_over_0.9": 86,
+    "km_vc_over_0.9": 25.5,
+    "max_vc": 2.06,
+    "person_trips_per_day": {
+     "res_car": 473853,
+     "res_moto": 751739,
+     "res_none": 64505,
+     "tour_for": 298219,
+     "tour_thai": 33873,
+     "hub": 149928
+    },
+    "vehicle_trips_per_day": {
+     "car": 205349,
+     "moto": 267114,
+     "taxi": 65444,
+     "van": 95577,
+     "transit": 5596
+    },
+    "mean_trip_min": {
+     "res_car": 11.2,
+     "res_moto": 11.2,
+     "res_none": 11.2,
+     "tour_for": 19.9,
+     "tour_thai": 19.9,
+     "hub": 38.1
+    },
+    "fw": {
+     "iterations": 7,
+     "relative_gap": 0.0007086460833637939
+    }
+   }
+  },
+  {
+   "round": 1,
+   "class_ratio_obs_over_model": {
+    "car": 1.05,
+    "van": 0.97,
+    "moto": 1.05,
+    "bus": 1.02,
+    "truck": 0.85
+   },
+   "log_error_sd": 0.807,
+   "mean_vehicle_trip_km": 10.06,
+   "res_time_scale": 5.383,
+   "fit": {
+    "DOH": {
+     "n": 23,
+     "r2": -0.5,
+     "rmse_pct": 81.4,
+     "sum_model_over_obs": 1.04,
+     "geh_under_5": 0.04,
+     "geh_under_10": 0.26
+    },
+    "DRR": {
+     "n": 19,
+     "r2": -0.18,
+     "rmse_pct": 122.6,
+     "sum_model_over_obs": 0.58,
+     "geh_under_5": 0.21,
+     "geh_under_10": 0.26
+    },
+    "Mahidol_peak_pcu": {
+     "n": 9,
+     "r2": -0.5,
+     "rmse_pct": 55.0,
+     "sum_model_over_obs": 0.59,
+     "geh_under_5": 0.11,
+     "geh_under_10": 0.22
+    }
+   },
+   "summary": {
+    "pcu_trips_peak_hour": 47907,
+    "pcu_km_peak": 480271,
+    "pcu_hours_peak": 11768,
+    "pcu_hours_delay_peak": 1168,
+    "links_vc_over_0.9": 105,
+    "km_vc_over_0.9": 33.3,
+    "max_vc": 2.27,
+    "person_trips_per_day": {
+     "res_car": 473853,
+     "res_moto": 751739,
+     "res_none": 64505,
+     "tour_for": 298219,
+     "tour_thai": 33873,
+     "hub": 149928
+    },
+    "vehicle_trips_per_day": {
+     "car": 244944,
+     "moto": 339988,
+     "taxi": 78249,
+     "van": 72966,
+     "transit": 5342
+    },
+    "mean_trip_min": {
+     "res_car": 11.2,
+     "res_moto": 11.2,
+     "res_none": 11.2,
+     "tour_for": 19.9,
+     "tour_thai": 19.9,
+     "hub": 38.3
+    },
+    "fw": {
+     "iterations": 10,
+     "relative_gap": 0.0009196165019754912
+    }
+   }
+  },
+  {
+   "round": 2,
+   "class_ratio_obs_over_model": {
+    "car": 1.01,
+    "van": 1.08,
+    "moto": 0.94,
+    "bus": 0.99,
+    "truck": 0.85
+   },
+   "log_error_sd": 0.791,
+   "mean_vehicle_trip_km": 10.08,
+   "res_time_scale": 4.685,
+   "fit": {
+    "DOH": {
+     "n": 23,
+     "r2": -0.55,
+     "rmse_pct": 82.8,
+     "sum_model_over_obs": 1.09,
+     "geh_under_5": 0.04,
+     "geh_under_10": 0.22
+    },
+    "DRR": {
+     "n": 19,
+     "r2": -0.17,
+     "rmse_pct": 122.1,
+     "sum_model_over_obs": 0.65,
+     "geh_under_5": 0.21,
+     "geh_under_10": 0.32
+    },
+    "Mahidol_peak_pcu": {
+     "n": 9,
+     "r2": -0.35,
+     "rmse_pct": 52.1,
+     "sum_model_over_obs": 0.62,
+     "geh_under_5": 0.11,
+     "geh_under_10": 0.22
+    }
+   },
+   "summary": {
+    "pcu_trips_peak_hour": 49886,
+    "pcu_km_peak": 500139,
+    "pcu_hours_peak": 12333,
+    "pcu_hours_delay_peak": 1270,
+    "links_vc_over_0.9": 130,
+    "km_vc_over_0.9": 42.3,
+    "max_vc": 2.36,
+    "person_trips_per_day": {
+     "res_car": 473853,
+     "res_moto": 751739,
+     "res_none": 64505,
+     "tour_for": 298219,
+     "tour_thai": 33873,
+     "hub": 149928
+    },
+    "vehicle_trips_per_day": {
+     "car": 259416,
+     "moto": 360284,
+     "taxi": 82304,
+     "van": 70585,
+     "transit": 5475
+    },
+    "mean_trip_min": {
+     "res_car": 11.7,
+     "res_moto": 11.7,
+     "res_none": 11.7,
+     "tour_for": 19.9,
+     "tour_thai": 19.9,
+     "hub": 38.5
+    },
+    "fw": {
+     "iterations": 9,
+     "relative_gap": 0.0008479264135425979
+    }
+   }
+  },
+  {
+   "round": 3,
+   "class_ratio_obs_over_model": {
+    "car": 0.92,
+    "van": 0.89,
+    "moto": 0.92,
+    "bus": 0.99,
+    "truck": 0.96
+   },
+   "log_error_sd": 0.781,
+   "mean_vehicle_trip_km": 10.38,
+   "res_time_scale": 4.097,
+   "fit": {
+    "DOH": {
+     "n": 23,
+     "r2": -0.58,
+     "rmse_pct": 83.7,
+     "sum_model_over_obs": 1.14,
+     "geh_under_5": 0.04,
+     "geh_under_10": 0.22
+    },
+    "DRR": {
+     "n": 19,
+     "r2": -0.2,
+     "rmse_pct": 123.7,
+     "sum_model_over_obs": 0.67,
+     "geh_under_5": 0.16,
+     "geh_under_10": 0.32
+    },
+    "Mahidol_peak_pcu": {
+     "n": 9,
+     "r2": -0.25,
+     "rmse_pct": 50.2,
+     "sum_model_over_obs": 0.65,
+     "geh_under_5": 0.11,
+     "geh_under_10": 0.11
+    }
+   },
+   "summary": {
+    "pcu_trips_peak_hour": 50254,
+    "pcu_km_peak": 514610,
+    "pcu_hours_peak": 12737,
+    "pcu_hours_delay_peak": 1342,
+    "links_vc_over_0.9": 132,
+    "km_vc_over_0.9": 44.9,
+    "max_vc": 2.38,
+    "person_trips_per_day": {
+     "res_car": 473853,
+     "res_moto": 751739,
+     "res_none": 64505,
+     "tour_for": 298219,
+     "tour_thai": 33873,
+     "hub": 149928
+    },
+    "vehicle_trips_per_day": {
+     "car": 263423,
+     "moto": 342392,
+     "taxi": 83045,
+     "van": 76396,
+     "transit": 5432
+    },
+    "mean_trip_min": {
+     "res_car": 12.1,
+     "res_moto": 12.1,
+     "res_none": 12.1,
+     "tour_for": 20.0,
+     "tour_thai": 20.0,
+     "hub": 38.6
+    },
+    "fw": {
+     "iterations": 11,
+     "relative_gap": 0.0008642251546355966
+    }
+   }
+  },
+  {
+   "round": 4,
+   "class_ratio_obs_over_model": {
+    "car": 0.97,
+    "van": 0.99,
+    "moto": 0.97,
+    "bus": 0.99,
+    "truck": 0.98
+   },
+   "log_error_sd": 0.777,
+   "mean_vehicle_trip_km": 10.54,
+   "res_time_scale": 3.922,
+   "fit": {
+    "DOH": {
+     "n": 23,
+     "r2": -0.43,
+     "rmse_pct": 79.4,
+     "sum_model_over_obs": 1.07,
+     "geh_under_5": 0.09,
+     "geh_under_10": 0.26
+    },
+    "DRR": {
+     "n": 19,
+     "r2": -0.2,
+     "rmse_pct": 123.8,
+     "sum_model_over_obs": 0.61,
+     "geh_under_5": 0.21,
+     "geh_under_10": 0.26
+    },
+    "Mahidol_peak_pcu": {
+     "n": 9,
+     "r2": -0.38,
+     "rmse_pct": 52.7,
+     "sum_model_over_obs": 0.61,
+     "geh_under_5": 0.11,
+     "geh_under_10": 0.22
+    }
+   },
+   "summary": {
+    "pcu_trips_peak_hour": 46399,
+    "pcu_km_peak": 483785,
+    "pcu_hours_peak": 11823,
+    "pcu_hours_delay_peak": 1143,
+    "links_vc_over_0.9": 101,
+    "km_vc_over_0.9": 29.3,
+    "max_vc": 2.23,
+    "person_trips_per_day": {
+     "res_car": 473853,
+     "res_moto": 751739,
+     "res_none": 64505,
+     "tour_for": 298219,
+     "tour_thai": 33873,
+     "hub": 149928
+    },
+    "vehicle_trips_per_day": {
+     "car": 243024,
+     "moto": 315019,
+     "taxi": 76435,
+     "van": 68325,
+     "transit": 5398
+    },
+    "mean_trip_min": {
+     "res_car": 12.2,
+     "res_moto": 12.2,
+     "res_none": 12.2,
+     "tour_for": 19.9,
+     "tour_thai": 19.9,
+     "hub": 38.2
+    },
+    "fw": {
+     "iterations": 9,
+     "relative_gap": 0.0009929515122528423
+    }
+   }
+  }
+ ],
+ "checks": {
+  "mean_vehicle_trip_km": 10.54,
+  "OTP_FY2566_mean_trip_km": 10.54,
+  "pcu_trips_per_day": 533327,
+  "OTP_FY2566_pcu_trips_per_day": 422277,
+  "vehicle_km_per_day": 7786505,
+  "OTP_FY2566_vehicle_km_per_day": 4449635,
+  "town_internal_vehicle_trip_km": 2.38,
+  "town_internal_vehicle_trips_per_day": 23817,
+  "Mahidol_town_trip_km": 2.13,
+  "Mahidol_town_trips_per_day": 51000,
+  "zones_in_municipality": 15,
+  "speeds": [
+   {
+    "route": "402 Heroines Monument - Bang Khu junction",
+    "OTP_km": 4.2,
+    "model_km": 5.23,
+    "OTP_floating_car_kmh": 45.0,
+    "model_peak_kmh": 43.8,
+    "model_free_flow_kmh": 45.0
+   },
+   {
+    "route": "4026 airport road",
+    "OTP_km": 4.1,
+    "model_km": 4.12,
+    "OTP_floating_car_kmh": 61.5,
+    "model_peak_kmh": 50.4,
+    "model_free_flow_kmh": 51.4
+   },
+   {
+    "route": "Chao Fa / Suan Luang, King Power - Phramahachanok Bridge",
+    "OTP_km": 3.3,
+    "model_km": 3.66,
+    "OTP_floating_car_kmh": 32.5,
+    "model_peak_kmh": 33.6,
+    "model_free_flow_kmh": 33.6
+   }
+  ]
+ },
+ "points": [
+  {
+   "id": "DOH 402 km 11.206",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 34114,
+   "model_pcu_peak": 2938,
+   "model": {
+    "car": 24394,
+    "van": 530,
+    "moto": 6145,
+    "bus": 40,
+    "truck": 3005
+   },
+   "obs_total": 30152.0,
+   "obs": {
+    "car": 16676.0,
+    "van": 5444.0,
+    "bus": 211.0,
+    "truck": 2806.0,
+    "moto": 5015.0
+   },
+   "geh": 6.5
+  },
+  {
+   "id": "DOH 402 km 44.656",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 15792,
+   "model_pcu_peak": 1116,
+   "model": {
+    "car": 8605,
+    "van": 1558,
+    "moto": 5135,
+    "bus": 86,
+    "truck": 409
+   },
+   "obs_total": 51020.0,
+   "obs": {
+    "car": 35619.0,
+    "van": 1519.0,
+    "bus": 711.0,
+    "truck": 960.0,
+    "moto": 12211.0
+   },
+   "geh": 56.8
+  },
+  {
+   "id": "DOH 4020 km 1.112",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 21574,
+   "model_pcu_peak": 1438,
+   "model": {
+    "car": 9911,
+    "van": 2596,
+    "moto": 8801,
+    "bus": 207,
+    "truck": 59
+   },
+   "obs_total": 34477.0,
+   "obs": {
+    "car": 21426.0,
+    "van": 1779.0,
+    "bus": 897.0,
+    "truck": 724.0,
+    "moto": 9651.0
+   },
+   "geh": 22.7
+  },
+  {
+   "id": "DOH 4021 km 0.651",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 27566,
+   "model_pcu_peak": 1824,
+   "model": {
+    "car": 13003,
+    "van": 3614,
+    "moto": 10570,
+    "bus": 271,
+    "truck": 108
+   },
+   "obs_total": 30174.0,
+   "obs": {
+    "car": 13732.0,
+    "van": 5648.0,
+    "bus": 195.0,
+    "truck": 152.0,
+    "moto": 10447.0
+   },
+   "geh": 4.5
+  },
+  {
+   "id": "DOH 4022 km 0.2",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 2089,
+   "model_pcu_peak": 123,
+   "model": {
+    "car": 904,
+    "van": 105,
+    "moto": 1067,
+    "bus": 9,
+    "truck": 4
+   },
+   "obs_total": 9526.0,
+   "obs": {
+    "car": 6308.0,
+    "van": 359.0,
+    "bus": 65.0,
+    "truck": 48.0,
+    "moto": 2746.0
+   },
+   "geh": 28.8
+  },
+  {
+   "id": "DOH 4023 km 2.45",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 13201,
+   "model_pcu_peak": 846,
+   "model": {
+    "car": 6251,
+    "van": 1388,
+    "moto": 5383,
+    "bus": 102,
+    "truck": 77
+   },
+   "obs_total": 9618.0,
+   "obs": {
+    "car": 4476.0,
+    "van": 2471.0,
+    "bus": 118.0,
+    "truck": 117.0,
+    "moto": 2436.0
+   },
+   "geh": 9.9
+  },
+  {
+   "id": "DOH 4023 km 6.8",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 3943,
+   "model_pcu_peak": 276,
+   "model": {
+    "car": 1984,
+    "van": 665,
+    "moto": 1229,
+    "bus": 44,
+    "truck": 21
+   },
+   "obs_total": 10906.0,
+   "obs": {
+    "car": 5185.0,
+    "van": 2877.0,
+    "bus": 106.0,
+    "truck": 102.0,
+    "moto": 2636.0
+   },
+   "geh": 23.8
+  },
+  {
+   "id": "DOH 4024 km 2.0",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 48762,
+   "model_pcu_peak": 3420,
+   "model": {
+    "car": 27910,
+    "van": 6740,
+    "moto": 12352,
+    "bus": 380,
+    "truck": 1381
+   },
+   "obs_total": 39606.0,
+   "obs": {
+    "car": 25107.0,
+    "van": 4741.0,
+    "bus": 553.0,
+    "truck": 814.0,
+    "moto": 8391.0
+   },
+   "geh": 12.8
+  },
+  {
+   "id": "DOH 4024 km 11.037",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 26417,
+   "model_pcu_peak": 1905,
+   "model": {
+    "car": 14516,
+    "van": 3608,
+    "moto": 7516,
+    "bus": 206,
+    "truck": 571
+   },
+   "obs_total": 59044.0,
+   "obs": {
+    "car": 40869.0,
+    "van": 1313.0,
+    "bus": 285.0,
+    "truck": 427.0,
+    "moto": 16150.0
+   },
+   "geh": 46.6
+  },
+  {
+   "id": "DOH 4024 km 19.559",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 28228,
+   "model_pcu_peak": 1891,
+   "model": {
+    "car": 13832,
+    "van": 3638,
+    "moto": 10313,
+    "bus": 244,
+    "truck": 201
+   },
+   "obs_total": 16447.0,
+   "obs": {
+    "car": 5459.0,
+    "van": 3303.0,
+    "bus": 151.0,
+    "truck": 95.0,
+    "moto": 7439.0
+   },
+   "geh": 23.2
+  },
+  {
+   "id": "DOH 4025 km 3.16",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 12824,
+   "model_pcu_peak": 818,
+   "model": {
+    "car": 5843,
+    "van": 1523,
+    "moto": 5299,
+    "bus": 123,
+    "truck": 36
+   },
+   "obs_total": 16760.0,
+   "obs": {
+    "car": 8825.0,
+    "van": 4053.0,
+    "bus": 130.0,
+    "truck": 110.0,
+    "moto": 3642.0
+   },
+   "geh": 9.5
+  },
+  {
+   "id": "DOH 4026 km 1.5",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 8555,
+   "model_pcu_peak": 1726,
+   "model": {
+    "car": 4125,
+    "van": 1109,
+    "moto": 3170,
+    "bus": 86,
+    "truck": 66
+   },
+   "obs_total": 19942.0,
+   "obs": {
+    "car": 12885.0,
+    "van": 2364.0,
+    "bus": 332.0,
+    "truck": 250.0,
+    "moto": 4111.0
+   },
+   "geh": 28.1
+  },
+  {
+   "id": "DOH 4027 km 0.5",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 8660,
+   "model_pcu_peak": 575,
+   "model": {
+    "car": 4305,
+    "van": 814,
+    "moto": 3367,
+    "bus": 58,
+    "truck": 117
+   },
+   "obs_total": 29508.0,
+   "obs": {
+    "car": 18818.0,
+    "van": 975.0,
+    "bus": 395.0,
+    "truck": 1022.0,
+    "moto": 8298.0
+   },
+   "geh": 44.5
+  },
+  {
+   "id": "DOH 4028 km 0.5",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 49067,
+   "model_pcu_peak": 3386,
+   "model": {
+    "car": 23378,
+    "van": 7439,
+    "moto": 17536,
+    "bus": 569,
+    "truck": 145
+   },
+   "obs_total": 15776.0,
+   "obs": {
+    "car": 6835.0,
+    "van": 3456.0,
+    "bus": 105.0,
+    "truck": 71.0,
+    "moto": 5309.0
+   },
+   "geh": 54.5
+  },
+  {
+   "id": "DOH 4029 km 0.0",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 62612,
+   "model_pcu_peak": 4311,
+   "model": {
+    "car": 30225,
+    "van": 10541,
+    "moto": 20823,
+    "bus": 807,
+    "truck": 217
+   },
+   "obs_total": 30623.0,
+   "obs": {
+    "car": 13142.0,
+    "van": 5775.0,
+    "bus": 224.0,
+    "truck": 77.0,
+    "moto": 11405.0
+   },
+   "geh": 43.7
+  },
+  {
+   "id": "DOH 4030 km 1.0",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 18747,
+   "model_pcu_peak": 1179,
+   "model": {
+    "car": 10714,
+    "van": 2601,
+    "moto": 4850,
+    "bus": 137,
+    "truck": 446
+   },
+   "obs_total": 12123.0,
+   "obs": {
+    "car": 5244.0,
+    "van": 1960.0,
+    "bus": 146.0,
+    "truck": 88.0,
+    "moto": 4685.0
+   },
+   "geh": 15.7
+  },
+  {
+   "id": "DOH 4030 km 13.95",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 31540,
+   "model_pcu_peak": 2324,
+   "model": {
+    "car": 16712,
+    "van": 6251,
+    "moto": 7963,
+    "bus": 391,
+    "truck": 223
+   },
+   "obs_total": 10035.0,
+   "obs": {
+    "car": 4663.0,
+    "van": 1397.0,
+    "bus": 130.0,
+    "truck": 82.0,
+    "moto": 3763.0
+   },
+   "geh": 44.0
+  },
+  {
+   "id": "DOH 4030 km 17.05",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 28217,
+   "model_pcu_peak": 2144,
+   "model": {
+    "car": 15131,
+    "van": 6444,
+    "moto": 6035,
+    "bus": 418,
+    "truck": 189
+   },
+   "obs_total": 10386.0,
+   "obs": {
+    "car": 4820.0,
+    "van": 1454.0,
+    "bus": 174.0,
+    "truck": 102.0,
+    "moto": 3836.0
+   },
+   "geh": 37.9
+  },
+  {
+   "id": "DOH 4030 km 24.14",
+   "source": "DOH",
+   "located": "by km post",
+   "model_total": 30449,
+   "model_pcu_peak": 2286,
+   "model": {
+    "car": 15338,
+    "van": 7231,
+    "moto": 7231,
+    "bus": 552,
+    "truck": 97
+   },
+   "obs_total": 22442.0,
+   "obs": {
+    "car": 9953.0,
+    "van": 5957.0,
+    "bus": 149.0,
+    "truck": 98.0,
+    "moto": 6285.0
+   },
+   "geh": 14.5
+  },
+  {
+   "id": "DOH 4031 km 1.2",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 24134,
+   "model_pcu_peak": 1078,
+   "model": {
+    "car": 13946,
+    "van": 5244,
+    "moto": 4518,
+    "bus": 219,
+    "truck": 206
+   },
+   "obs_total": 13133.0,
+   "obs": {
+    "car": 7177.0,
+    "van": 1964.0,
+    "bus": 287.0,
+    "truck": 311.0,
+    "moto": 3394.0
+   },
+   "geh": 23.8
+  },
+  {
+   "id": "DOH 4031 km 10.722",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 10600,
+   "model_pcu_peak": 247,
+   "model": {
+    "car": 6007,
+    "van": 2673,
+    "moto": 1728,
+    "bus": 131,
+    "truck": 61
+   },
+   "obs_total": 9312.0,
+   "obs": {
+    "car": 4954.0,
+    "van": 1932.0,
+    "bus": 63.0,
+    "truck": 188.0,
+    "moto": 2175.0
+   },
+   "geh": 3.8
+  },
+  {
+   "id": "DOH 4302 km 2.0",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 17932,
+   "model_pcu_peak": 1529,
+   "model": {
+    "car": 12606,
+    "van": 423,
+    "moto": 3363,
+    "bus": 35,
+    "truck": 1506
+   },
+   "obs_total": 8788.0,
+   "obs": {
+    "car": 5507.0,
+    "van": 947.0,
+    "bus": 653.0,
+    "truck": 855.0,
+    "moto": 826.0
+   },
+   "geh": 23.3
+  },
+  {
+   "id": "DOH 4353 km 0.6",
+   "source": "DOH",
+   "located": "km post along OSM route (RL_Bus)",
+   "model_total": 950,
+   "model_pcu_peak": 65,
+   "model": {
+    "car": 469,
+    "van": 151,
+    "moto": 318,
+    "bus": 9,
+    "truck": 3
+   },
+   "obs_total": 2130.0,
+   "obs": {
+    "car": 560.0,
+    "van": 76.0,
+    "bus": 23.0,
+    "truck": 18.0,
+    "moto": 1453.0
+   },
+   "geh": 8.9
+  },
+  {
+   "id": "DRR ภก.3001 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 601,
+   "model_pcu_peak": 36,
+   "model": {
+    "car": 285,
+    "van": 20,
+    "moto": 286,
+    "bus": 1,
+    "truck": 8
+   },
+   "obs_total": 4138.0,
+   "obs": null,
+   "geh": 21.4
+  },
+  {
+   "id": "DRR ภก.3015 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 5298,
+   "model_pcu_peak": 327,
+   "model": {
+    "car": 2464,
+    "van": 427,
+    "moto": 2360,
+    "bus": 28,
+    "truck": 19
+   },
+   "obs_total": 17379.0,
+   "obs": null,
+   "geh": 33.5
+  },
+  {
+   "id": "DRR ภก.3029 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 0,
+   "model_pcu_peak": 0,
+   "model": {
+    "car": 0,
+    "van": 0,
+    "moto": 0,
+    "bus": 0,
+    "truck": 0
+   },
+   "obs_total": 1175.0,
+   "obs": null,
+   "geh": 14.3
+  },
+  {
+   "id": "DRR ภก.3030 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 8,
+   "model_pcu_peak": 0,
+   "model": {
+    "car": 3,
+    "van": 0,
+    "moto": 5,
+    "bus": 0,
+    "truck": 0
+   },
+   "obs_total": 1993.0,
+   "obs": null,
+   "geh": 18.5
+  },
+  {
+   "id": "DRR ภก.3032 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 649,
+   "model_pcu_peak": 41,
+   "model": {
+    "car": 307,
+    "van": 31,
+    "moto": 301,
+    "bus": 2,
+    "truck": 8
+   },
+   "obs_total": 4755.0,
+   "obs": null,
+   "geh": 23.3
+  },
+  {
+   "id": "DRR ภก.3033 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 2579,
+   "model_pcu_peak": 172,
+   "model": {
+    "car": 1265,
+    "van": 281,
+    "moto": 977,
+    "bus": 23,
+    "truck": 32
+   },
+   "obs_total": 2185.0,
+   "obs": null,
+   "geh": 2.4
+  },
+  {
+   "id": "DRR ภก.3034 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 107,
+   "model_pcu_peak": 7,
+   "model": {
+    "car": 53,
+    "van": 7,
+    "moto": 44,
+    "bus": 1,
+    "truck": 2
+   },
+   "obs_total": 862.0,
+   "obs": null,
+   "geh": 10.1
+  },
+  {
+   "id": "DRR ภก.4003 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 3382,
+   "model_pcu_peak": 240,
+   "model": {
+    "car": 1773,
+    "van": 571,
+    "moto": 993,
+    "bus": 29,
+    "truck": 17
+   },
+   "obs_total": 4022.0,
+   "obs": null,
+   "geh": 3.1
+  },
+  {
+   "id": "DRR ภก.4005 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 27,
+   "model_pcu_peak": 2,
+   "model": {
+    "car": 16,
+    "van": 5,
+    "moto": 5,
+    "bus": 0,
+    "truck": 0
+   },
+   "obs_total": 1912.0,
+   "obs": null,
+   "geh": 17.9
+  },
+  {
+   "id": "DRR ภก.4007 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 3998,
+   "model_pcu_peak": 286,
+   "model": {
+    "car": 2067,
+    "van": 729,
+    "moto": 1135,
+    "bus": 44,
+    "truck": 23
+   },
+   "obs_total": 4547.0,
+   "obs": null,
+   "geh": 2.5
+  },
+  {
+   "id": "DRR ภก.4009 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 6694,
+   "model_pcu_peak": 442,
+   "model": {
+    "car": 3270,
+    "van": 775,
+    "moto": 2548,
+    "bus": 51,
+    "truck": 51
+   },
+   "obs_total": 21875.0,
+   "obs": null,
+   "geh": 37.5
+  },
+  {
+   "id": "DRR ภก.4010 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 5826,
+   "model_pcu_peak": 417,
+   "model": {
+    "car": 2636,
+    "van": 630,
+    "moto": 2464,
+    "bus": 56,
+    "truck": 40
+   },
+   "obs_total": 11624.0,
+   "obs": null,
+   "geh": 18.3
+  },
+  {
+   "id": "DRR ภก.4018 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 6297,
+   "model_pcu_peak": 407,
+   "model": {
+    "car": 2861,
+    "van": 865,
+    "moto": 2485,
+    "bus": 77,
+    "truck": 9
+   },
+   "obs_total": 9544.0,
+   "obs": null,
+   "geh": 10.8
+  },
+  {
+   "id": "DRR ภก.4023 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 0,
+   "model_pcu_peak": 0,
+   "model": {
+    "car": 0,
+    "van": 0,
+    "moto": 0,
+    "bus": 0,
+    "truck": 0
+   },
+   "obs_total": 311.0,
+   "obs": null,
+   "geh": 7.4
+  },
+  {
+   "id": "DRR ภก.4024 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 385,
+   "model_pcu_peak": 22,
+   "model": {
+    "car": 164,
+    "van": 10,
+    "moto": 211,
+    "bus": 1,
+    "truck": 0
+   },
+   "obs_total": 2701.0,
+   "obs": null,
+   "geh": 17.4
+  },
+  {
+   "id": "DRR ภก.4027 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 4201,
+   "model_pcu_peak": 290,
+   "model": {
+    "car": 2052,
+    "van": 720,
+    "moto": 1365,
+    "bus": 53,
+    "truck": 12
+   },
+   "obs_total": 3487.0,
+   "obs": null,
+   "geh": 3.4
+  },
+  {
+   "id": "DRR ภก.4031 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 0,
+   "model_pcu_peak": 0,
+   "model": {
+    "car": 0,
+    "van": 0,
+    "moto": 0,
+    "bus": 0,
+    "truck": 0
+   },
+   "obs_total": 916.0,
+   "obs": null,
+   "geh": 12.6
+  },
+  {
+   "id": "DRR ภก.4038 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 121,
+   "model_pcu_peak": 7,
+   "model": {
+    "car": 53,
+    "van": 8,
+    "moto": 59,
+    "bus": 1,
+    "truck": 0
+   },
+   "obs_total": 1492.0,
+   "obs": null,
+   "geh": 14.2
+  },
+  {
+   "id": "DRR ภก.4055 km None",
+   "source": "DRR",
+   "located": "road midpoint",
+   "model_total": 18944,
+   "model_pcu_peak": 1328,
+   "model": {
+    "car": 9315,
+    "van": 3739,
+    "moto": 5545,
+    "bus": 284,
+    "truck": 62
+   },
+   "obs_total": 1958.0,
+   "obs": null,
+   "geh": 49.0
+  },
+  {
+   "id": "MB01",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 25892,
+   "model_pcu_peak": 1692,
+   "model": {
+    "car": 12196,
+    "van": 3577,
+    "moto": 9772,
+    "bus": 269,
+    "truck": 77
+   },
+   "obs_pcu_peak": 2268,
+   "geh": 12.9
+  },
+  {
+   "id": "MB02",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 14114,
+   "model_pcu_peak": 1014,
+   "model": {
+    "car": 7836,
+    "van": 1545,
+    "moto": 4264,
+    "bus": 84,
+    "truck": 385
+   },
+   "obs_pcu_peak": 2921,
+   "geh": 43.0
+  },
+  {
+   "id": "MB08",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 5101,
+   "model_pcu_peak": 319,
+   "model": {
+    "car": 2236,
+    "van": 367,
+    "moto": 2462,
+    "bus": 32,
+    "truck": 4
+   },
+   "obs_pcu_peak": 842,
+   "geh": 21.7
+  },
+  {
+   "id": "MB10",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 5399,
+   "model_pcu_peak": 358,
+   "model": {
+    "car": 2562,
+    "van": 840,
+    "moto": 1922,
+    "bus": 62,
+    "truck": 15
+   },
+   "obs_pcu_peak": 1121,
+   "geh": 28.0
+  },
+  {
+   "id": "MB11",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 9803,
+   "model_pcu_peak": 648,
+   "model": {
+    "car": 4661,
+    "van": 1283,
+    "moto": 3708,
+    "bus": 96,
+    "truck": 56
+   },
+   "obs_pcu_peak": 705,
+   "geh": 2.2
+  },
+  {
+   "id": "MB12",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 20640,
+   "model_pcu_peak": 1312,
+   "model": {
+    "car": 9362,
+    "van": 2366,
+    "moto": 8683,
+    "bus": 191,
+    "truck": 37
+   },
+   "obs_pcu_peak": 1007,
+   "geh": 8.9
+  },
+  {
+   "id": "MB13",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 16828,
+   "model_pcu_peak": 1184,
+   "model": {
+    "car": 9130,
+    "van": 1630,
+    "moto": 5550,
+    "bus": 92,
+    "truck": 427
+   },
+   "obs_pcu_peak": 2229,
+   "geh": 25.3
+  },
+  {
+   "id": "MB14",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 14318,
+   "model_pcu_peak": 992,
+   "model": {
+    "car": 6789,
+    "van": 2590,
+    "moto": 4710,
+    "bus": 207,
+    "truck": 23
+   },
+   "obs_pcu_peak": 1477,
+   "geh": 13.8
+  },
+  {
+   "id": "MB16",
+   "source": "Mahidol 2017",
+   "located": "approximate (landmark)",
+   "model_total": 22207,
+   "model_pcu_peak": 1487,
+   "model": {
+    "car": 10634,
+    "van": 2923,
+    "moto": 8298,
+    "bus": 216,
+    "truck": 136
+   },
+   "obs_pcu_peak": 2158,
+   "geh": 15.7
+  }
+ ]
+}

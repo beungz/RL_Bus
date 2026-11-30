@@ -1,0 +1,206 @@
+{
+ "observed_kmh": [
+  45.0,
+  61.5,
+  32.5
+ ],
+ "routes": [
+  "402 Heroines Monument - Bang Khu junction",
+  "4026 airport road",
+  "Chao Fa / Suan Luang, King Power - Phramahachanok Bridge"
+ ],
+ "grid": [
+  {
+   "town_speed": 0.55,
+   "town_cap": 0.6,
+   "error": 0.1162,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    35.2,
+    50.3,
+    28.7
+   ],
+   "delay_pcu_h": 1404
+  },
+  {
+   "town_speed": 0.55,
+   "town_cap": 0.75,
+   "error": 0.0855,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    37.7,
+    50.2,
+    29.0
+   ],
+   "delay_pcu_h": 1117
+  },
+  {
+   "town_speed": 0.55,
+   "town_cap": 0.9,
+   "error": 0.0715,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    38.9,
+    50.5,
+    29.2
+   ],
+   "delay_pcu_h": 965
+  },
+  {
+   "town_speed": 0.65,
+   "town_cap": 0.6,
+   "error": 0.065,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    38.3,
+    50.5,
+    32.9
+   ],
+   "delay_pcu_h": 1478
+  },
+  {
+   "town_speed": 0.65,
+   "town_cap": 0.75,
+   "error": 0.0445,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    41.3,
+    50.8,
+    33.3
+   ],
+   "delay_pcu_h": 1187
+  },
+  {
+   "town_speed": 0.65,
+   "town_cap": 0.9,
+   "error": 0.0422,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    42.5,
+    50.6,
+    33.5
+   ],
+   "delay_pcu_h": 992
+  },
+  {
+   "town_speed": 0.75,
+   "town_cap": 0.6,
+   "error": 0.0622,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    41.0,
+    50.6,
+    36.8
+   ],
+   "delay_pcu_h": 1540
+  },
+  {
+   "town_speed": 0.75,
+   "town_cap": 0.75,
+   "error": 0.0529,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    44.2,
+    51.1,
+    37.2
+   ],
+   "delay_pcu_h": 1238
+  },
+  {
+   "town_speed": 0.75,
+   "town_cap": 0.9,
+   "error": 0.0653,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    45.8,
+    49.8,
+    37.5
+   ],
+   "delay_pcu_h": 1065
+  },
+  {
+   "town_speed": 0.85,
+   "town_cap": 0.6,
+   "error": 0.0839,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    43.3,
+    51.0,
+    40.4
+   ],
+   "delay_pcu_h": 1600
+  },
+  {
+   "town_speed": 0.85,
+   "town_cap": 0.75,
+   "error": 0.0869,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    47.0,
+    51.4,
+    40.9
+   ],
+   "delay_pcu_h": 1280
+  },
+  {
+   "town_speed": 0.85,
+   "town_cap": 0.9,
+   "error": 0.1003,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    48.5,
+    50.7,
+    41.3
+   ],
+   "delay_pcu_h": 1109
+  },
+  {
+   "town_speed": 1.0,
+   "town_cap": 0.6,
+   "error": 0.1506,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    46.3,
+    51.2,
+    45.7
+   ],
+   "delay_pcu_h": 1668
+  },
+  {
+   "town_speed": 1.0,
+   "town_cap": 0.75,
+   "error": 0.1708,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    50.4,
+    50.9,
+    46.1
+   ],
+   "delay_pcu_h": 1350
+  },
+  {
+   "town_speed": 1.0,
+   "town_cap": 0.9,
+   "error": 0.1842,
+   "dense_links": 1933,
+   "speeds_kmh": [
+    52.1,
+    51.3,
+    46.6
+   ],
+   "delay_pcu_h": 1159
+  }
+ ],
+ "best": {
+  "town_speed": 0.65,
+  "town_cap": 0.9,
+  "error": 0.0422,
+  "dense_links": 1933,
+  "speeds_kmh": [
+   42.5,
+   50.6,
+   33.5
+  ],
+  "delay_pcu_h": 992
+ }
+}

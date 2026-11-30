@@ -1,0 +1,165 @@
+{
+ "params": {
+  "peak": 0.087,
+  "res_trips_per_day": 1288808,
+  "res_purpose": {
+   "HBW": 0.371,
+   "HBE": 0.023,
+   "HBO": 0.485,
+   "NHB": 0.122
+  },
+  "res_impedance": {
+   "HBW": [
+    -0.8137,
+    -0.0507
+   ],
+   "HBE": [
+    -0.682,
+    -0.0449
+   ],
+   "HBO": [
+    -0.983,
+    -0.0443
+   ],
+   "NHB": [
+    -0.9456,
+    -0.0395
+   ]
+  },
+  "res_time_scale": 3.9223660721546576,
+  "res_split": {
+   "res_car": 0.3673,
+   "res_moto": 0.5827,
+   "res_none": 0.05
+  },
+  "tour_split": {
+   "tour_for": 0.898,
+   "tour_thai": 0.102
+  },
+  "beta": {
+   "tour_for": 0.12,
+   "tour_thai": 0.12
+  },
+  "modes": {
+   "res_car": {
+    "car": 0.983,
+    "moto": 0.015,
+    "transit": 0.002
+   },
+   "res_moto": {
+    "moto": 0.993,
+    "car": 0.005,
+    "transit": 0.002
+   },
+   "res_none": {
+    "moto": 0.62,
+    "car": 0.3,
+    "taxi": 0.05,
+    "transit": 0.03
+   },
+   "tour_for": {
+    "taxi": 0.25,
+    "car": 0.109,
+    "moto": 0.109,
+    "transit": 0.188,
+    "van": 0.344
+   },
+   "tour_thai": {
+    "taxi": 0.25,
+    "car": 0.453,
+    "moto": 0.109,
+    "transit": 0.188
+   },
+   "hub": {
+    "taxi": 0.45,
+    "van": 0.3,
+    "car": 0.12,
+    "transit": 0.08,
+    "moto": 0.05
+   }
+  },
+  "hub_split": {
+   "tourist": 0.8,
+   "resident": 0.2
+  },
+  "hub_decay_km": 30.0,
+  "occ": {
+   "car": 1.5,
+   "moto": 1.2,
+   "taxi": 1.8,
+   "van": 5.2,
+   "transit": 9.6
+  },
+  "deadhead": {
+   "car": 1.0,
+   "moto": 1.15,
+   "taxi": 1.3,
+   "van": 1.3,
+   "transit": 1.0
+  },
+  "pcu": {
+   "car": 1.0,
+   "moto": 0.333,
+   "taxi": 1.0,
+   "van": 1.0,
+   "transit": 1.5,
+   "hired": 1.0,
+   "truck": 2.354,
+   "external": 1.024
+  },
+  "walk_km": {
+   "res": 0.4,
+   "tour": 0.8
+  },
+  "trucks_per_day": 30000,
+  "external_veh_per_day": 30152,
+  "demand_scale": 1.0,
+  "dense_te_km2": 10000,
+  "town_speed": 0.65,
+  "town_cap": 0.9,
+  "veh_scale": {
+   "car": 0.7232717729522367,
+   "taxi": 0.7232717729522367,
+   "van": 1.9665282520971905,
+   "moto": 0.43343312738664214,
+   "transit": 0.7076285375406854
+  },
+  "truck_scale": 0.025319380887066603
+ },
+ "summary": {
+  "pcu_trips_peak_hour": 46476,
+  "pcu_km_peak": 441253,
+  "pcu_hours_peak": 10686,
+  "pcu_hours_delay_peak": 992,
+  "links_vc_over_0.9": 69,
+  "km_vc_over_0.9": 15.2,
+  "max_vc": 1.83,
+  "person_trips_per_day": {
+   "res_car": 500137,
+   "res_moto": 793439,
+   "res_none": 68083,
+   "tour_for": 273490,
+   "tour_thai": 31065,
+   "hub": 137951
+  },
+  "vehicle_trips_per_day": {
+   "car": 253358,
+   "moto": 331612,
+   "taxi": 70132,
+   "van": 62396,
+   "transit": 4965
+  },
+  "mean_trip_min": {
+   "res_car": 11.6,
+   "res_moto": 11.6,
+   "res_none": 11.6,
+   "tour_for": 18.8,
+   "tour_thai": 18.8,
+   "hub": 33.7
+  },
+  "fw": {
+   "iterations": 4,
+   "relative_gap": 0.0009684607948332453
+  }
+ }
+}

@@ -1,0 +1,1132 @@
+{
+ "set": "existing",
+ "title": "Existing bus, pothong and songthaew routes (DLT, 2567)",
+ "source": "OTP FY2566 Phuket volume, Table 4.1-1 (19 DLT route licences: category 1 = city pothong, category 4 = provincial songthaew / bus; km, fare, trips, headway, fleet) and Figures 4.1-3 / 4.1-4 (route map); pothong routes also described in Siridhara and Wongchavalitkul (2018) s. 2.1.5. Alignments traced from route names and the map: approximate. Waypoints [name, lat, lon, road]; traced by sim/routes.py.",
+ "note": "headway_min = DLT frequency (lower value of a range where given; 30 or 60 min assumed where DLT gives none). dlt_km = DLT route length (one way for out-and-back routes); ref_km = 2 x dlt_km. Fare: pothong 15 baht flat; category 4 fares are distance-based in the DLT table and are set in sim/bus.py. buses_ref = upper value of the DLT fleet range. Two Patong pothong loops have no DLT data. dlt_fleet = DLT fleet range [low, high] (none for the Patong loops and 8580).",
+ "routes": [
+  {
+   "route": "1-1",
+   "name": "Saphan Hin - Central Phuket (pothong)",
+   "name_th": "สะพานหิน - ห้างสรรพสินค้าเซ็นทรัลภูเก็ต",
+   "category": 1,
+   "loop": false,
+   "both_directions": false,
+   "color": "#7b2cbf",
+   "dlt_km": 11,
+   "ref_km": 22,
+   "headway_min": 20,
+   "fare_baht": 15,
+   "via": [
+    [
+     "Saphan Hin",
+     7.8665,
+     98.3945
+    ],
+    [
+     "Phuket Rd",
+     7.878,
+     98.393,
+     "Phuket Road"
+    ],
+    [
+     "Surin clock-tower circle",
+     7.8822,
+     98.3918
+    ],
+    [
+     "Ranong Rd",
+     7.8855,
+     98.386,
+     "Ranong"
+    ],
+    [
+     "Wichit Songkhram Rd (Surakul)",
+     7.888,
+     98.374,
+     "Wichit"
+    ],
+    [
+     "Central Phuket",
+     7.8915,
+     98.368,
+     "Wichit"
+    ]
+   ],
+   "buses_ref": 12,
+   "dlt_fleet": [
+    10,
+    12
+   ]
+  },
+  {
+   "route": "1-2",
+   "name": "Ao Chalong pier - Super Cheap (pothong)",
+   "name_th": "ท่าเทียบเรืออ่าวฉลอง - ห้างสรรพสินค้าซุปเปอร์ชีป",
+   "category": 1,
+   "loop": false,
+   "both_directions": false,
+   "color": "#9d4edd",
+   "dlt_km": 18,
+   "ref_km": 36,
+   "headway_min": 20,
+   "fare_baht": 15,
+   "via": [
+    [
+     "Ao Chalong pier",
+     7.8194,
+     98.351
+    ],
+    [
+     "Chalong circle",
+     7.8467,
+     98.3388
+    ],
+    [
+     "Chao Fa East",
+     7.865,
+     98.37,
+     "Chao Fa Road"
+    ],
+    [
+     "Bangkok Rd",
+     7.885,
+     98.385,
+     "Bangkok Road"
+    ],
+    [
+     "Yaowarat Rd north",
+     7.898,
+     98.386,
+     "Yaowarat"
+    ],
+    [
+     "Super Cheap (Samkong)",
+     7.912,
+     98.379
+    ]
+   ],
+   "buses_ref": 14,
+   "dlt_fleet": [
+    8,
+    14
+   ]
+  },
+  {
+   "route": "1-3",
+   "name": "Rassada pier - The Mall / water park (pothong)",
+   "name_th": "ท่าเรือรัษฎา - ห้างสรรพสินค้าเดอะมอลล์ (สวนน้ำ)",
+   "category": 1,
+   "loop": false,
+   "both_directions": false,
+   "color": "#5a189a",
+   "dlt_km": 10.5,
+   "ref_km": 21.0,
+   "headway_min": 20,
+   "fare_baht": 15,
+   "via": [
+    [
+     "Rassada Pier (Tha Rua Mai Rd)",
+     7.8811,
+     98.4142,
+     "Anupas"
+    ],
+    [
+     "Anupas Phuketkarn Rd",
+     7.8815,
+     98.405,
+     "Anupas"
+    ],
+    [
+     "Phang Nga Rd",
+     7.8845,
+     98.3925,
+     "Phang Nga"
+    ],
+    [
+     "Ranong Rd",
+     7.8855,
+     98.386,
+     "Ranong"
+    ],
+    [
+     "Wichit Songkhram Rd",
+     7.888,
+     98.374,
+     "Wichit"
+    ],
+    [
+     "The Mall / Andamanda (bypass 4024)",
+     7.893,
+     98.36,
+     "4024"
+    ]
+   ],
+   "buses_ref": 8,
+   "dlt_fleet": [
+    6,
+    8
+   ]
+  },
+  {
+   "route": "P-A",
+   "name": "Patong loop A, blue (pothong)",
+   "name_th": "รอบเมืองป่าตอง (ก) - สายสีน้ำเงิน",
+   "category": 1,
+   "loop": true,
+   "both_directions": false,
+   "color": "#4361ee",
+   "dlt_km": null,
+   "ref_km": null,
+   "headway_min": 30,
+   "fare_baht": 15,
+   "via": [
+    [
+     "Patong beach road north",
+     7.902,
+     98.299,
+     "4030"
+    ],
+    [
+     "Patong beach road south",
+     7.886,
+     98.293,
+     "4030"
+    ],
+    [
+     "Rat-U-Thit south",
+     7.887,
+     98.299,
+     "ภก.4055"
+    ],
+    [
+     "Rat-U-Thit north",
+     7.902,
+     98.304,
+     "ภก.4055"
+    ]
+   ],
+   "note": "DLT gives no length or headway; 30 min assumed; alignment from Figure 4.1-4"
+  },
+  {
+   "route": "P-B",
+   "name": "Patong loop B, green (pothong)",
+   "name_th": "รอบเมืองป่าตอง (ข) - สายสีเขียว",
+   "category": 1,
+   "loop": true,
+   "both_directions": false,
+   "color": "#2a9d8f",
+   "dlt_km": null,
+   "ref_km": null,
+   "headway_min": 30,
+   "fare_baht": 15,
+   "via": [
+    [
+     "Rat-U-Thit north",
+     7.902,
+     98.304,
+     "ภก.4055"
+    ],
+    [
+     "Rat-U-Thit south",
+     7.887,
+     98.299,
+     "ภก.4055"
+    ],
+    [
+     "Nanai Rd south",
+     7.883,
+     98.305
+    ],
+    [
+     "Nanai Rd north",
+     7.899,
+     98.309
+    ]
+   ],
+   "note": "DLT gives no length or headway; 30 min assumed; alignment from Figure 4.1-4"
+  },
+  {
+   "route": "1811",
+   "name": "Phuket - Tha Chatchai",
+   "name_th": "ภูเก็ต - ท่าฉัตรไชย",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 41,
+   "ref_km": 82,
+   "headway_min": 30,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Thepkrasattri Rd (Samkong)",
+     7.905,
+     98.378,
+     "402"
+    ],
+    [
+     "Ban Sapam (402)",
+     7.945,
+     98.382,
+     "402"
+    ],
+    [
+     "Tha Rua (402)",
+     7.975,
+     98.368,
+     "402"
+    ],
+    [
+     "Thalang (402)",
+     8.03,
+     98.34,
+     "402"
+    ],
+    [
+     "Mai Khao (402)",
+     8.13,
+     98.3,
+     "402"
+    ],
+    [
+     "Tha Chatchai checkpoint",
+     8.172,
+     98.284,
+     "402"
+    ]
+   ],
+   "buses_ref": 59,
+   "dlt_fleet": [
+    47,
+    59
+   ]
+  },
+  {
+   "route": "1812",
+   "name": "Phuket - Kamala",
+   "name_th": "ภูเก็ต - กมลา",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 28,
+   "ref_km": 56,
+   "headway_min": 120,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Thepkrasattri Rd (Samkong)",
+     7.905,
+     98.378,
+     "402"
+    ],
+    [
+     "Ban Sapam (402)",
+     7.945,
+     98.382,
+     "402"
+    ],
+    [
+     "Srisoonthorn Rd (4025)",
+     7.99,
+     98.335,
+     "4025"
+    ],
+    [
+     "Cherng Talay (4030)",
+     7.994,
+     98.302,
+     "4030"
+    ],
+    [
+     "Surin Beach (4030)",
+     7.975,
+     98.284,
+     "4030"
+    ],
+    [
+     "Kamala",
+     7.95,
+     98.287,
+     "Kamala Main Road"
+    ]
+   ],
+   "buses_ref": 36,
+   "dlt_fleet": [
+    8,
+    36
+   ]
+  },
+  {
+   "route": "1813",
+   "name": "Phuket - Ao Bang Rong",
+   "name_th": "ภูเก็ต - อ่าวบางโรง",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 22,
+   "ref_km": 44,
+   "headway_min": 120,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Thepkrasattri Rd (Samkong)",
+     7.905,
+     98.378,
+     "402"
+    ],
+    [
+     "Ban Sapam (402)",
+     7.945,
+     98.382,
+     "402"
+    ],
+    [
+     "Tha Rua (402)",
+     7.975,
+     98.368,
+     "402"
+    ],
+    [
+     "Pa Khlok (4027)",
+     8.02,
+     98.405,
+     "4027"
+    ],
+    [
+     "Bang Rong pier",
+     8.0497,
+     98.416
+    ]
+   ],
+   "buses_ref": 11,
+   "dlt_fleet": [
+    9,
+    11
+   ]
+  },
+  {
+   "route": "1814",
+   "name": "Phuket - Patong",
+   "name_th": "ภูเก็ต - ป่าตอง",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 15,
+   "ref_km": 30,
+   "headway_min": 60,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Wichit Songkhram Rd (4020)",
+     7.895,
+     98.355,
+     "4020"
+    ],
+    [
+     "Kathu (4029)",
+     7.906,
+     98.335,
+     "4029"
+    ],
+    [
+     "Patong (4029)",
+     7.905,
+     98.31,
+     "4029"
+    ],
+    [
+     "Patong beach road",
+     7.895,
+     98.295,
+     "4030"
+    ]
+   ],
+   "buses_ref": 12,
+   "dlt_fleet": [
+    10,
+    12
+   ]
+  },
+  {
+   "route": "1815",
+   "name": "Phuket - Rawai - Nai Harn",
+   "name_th": "ภูเก็ต - หาดราไวย์ - หาดในหาน",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 21,
+   "ref_km": 42,
+   "headway_min": 10,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Bangkok Rd",
+     7.885,
+     98.385,
+     "Bangkok Road"
+    ],
+    [
+     "Chao Fa East",
+     7.865,
+     98.37,
+     "Chao Fa Road"
+    ],
+    [
+     "Wat Chalong",
+     7.846,
+     98.343
+    ],
+    [
+     "Viset Rd (4024)",
+     7.81,
+     98.335,
+     "Viset"
+    ],
+    [
+     "Rawai beach",
+     7.7736,
+     98.3282
+    ],
+    [
+     "Nai Harn",
+     7.779,
+     98.306
+    ]
+   ],
+   "buses_ref": 14,
+   "dlt_fleet": [
+    8,
+    14
+   ]
+  },
+  {
+   "route": "1817",
+   "name": "Phuket - Koh Siray",
+   "name_th": "ภูเก็ต - เกาะสิเหร่",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 10,
+   "ref_km": 20,
+   "headway_min": 120,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Phang Nga Rd",
+     7.8845,
+     98.3925,
+     "Phang Nga"
+    ],
+    [
+     "Anupas Phuketkarn Rd",
+     7.8815,
+     98.405,
+     "Anupas"
+    ],
+    [
+     "Srisuthat Rd",
+     7.8855,
+     98.412,
+     "Srisuthat"
+    ],
+    [
+     "Koh Siray clock tower",
+     7.8866,
+     98.4262,
+     "Srisuthat"
+    ]
+   ],
+   "buses_ref": 7,
+   "dlt_fleet": [
+    5,
+    7
+   ]
+  },
+  {
+   "route": "1818",
+   "name": "Phuket - Ao Makham - Marine biology institute",
+   "name_th": "ภูเก็ต - อ่าวมะขาม - สถาบันวิจัยชีววิทยาและประมงทะเล",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 14,
+   "ref_km": 28,
+   "headway_min": 160,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Phuket Rd",
+     7.878,
+     98.393,
+     "Phuket Road"
+    ],
+    [
+     "Thep Si Sin Rd",
+     7.8695,
+     98.388,
+     "Thep Si Sin"
+    ],
+    [
+     "Sakdidet Rd (4023)",
+     7.845,
+     98.388,
+     "4023"
+    ],
+    [
+     "Ao Makham (4023)",
+     7.825,
+     98.401,
+     "4023"
+    ],
+    [
+     "Phuket Marine Biological Center (Cape Panwa)",
+     7.8035,
+     98.4079,
+     "4023"
+    ]
+   ],
+   "buses_ref": 8,
+   "dlt_fleet": [
+    6,
+    8
+   ]
+  },
+  {
+   "route": "8357",
+   "name": "Airport - Surin - Patong - Rawai (Smart Bus)",
+   "name_th": "ท่าอากาศยานภูเก็ต - หาดสุรินทร์ - หาดป่าตอง - หาดราไวย์",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 56,
+   "ref_km": 112,
+   "headway_min": 60,
+   "fare_baht": null,
+   "via": [
+    [
+     "Phuket Airport",
+     8.109,
+     98.307,
+     "4031"
+    ],
+    [
+     "Nai Yang (4031)",
+     8.09,
+     98.305,
+     "4031"
+    ],
+    [
+     "Mud Dok Khao (4031)",
+     8.06,
+     98.33,
+     "4031"
+    ],
+    [
+     "Thalang (402)",
+     8.05,
+     98.336,
+     "402"
+    ],
+    [
+     "Don Chom Thao Rd (4030)",
+     8.02,
+     98.325,
+     "Don Chorm Thao"
+    ],
+    [
+     "Cherng Talay (4030)",
+     7.994,
+     98.302,
+     "4030"
+    ],
+    [
+     "Surin Beach (4030)",
+     7.975,
+     98.284,
+     "4030"
+    ],
+    [
+     "Kamala",
+     7.95,
+     98.287,
+     "Kamala Main Road"
+    ],
+    [
+     "Patong (4030)",
+     7.895,
+     98.296,
+     "4030"
+    ],
+    [
+     "Karon Beach (4030)",
+     7.84,
+     98.295,
+     "4030"
+    ],
+    [
+     "Kata",
+     7.82,
+     98.298,
+     "4030"
+    ],
+    [
+     "Nai Harn",
+     7.779,
+     98.306
+    ],
+    [
+     "Rawai beach",
+     7.7736,
+     98.3282
+    ]
+   ],
+   "buses_ref": 18,
+   "dlt_fleet": [
+    14,
+    18
+   ]
+  },
+  {
+   "route": "8359",
+   "name": "Phuket - Karon - Kata Noi",
+   "name_th": "ภูเก็ต - กะรน - หาดกะตะน้อย",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 28.7,
+   "ref_km": 57.4,
+   "headway_min": 30,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Bangkok Rd",
+     7.885,
+     98.385,
+     "Bangkok Road"
+    ],
+    [
+     "Chao Fa East",
+     7.865,
+     98.37,
+     "Chao Fa Road"
+    ],
+    [
+     "Chalong circle",
+     7.8467,
+     98.3388
+    ],
+    [
+     "4028 Kata school",
+     7.83,
+     98.315,
+     "4028"
+    ],
+    [
+     "Karon Beach (4030)",
+     7.84,
+     98.295,
+     "4030"
+    ],
+    [
+     "Kata (4030)",
+     7.82,
+     98.298,
+     "4030"
+    ],
+    [
+     "Kata Noi",
+     7.808,
+     98.298
+    ]
+   ],
+   "buses_ref": 29,
+   "dlt_fleet": [
+    6,
+    29
+   ]
+  },
+  {
+   "route": "8360",
+   "name": "Phuket - Ao Chalong",
+   "name_th": "ภูเก็ต - อ่าวฉลอง",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 14,
+   "ref_km": 28,
+   "headway_min": 30,
+   "fare_baht": null,
+   "via": [
+    [
+     "Ranong Rd market (songthaew terminus)",
+     7.8855,
+     98.3855,
+     "Ranong"
+    ],
+    [
+     "Bangkok Rd",
+     7.885,
+     98.385,
+     "Bangkok Road"
+    ],
+    [
+     "Chao Fa East",
+     7.865,
+     98.37,
+     "Chao Fa Road"
+    ],
+    [
+     "Chalong circle",
+     7.8467,
+     98.3388
+    ],
+    [
+     "Ao Chalong pier",
+     7.8194,
+     98.351
+    ]
+   ],
+   "buses_ref": 9,
+   "dlt_fleet": [
+    4,
+    9
+   ]
+  },
+  {
+   "route": "8411",
+   "name": "Bus Terminal - Phuket Airport (airport bus)",
+   "name_th": "สถานีขนส่งผู้โดยสารจังหวัดภูเก็ต - ท่าอากาศยานภูเก็ต",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 39,
+   "ref_km": 78,
+   "headway_min": 60,
+   "fare_baht": null,
+   "via": [
+    [
+     "Bus Terminal 1 (Phang Nga Rd)",
+     7.8841,
+     98.3958,
+     "Phang Nga"
+    ],
+    [
+     "Phang Nga Rd",
+     7.8845,
+     98.3925,
+     "Phang Nga"
+    ],
+    [
+     "Central Phuket (Wichit Songkhram Rd)",
+     7.8915,
+     98.368,
+     "Wichit"
+    ],
+    [
+     "Lotus Samkong",
+     7.904,
+     98.377
+    ],
+    [
+     "Boat Lagoon (402)",
+     7.96,
+     98.381,
+     "402"
+    ],
+    [
+     "Heroines Monument (402)",
+     8.0,
+     98.355,
+     "402"
+    ],
+    [
+     "Thalang (402)",
+     8.05,
+     98.336,
+     "402"
+    ],
+    [
+     "4026",
+     8.092,
+     98.32,
+     "4026"
+    ],
+    [
+     "Phuket Airport",
+     8.109,
+     98.307,
+     "4031"
+    ]
+   ],
+   "buses_ref": 7,
+   "dlt_fleet": [
+    5,
+    7
+   ]
+  },
+  {
+   "route": "8537",
+   "name": "Phuket - Patong (B)",
+   "name_th": "ภูเก็ต - ป่าตอง (ข)",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 18,
+   "ref_km": 36,
+   "headway_min": 60,
+   "fare_baht": null,
+   "via": [
+    [
+     "Bus Terminal 1 (Phang Nga Rd)",
+     7.8841,
+     98.3958,
+     "Phang Nga"
+    ],
+    [
+     "Bypass 4024 (Central)",
+     7.8915,
+     98.366,
+     "4024"
+    ],
+    [
+     "Kathu (4029)",
+     7.906,
+     98.335,
+     "4029"
+    ],
+    [
+     "Patong (4029)",
+     7.905,
+     98.31,
+     "4029"
+    ],
+    [
+     "Patong beach road",
+     7.895,
+     98.295,
+     "4030"
+    ]
+   ],
+   "buses_ref": 10,
+   "note": "DLT gives no headway; 60 min assumed; alignment assumed via the bypass",
+   "dlt_fleet": [
+    6,
+    10
+   ]
+  },
+  {
+   "route": "8580",
+   "name": "Airport - Chalermprakiat Rd (bypass) - Ban Rawai",
+   "name_th": "ท่าอากาศยานภูเก็ต - ถนนเฉลิมพระเกียรติ ร.9 - บ้านราไวย์",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 51,
+   "ref_km": 102,
+   "headway_min": 60,
+   "fare_baht": null,
+   "via": [
+    [
+     "Phuket Airport",
+     8.109,
+     98.307,
+     "4031"
+    ],
+    [
+     "4026",
+     8.092,
+     98.32,
+     "4026"
+    ],
+    [
+     "Thalang (402)",
+     8.05,
+     98.336,
+     "402"
+    ],
+    [
+     "Heroines Monument (402)",
+     8.0,
+     98.355,
+     "402"
+    ],
+    [
+     "Tha Rua (402)",
+     7.975,
+     98.368,
+     "402"
+    ],
+    [
+     "Bypass 4024 north",
+     7.94,
+     98.385,
+     "4024"
+    ],
+    [
+     "Central Phuket (4024)",
+     7.8915,
+     98.366,
+     "4024"
+    ],
+    [
+     "Chalong circle",
+     7.8467,
+     98.3388
+    ],
+    [
+     "Viset Rd (4024)",
+     7.81,
+     98.335,
+     "Viset"
+    ],
+    [
+     "Rawai beach",
+     7.7736,
+     98.3282
+    ]
+   ],
+   "note": "DLT gives no headway or fleet; 60 min assumed"
+  },
+  {
+   "route": "8581",
+   "name": "Airport - Patong - Ban Kata",
+   "name_th": "ท่าอากาศยานภูเก็ต - ป่าตอง - บ้านกะตะ",
+   "category": 4,
+   "loop": false,
+   "both_directions": false,
+   "color": "#c77d2a",
+   "dlt_km": 52,
+   "ref_km": 104,
+   "headway_min": 60,
+   "fare_baht": null,
+   "via": [
+    [
+     "Phuket Airport",
+     8.109,
+     98.307,
+     "4031"
+    ],
+    [
+     "Nai Yang (4031)",
+     8.09,
+     98.305,
+     "4031"
+    ],
+    [
+     "Mud Dok Khao (4031)",
+     8.06,
+     98.33,
+     "4031"
+    ],
+    [
+     "Thalang (402)",
+     8.05,
+     98.336,
+     "402"
+    ],
+    [
+     "Don Chom Thao Rd (4030)",
+     8.02,
+     98.325,
+     "Don Chorm Thao"
+    ],
+    [
+     "Cherng Talay (4030)",
+     7.994,
+     98.302,
+     "4030"
+    ],
+    [
+     "Kamala",
+     7.95,
+     98.287,
+     "Kamala Main Road"
+    ],
+    [
+     "Patong (4030)",
+     7.895,
+     98.296,
+     "4030"
+    ],
+    [
+     "Karon Beach (4030)",
+     7.84,
+     98.295,
+     "4030"
+    ],
+    [
+     "Kata",
+     7.82,
+     98.298,
+     "4030"
+    ]
+   ],
+   "buses_ref": 10,
+   "note": "DLT gives no headway; 60 min assumed",
+   "dlt_fleet": [
+    8,
+    10
+   ]
+  }
+ ]
+}

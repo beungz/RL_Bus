@@ -1,0 +1,1125 @@
+{
+ "source": "Route alignments from the street-by-street descriptions in OTP FY2566 Phuket volume, Appendix D (pp. D-1 to D-10, routes opening in B.E. 2570), cross-checked with Figure 7.3-4. Waypoints: [name, lat, lon, road], road = OSM name or ref the waypoint must lie on; positions approximate; joined by the fastest free-flow path in sim/otp_routes.py. both_directions: loop run in both directions (OTP's round-trip km for routes 8 and 10 is about twice the loop).",
+ "routes": [
+  {
+   "route": 1,
+   "name": "Tha Chatchai checkpoint - Chalong circle",
+   "loop": false,
+   "color": "#1f5fd6",
+   "via": [
+    [
+     "Tha Chatchai checkpoint",
+     8.172,
+     98.284,
+     "402"
+    ],
+    [
+     "Mai Khao",
+     8.13,
+     98.3,
+     "402"
+    ],
+    [
+     "Mueang Mai",
+     8.1,
+     98.335,
+     "402"
+    ],
+    [
+     "Bang Rong pier (4027)",
+     8.05,
+     98.405,
+     "4027"
+    ],
+    [
+     "Pa Khlok",
+     8.02,
+     98.405,
+     "4027"
+    ],
+    [
+     "Thalang National Museum",
+     7.981,
+     98.367,
+     "4027"
+    ],
+    [
+     "Tha Rua shrine (402)",
+     7.975,
+     98.368,
+     "402"
+    ],
+    [
+     "Muslim Wittaya School (402)",
+     7.958,
+     98.376,
+     "402"
+    ],
+    [
+     "Bypass 4024 north",
+     7.94,
+     98.385,
+     "4024"
+    ],
+    [
+     "Central Phuket (4024)",
+     7.8915,
+     98.366,
+     "4024"
+    ],
+    [
+     "King Power (4024)",
+     7.874,
+     98.358,
+     "4024"
+    ],
+    [
+     "Naka market (4024)",
+     7.866,
+     98.355,
+     "4024"
+    ],
+    [
+     "Chalong hospital (4024)",
+     7.85,
+     98.343,
+     "4024"
+    ],
+    [
+     "Chalong circle",
+     7.8467,
+     98.3388
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "ด่านตรวจท่าฉัตรชัย - ห้าแยกฉลอง",
+   "ref_km": 112.9,
+   "stops_ref": 147,
+   "buses_ref": 37,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 2,
+   "name": "Phuket Airport - Rawai",
+   "loop": false,
+   "color": "#18b89a",
+   "via": [
+    [
+     "Phuket Airport",
+     8.109,
+     98.307,
+     "4031"
+    ],
+    [
+     "Nai Yang (4031)",
+     8.09,
+     98.305,
+     "4031"
+    ],
+    [
+     "4026",
+     8.092,
+     98.32,
+     "4026"
+    ],
+    [
+     "Mueang Mai (402)",
+     8.085,
+     98.334,
+     "402"
+    ],
+    [
+     "Thalang district office (402)",
+     8.03,
+     98.34,
+     "402"
+    ],
+    [
+     "Heroines Monument (402)",
+     8.0,
+     98.355,
+     "402"
+    ],
+    [
+     "Tha Rua shrine (402)",
+     7.975,
+     98.368,
+     "402"
+    ],
+    [
+     "Ban Sapam (402)",
+     7.945,
+     98.382,
+     "402"
+    ],
+    [
+     "Phuket Bus Terminal 2 (Thepkrasattri)",
+     7.9177,
+     98.3949,
+     "Thep"
+    ],
+    [
+     "Phuket Rajabhat University",
+     7.913,
+     98.3925,
+     "Thep"
+    ],
+    [
+     "Mission Hospital",
+     7.903,
+     98.393,
+     "Thep"
+    ],
+    [
+     "Phuket Wittayalai School",
+     7.8945,
+     98.392,
+     "Thep"
+    ],
+    [
+     "Thung Kha Rd",
+     7.893,
+     98.386,
+     "Thungkhar"
+    ],
+    [
+     "Patiphat Rd",
+     7.88,
+     98.38,
+     "Patiphat"
+    ],
+    [
+     "Chao Fa East",
+     7.865,
+     98.37,
+     "Chao Fa Road"
+    ],
+    [
+     "Wat Chalong",
+     7.846,
+     98.343
+    ],
+    [
+     "Viset Rd (4024)",
+     7.81,
+     98.335,
+     "Viset"
+    ],
+    [
+     "Rawai Pier",
+     7.7736,
+     98.3282
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "ท่าอากาศยานภูเก็ต - ราไวย์",
+   "ref_km": 94.0,
+   "stops_ref": 178,
+   "buses_ref": 31,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 3,
+   "name": "Bang Tao Beach - Phuket Aquarium",
+   "loop": false,
+   "color": "#d32f2f",
+   "via": [
+    [
+     "Bang Tao Beach (Laguna)",
+     8.0,
+     98.297,
+     "La Goon"
+    ],
+    [
+     "Soi Cherngtalay 16",
+     7.995,
+     98.305,
+     "Soi Cherngtalay 16"
+    ],
+    [
+     "Bandon-Cherngtalay Rd (4030)",
+     7.994,
+     98.312,
+     "Bandon-Cherngtalay"
+    ],
+    [
+     "Srisoonthorn Rd (4025)",
+     7.99,
+     98.335,
+     "4025"
+    ],
+    [
+     "Heroines / Tha Rua (402)",
+     7.982,
+     98.365,
+     "402"
+    ],
+    [
+     "Ban Sapam (402)",
+     7.945,
+     98.382,
+     "402"
+    ],
+    [
+     "Phuket Bus Terminal 2 (Thepkrasattri)",
+     7.9177,
+     98.3949,
+     "Thep"
+    ],
+    [
+     "Phuket Rajabhat University",
+     7.913,
+     98.3925,
+     "Thep"
+    ],
+    [
+     "Mission Hospital",
+     7.903,
+     98.393,
+     "Thep"
+    ],
+    [
+     "Phuket Wittayalai School",
+     7.8945,
+     98.392,
+     "Thep"
+    ],
+    [
+     "Queen's park (Lan Mangkorn)",
+     7.886,
+     98.393
+    ],
+    [
+     "Phuket Rd",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ],
+    [
+     "Surin clock-tower circle",
+     7.8822,
+     98.3918
+    ],
+    [
+     "Thep Si Sin Rd",
+     7.8695,
+     98.388,
+     "Thep Si Sin"
+    ],
+    [
+     "Sakdidet Rd (4023)",
+     7.845,
+     98.388,
+     "4023"
+    ],
+    [
+     "Customs pier, Ao Makham (4023)",
+     7.825,
+     98.401,
+     "4023"
+    ],
+    [
+     "Phuket Aquarium (Cape Panwa)",
+     7.8035,
+     98.4079,
+     "4023"
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "หาดบางเทา - สถานแสดงพันธุ์สัตว์น้ำภูเก็ต",
+   "ref_km": 68.9,
+   "stops_ref": 148,
+   "buses_ref": 23,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 4,
+   "name": "Phuket Airport - Rawai 2 (west coast)",
+   "loop": false,
+   "color": "#f29ac9",
+   "via": [
+    [
+     "Phuket Airport",
+     8.109,
+     98.307,
+     "4031"
+    ],
+    [
+     "Nai Yang (4031)",
+     8.09,
+     98.305,
+     "4031"
+    ],
+    [
+     "Mud Dok Khao (4031)",
+     8.06,
+     98.33,
+     "4031"
+    ],
+    [
+     "Phra Thong (402)",
+     8.05,
+     98.336,
+     "402"
+    ],
+    [
+     "Thalang district office (402)",
+     8.03,
+     98.34,
+     "402"
+    ],
+    [
+     "Don Chom Thao Rd (4030)",
+     8.02,
+     98.325,
+     "Don Chorm Thao"
+    ],
+    [
+     "Ban Don (4030)",
+     8.003,
+     98.315,
+     "4030"
+    ],
+    [
+     "Cherng Talay (4030)",
+     7.994,
+     98.302,
+     "4030"
+    ],
+    [
+     "Surin Beach (4030)",
+     7.975,
+     98.284,
+     "4030"
+    ],
+    [
+     "Kamala",
+     7.95,
+     98.287,
+     "Kamala Main Road"
+    ],
+    [
+     "Kalim",
+     7.915,
+     98.293
+    ],
+    [
+     "Patong (4030)",
+     7.895,
+     98.296,
+     "4030"
+    ],
+    [
+     "Look Chin circle",
+     7.884,
+     98.298
+    ],
+    [
+     "Karon park (4030)",
+     7.855,
+     98.297,
+     "4030"
+    ],
+    [
+     "Karon Beach (4030)",
+     7.84,
+     98.295,
+     "4030"
+    ],
+    [
+     "Kata",
+     7.82,
+     98.298,
+     "4030"
+    ],
+    [
+     "Karon viewpoint",
+     7.795,
+     98.305
+    ],
+    [
+     "Nai Harn",
+     7.779,
+     98.306
+    ],
+    [
+     "Promthep",
+     7.763,
+     98.306
+    ],
+    [
+     "Rawai Pier",
+     7.7736,
+     98.3282
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "ท่าอากาศยานภูเก็ต - ราไวย์ 2",
+   "ref_km": 118.8,
+   "stops_ref": 170,
+   "buses_ref": 39,
+   "headway_min": 10,
+   "fare_baht": 15,
+   "headway_note": "10 min instead of OTP's 15: at 15 min the peak load exceeds capacity in the evaluator (sim/bus.py); OTP plans 10 min from 2576"
+  },
+  {
+   "route": 5,
+   "name": "Rassada Pier - Marina pier",
+   "loop": false,
+   "color": "#d81b99",
+   "via": [
+    [
+     "Rassada Pier (Tha Rua Mai Rd)",
+     7.8811,
+     98.4142,
+     "Anupas"
+    ],
+    [
+     "Anupas Phuketkarn Rd",
+     7.8815,
+     98.405,
+     "Anupas"
+    ],
+    [
+     "Ong Sim Phai Rd",
+     7.883,
+     98.395,
+     "Ong Sim Phai"
+    ],
+    [
+     "Krabi Rd",
+     7.886,
+     98.388,
+     "Krabi Road"
+    ],
+    [
+     "Phun Phon Rd",
+     7.89,
+     98.388,
+     "Phun Phon"
+    ],
+    [
+     "Bangkok Rd",
+     7.888,
+     98.386,
+     "Bangkok Road"
+    ],
+    [
+     "Suriyadet circle",
+     7.8868,
+     98.3856
+    ],
+    [
+     "Yaowarat Rd",
+     7.886,
+     98.387,
+     "Yaowarat"
+    ],
+    [
+     "Museum Phuket (Phuket Rd)",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ],
+    [
+     "Phang Nga Rd",
+     7.884,
+     98.394,
+     "Phang Nga"
+    ],
+    [
+     "Montri Rd",
+     7.886,
+     98.394,
+     "Montri"
+    ],
+    [
+     "Surin Rd",
+     7.88,
+     98.392,
+     "Surin Road"
+    ],
+    [
+     "Srisuthat Rd",
+     7.8855,
+     98.412,
+     "Srisuthat"
+    ],
+    [
+     "Koh Siray clock tower",
+     7.8866,
+     98.4262,
+     "Srisuthat"
+    ],
+    [
+     "Chao Thai Mai village, Koh Siray",
+     7.877,
+     98.432
+    ],
+    [
+     "Asia Marina",
+     7.8749,
+     98.4175
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "ท่าเรือรัษฎา - ท่าเทียบเรือมาริน่า",
+   "ref_km": 25.9,
+   "stops_ref": 71,
+   "buses_ref": 9,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 6,
+   "name": "Town loop 1",
+   "loop": true,
+   "color": "#f39c12",
+   "via": [
+    [
+     "Old bus terminal (Phang Nga Rd)",
+     7.8841,
+     98.3958,
+     "Phang Nga"
+    ],
+    [
+     "Montri Rd",
+     7.886,
+     98.394,
+     "Montri"
+    ],
+    [
+     "Tilok Utis 1 Rd",
+     7.879,
+     98.39,
+     "Tilok"
+    ],
+    [
+     "Ong Sim Phai Rd",
+     7.883,
+     98.395,
+     "Ong Sim Phai"
+    ],
+    [
+     "Phuket Rd",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ],
+    [
+     "Surin clock-tower circle",
+     7.8822,
+     98.3918
+    ],
+    [
+     "Rasada Rd",
+     7.885,
+     98.389,
+     "Rasada"
+    ],
+    [
+     "Suriyadet circle",
+     7.8868,
+     98.3856
+    ],
+    [
+     "Yaowarat Rd",
+     7.886,
+     98.387,
+     "Yaowarat"
+    ],
+    [
+     "Krabi Rd",
+     7.886,
+     98.388,
+     "Krabi Road"
+    ],
+    [
+     "Thepkrasattri, Lan Mangkorn",
+     7.8865,
+     98.3925,
+     "Thep"
+    ],
+    [
+     "Montri Rd",
+     7.886,
+     98.394,
+     "Montri"
+    ],
+    [
+     "Narisson Rd",
+     7.882,
+     98.395,
+     "Narisson"
+    ],
+    [
+     "Surin Rd",
+     7.88,
+     98.392,
+     "Surin Road"
+    ],
+    [
+     "Old bus terminal (Phang Nga Rd)",
+     7.8841,
+     98.3958,
+     "Phang Nga"
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "รอบเมือง 1",
+   "ref_km": 5.7,
+   "stops_ref": 17,
+   "buses_ref": 2,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 7,
+   "name": "Bus Terminal 2 - town loop",
+   "loop": true,
+   "color": "#2e9e3a",
+   "via": [
+    [
+     "Phuket Bus Terminal 2 (Thepkrasattri)",
+     7.9177,
+     98.3949,
+     "Thep"
+    ],
+    [
+     "Phuket Rajabhat University",
+     7.913,
+     98.3925,
+     "Thep"
+    ],
+    [
+     "Mission Hospital",
+     7.903,
+     98.393,
+     "Thep"
+    ],
+    [
+     "Thung Kha Rd",
+     7.893,
+     98.386,
+     "Thungkhar"
+    ],
+    [
+     "Yaowarat Rd",
+     7.888,
+     98.387,
+     "Yaowarat"
+    ],
+    [
+     "Mae Luan Rd",
+     7.892,
+     98.379,
+     "Mae Luan"
+    ],
+    [
+     "Wichit Songkhram Rd, Surakul stadium",
+     7.888,
+     98.374,
+     "Wichit"
+    ],
+    [
+     "Bypass 4024",
+     7.88,
+     98.364,
+     "4024"
+    ],
+    [
+     "Wirat Hongyok Rd (Naka market)",
+     7.873,
+     98.376,
+     "Wirat"
+    ],
+    [
+     "Bangkok Rd",
+     7.884,
+     98.385,
+     "Bangkok Road"
+    ],
+    [
+     "Suriyadet circle",
+     7.8868,
+     98.3856
+    ],
+    [
+     "Yaowarat Rd",
+     7.886,
+     98.387,
+     "Yaowarat"
+    ],
+    [
+     "Museum Phuket (Phuket Rd)",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ],
+    [
+     "Old bus terminal (Phang Nga Rd)",
+     7.8841,
+     98.3958,
+     "Phang Nga"
+    ],
+    [
+     "Surin Rd",
+     7.88,
+     98.392,
+     "Surin Road"
+    ],
+    [
+     "Damrong Rd",
+     7.887,
+     98.394,
+     "Damrong"
+    ],
+    [
+     "Phuket Wittayalai School",
+     7.8945,
+     98.392,
+     "Thep"
+    ],
+    [
+     "Phuket Bus Terminal 2 (Thepkrasattri)",
+     7.9177,
+     98.3949,
+     "Thep"
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "สถานีขนส่งผู้โดยสารจังหวัดภูเก็ต แห่งที่ 2 - รอบเมือง",
+   "ref_km": 17.6,
+   "stops_ref": 49,
+   "buses_ref": 6,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 8,
+   "name": "Town loop 2 (Museum - Chillva Market - Bus Terminal 2 - Kingkaew)",
+   "loop": true,
+   "color": "#8e24aa",
+   "via": [
+    [
+     "Museum Phuket (Phuket Rd)",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ],
+    [
+     "Rasada Rd",
+     7.885,
+     98.389,
+     "Rasada"
+    ],
+    [
+     "Suriyadet circle",
+     7.8868,
+     98.3856
+    ],
+    [
+     "Yaowarat Rd north",
+     7.895,
+     98.386,
+     "Yaowarat"
+    ],
+    [
+     "Vachira Hospital",
+     7.901,
+     98.384,
+     "Yaowarat"
+    ],
+    [
+     "Samkong School",
+     7.908,
+     98.38
+    ],
+    [
+     "Chillva Market 2 (Pracha Uthit)",
+     7.907,
+     98.3705
+    ],
+    [
+     "Prachasamakhee Rd",
+     7.912,
+     98.378,
+     "Prachasamakhee"
+    ],
+    [
+     "Phuket Bus Terminal 2 (Thepkrasattri)",
+     7.9177,
+     98.3949,
+     "Thep"
+    ],
+    [
+     "Phuket Rajabhat University",
+     7.913,
+     98.3925,
+     "Thep"
+    ],
+    [
+     "Ratsada Municipality School",
+     7.9066,
+     98.4075
+    ],
+    [
+     "Kingkaew Uthit",
+     7.9,
+     98.41
+    ],
+    [
+     "Srisena Rd",
+     7.888,
+     98.399,
+     "Srisena"
+    ],
+    [
+     "Surin Rd",
+     7.88,
+     98.392,
+     "Surin Road"
+    ],
+    [
+     "Phang Nga Rd",
+     7.884,
+     98.394,
+     "Phang Nga"
+    ],
+    [
+     "Museum Phuket (Phuket Rd)",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ]
+   ],
+   "both_directions": true,
+   "name_th": "รอบเมือง 2 (มิวเซียมภูเก็ต - ตลาดนัดชิลล์วา - บขส.2 - กิ่งแก้ว)",
+   "ref_km": 35.8,
+   "stops_ref": 70,
+   "buses_ref": 12,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 9,
+   "name": "Patong loop",
+   "loop": true,
+   "color": "#a9a32c",
+   "via": [
+    [
+     "Patong Hospital",
+     7.896,
+     98.305
+    ],
+    [
+     "Rat-U-Thit (ภก.4055)",
+     7.89,
+     98.301,
+     "ภก.4055"
+    ],
+    [
+     "Jungceylon",
+     7.891,
+     98.299
+    ],
+    [
+     "Look Chin circle",
+     7.884,
+     98.298
+    ],
+    [
+     "Beach road (4030)",
+     7.895,
+     98.295,
+     "4030"
+    ],
+    [
+     "Patong north circle",
+     7.9045,
+     98.299
+    ],
+    [
+     "4029",
+     7.904,
+     98.308,
+     "4029"
+    ],
+    [
+     "ภก.4055 north",
+     7.9,
+     98.305,
+     "ภก.4055"
+    ]
+   ],
+   "both_directions": false,
+   "name_th": "รอบเมืองป่าตอง",
+   "ref_km": 6.9,
+   "stops_ref": 18,
+   "buses_ref": 3,
+   "headway_min": 10,
+   "fare_baht": 15
+  },
+  {
+   "route": 10,
+   "name": "Museum Phuket - Patong",
+   "loop": true,
+   "color": "#14286e",
+   "via": [
+    [
+     "Museum Phuket (Phuket Rd)",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ],
+    [
+     "Surin clock-tower circle",
+     7.8822,
+     98.3918
+    ],
+    [
+     "Thep Si Sin Rd",
+     7.8695,
+     98.388,
+     "Thep Si Sin"
+    ],
+    [
+     "Chao Fa Dao Rung Rd",
+     7.868,
+     98.378,
+     "Chao Fa Dao Rung"
+    ],
+    [
+     "Bypass 4024 (Dibuk Hospital)",
+     7.86,
+     98.355,
+     "4024"
+    ],
+    [
+     "Lotus Chalong (4024)",
+     7.85,
+     98.344,
+     "4024"
+    ],
+    [
+     "Chalong circle",
+     7.8467,
+     98.3388
+    ],
+    [
+     "4028 Kata school",
+     7.83,
+     98.315,
+     "4028"
+    ],
+    [
+     "Khoktanod Rd",
+     7.822,
+     98.305,
+     "Khoktanod"
+    ],
+    [
+     "Kata market (4030)",
+     7.827,
+     98.297,
+     "4030"
+    ],
+    [
+     "Karon Beach (4030)",
+     7.84,
+     98.295,
+     "4030"
+    ],
+    [
+     "4028 Karon (Wat Karon)",
+     7.848,
+     98.3,
+     "4028"
+    ],
+    [
+     "Karon five-occupation circle",
+     7.855,
+     98.297
+    ],
+    [
+     "Karon park (4030)",
+     7.86,
+     98.296,
+     "4030"
+    ],
+    [
+     "Patong beach (4030)",
+     7.895,
+     98.295,
+     "4030"
+    ],
+    [
+     "Patong north circle",
+     7.9045,
+     98.299
+    ],
+    [
+     "4029 Kathu police",
+     7.905,
+     98.315,
+     "4029"
+    ],
+    [
+     "Kathu market",
+     7.909,
+     98.333
+    ],
+    [
+     "Phra Phuket Kaeo Rd",
+     7.908,
+     98.34,
+     "Phra Phuket Kaeo"
+    ],
+    [
+     "Wichit Songkhram Rd (4020)",
+     7.898,
+     98.35,
+     "4020"
+    ],
+    [
+     "Central Phuket (4020)",
+     7.892,
+     98.368,
+     "4020"
+    ],
+    [
+     "Wichit Songkhram (ภก.ถ2-0023)",
+     7.886,
+     98.378,
+     "ภก.ถ2-0023"
+    ],
+    [
+     "Krabi Rd",
+     7.886,
+     98.388,
+     "Krabi Road"
+    ],
+    [
+     "Museum Phuket (Phuket Rd)",
+     7.8835,
+     98.3908,
+     "Phuket Road"
+    ]
+   ],
+   "both_directions": true,
+   "name_th": "มิวเซียมภูเก็ต - ป่าตอง",
+   "ref_km": 89.0,
+   "stops_ref": 89,
+   "buses_ref": 29,
+   "headway_min": 10,
+   "fare_baht": 15,
+   "headway_note": "10 min instead of OTP's 15: at 15 min the peak load exceeds capacity in the evaluator (sim/bus.py); OTP plans 10 min from 2576"
+  }
+ ],
+ "set": "otp",
+ "title": "OTP proposed EV bus routes (2570)",
+ "note": "Headway 10 min in the peak on every route (OTP Table 7.3-2, 2576-2580 and 2581+: the service OTP plans for 2580, the year of its ridership cases; Table 7.3-7: 283 peak buses). Earlier runs used 15 min (2571-2575) with routes 4 and 10 at 10. Fare: OTP does not fix one in the Phuket volume; 15 baht flat used for all benchmarks. ref_km = OTP Table 7.3-4 network km (round trip)."
+}

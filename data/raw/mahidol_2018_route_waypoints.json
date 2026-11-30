@@ -1,0 +1,29 @@
+{
+ "set": "mahidol",
+ "title": "Mahidol / TRF RDG60T0016 proposed town routes (2018)",
+ "source": "Siridhara and Wongchavalitkul (2018), RDG60T0016 final report, section 5.2 (street descriptions) and Figure 5.2-2 (map); lengths, run times and fleet from section 6.2.1. Route 4 is the initial version (Rajabhat University - Si Mum Mueang market, 9.4 km one way) that the fleet table uses. Waypoints [name, lat, lon, road] approximate; traced by sim/routes.py.",
+ "note": "Headway = cycle time / fleet from the report's fleet table (61/7, 43/5, 40/4, 56/6 min), rounded to 9-10 min. Fare 15 baht flat (the report's base case). Pothong-type vehicles.",
+ "routes": [
+  {"route": "M1", "name": "Central - Bus Terminal 1 (town ring, both ways)", "name_th": "สายที่ 1 เซ็นทรัล - ขนส่ง 1 (สีเหลือง)", "loop": true, "both_directions": true, "color": "#e3b505",
+   "ref_km": 20.4, "headway_min": 9, "fare_baht": 15, "buses_ref": 7,
+   "via": [["Central Phuket (Wichit Songkhram Rd)", 7.8915, 98.3680, "Wichit"], ["Surakul stadium (Wichit Songkhram Rd)", 7.8880, 98.3740, "Wichit"],
+           ["Phun Phon Rd", 7.8900, 98.3880, "Phun Phon"], ["Kra Rd", 7.8870, 98.3920, "Kra Road"], ["Bus Terminal 1 (Phang Nga Rd)", 7.8841, 98.3958, "Phang Nga"],
+           ["Phuket Kindergarten / Satree School (Thung Kha Rd)", 7.8920, 98.3880, "Thungkhar"], ["Surakul stadium (return)", 7.8885, 98.3735, "Wichit"]]},
+  {"route": "M2", "name": "Lotus Samkong - Saphan Hin", "name_th": "สายที่ 2 โลตัส - สะพานหิน (สีแดง)", "loop": false, "color": "#d7263d",
+   "ref_km": 14.4, "headway_min": 9, "fare_baht": 15, "buses_ref": 5,
+   "via": [["Lotus Samkong", 7.9040, 98.3770], ["Bangkok Hospital Phuket", 7.9050, 98.3800], ["Yaowarat Rd (Samkong)", 7.8980, 98.3860, "Yaowarat"],
+           ["Mueang Phuket district office (Yaowarat Rd)", 7.8900, 98.3870, "Yaowarat"], ["Phang Nga Rd", 7.8845, 98.3925, "Phang Nga"],
+           ["Bus Terminal 1", 7.8841, 98.3958, "Phang Nga"], ["Tilok Utis 2 / Phuket Rd", 7.8780, 98.3930, "Phuket Road"], ["Saphan Hin monument", 7.8665, 98.3945]]},
+  {"route": "M3", "name": "Si Mum Mueang market - Koh Siray", "name_th": "สายที่ 3 ตลาดสี่มุมเมือง - เกาะสิเหร่ (สีเขียว)", "loop": false, "color": "#2a9d4b",
+   "ref_km": 13.2, "headway_min": 10, "fare_baht": 15, "buses_ref": 4,
+   "via": [["Si Mum Mueang market (Chao Fa East)", 7.8665, 98.3640, "Chao Fa Road"], ["Chao Fa East north", 7.8780, 98.3760, "Chao Fa Road"],
+           ["Bangkok Rd", 7.8850, 98.3850, "Bangkok Road"], ["Suriyadet circle", 7.8868, 98.3856], ["Phang Nga Rd", 7.8845, 98.3925, "Phang Nga"],
+           ["Bus Terminal 1", 7.8841, 98.3958, "Phang Nga"], ["Anupas Phuketkarn Rd", 7.8815, 98.4050, "Anupas"], ["Srisuthat Rd", 7.8855, 98.4120, "Srisuthat"],
+           ["Phuket community housing, Koh Siray", 7.8866, 98.4220, "Srisuthat"]]},
+  {"route": "M4", "name": "Rajabhat University - Si Mum Mueang market (initial; later Bus Terminal 2 - Ao Chalong)", "name_th": "สายที่ 4 ขนส่ง 2 - อ่าวฉลอง (สีน้ำเงิน), ระยะเริ่มต้น ราชภัฏ - ตลาดสี่มุมเมือง", "loop": false, "color": "#2459b3",
+   "ref_km": 18.8, "headway_min": 9, "fare_baht": 15, "buses_ref": 6,
+   "via": [["Phuket Rajabhat University (Thepkrasattri)", 7.9130, 98.3925, "Thep"], ["Mission Hospital (Thepkrasattri)", 7.9030, 98.3930, "Thep"],
+           ["Surin clock-tower circle", 7.8822, 98.3918], ["Bang Niao (Phuket Rd)", 7.8740, 98.3930, "Phuket Road"], ["Saphan Hin", 7.8680, 98.3940],
+           ["Sakdidet soi 7", 7.8640, 98.3850], ["Dao Rung Wittaya school", 7.8620, 98.3760], ["Si Mum Mueang market (Wichit)", 7.8665, 98.3640, "Chao Fa Road"]]}
+ ]
+}

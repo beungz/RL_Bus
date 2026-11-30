@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# elevation tile cache (downloaded again by sim/elevation.py)
+data/dem/
+
+data/raw/phuketbus_*.json
+
+# archive of files not published (kept next to the repository)
+RL_Bus_archive_*/

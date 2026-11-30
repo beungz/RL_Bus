@@ -1,0 +1,422 @@
+[
+ {
+  "source": "DOH",
+  "route": "402",
+  "km": 11.206,
+  "aadt": 30152.0,
+  "name": "โคกกลอย - หมากปรก",
+  "lat": 8.179562,
+  "lon": 98.298591,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "402",
+  "km": 44.656,
+  "aadt": 51020.0,
+  "name": "หมากปรก - เมืองภูเก็ต",
+  "lat": 7.93853,
+  "lon": 98.395115,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4020",
+  "km": 1.112,
+  "aadt": 34477.0,
+  "name": "เมืองภูเก็ต - กะทู้",
+  "lat": 7.892125,
+  "lon": 98.366322,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4021",
+  "km": 0.651,
+  "aadt": 30174.0,
+  "name": "เมืองภูเก็ต - ห้าแยกฉลอง",
+  "lat": 7.824302,
+  "lon": 98.342434,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4022",
+  "km": 0.2,
+  "aadt": 9526.0,
+  "name": "โรงเรียนวิชิตสงคราม - สนามสุรกุล",
+  "lat": 7.886798,
+  "lon": 98.366445,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4023",
+  "km": 2.45,
+  "aadt": 9618.0,
+  "name": "เมืองภูเก็ต - แหลมพันวา",
+  "lat": 7.864736,
+  "lon": 98.380409,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4023",
+  "km": 6.8,
+  "aadt": 10906.0,
+  "name": "เมืองภูเก็ต - แหลมพันวา",
+  "lat": 7.834237,
+  "lon": 98.395765,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4024",
+  "km": 2.0,
+  "aadt": 39606.0,
+  "name": "บางคู - ตีนเขา",
+  "lat": 7.943301,
+  "lon": 98.381941,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4024",
+  "km": 11.037,
+  "aadt": 59044.0,
+  "name": "บางคู - ตีนเขา",
+  "lat": 7.872818,
+  "lon": 98.363252,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4024",
+  "km": 19.559,
+  "aadt": 16447.0,
+  "name": "ตีนเขา - หาดราไวย์",
+  "lat": 7.807539,
+  "lon": 98.337024,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4025",
+  "km": 3.16,
+  "aadt": 16760.0,
+  "name": "ท่าเรือ - เชิงทะเล",
+  "lat": 7.979499,
+  "lon": 98.358144,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4026",
+  "km": 1.5,
+  "aadt": 19942.0,
+  "name": "ทางเข้าสนามบินภูเก็ต",
+  "lat": 8.090627,
+  "lon": 98.334607,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4027",
+  "km": 0.5,
+  "aadt": 29508.0,
+  "name": "ท่าเรือ - เมืองใหม่",
+  "lat": 8.085638,
+  "lon": 98.366886,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4028",
+  "km": 0.5,
+  "aadt": 15776.0,
+  "name": "ห้าแยกฉลอง - กะรน",
+  "lat": 7.846451,
+  "lon": 98.29869,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4029",
+  "km": 0.0,
+  "aadt": 30623.0,
+  "name": "กะทู้ - ป่าตอง",
+  "lat": 7.903402,
+  "lon": 98.311931,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4030",
+  "km": 1.0,
+  "aadt": 12123.0,
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 8.024058,
+  "lon": 98.327982,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4030",
+  "km": 13.95,
+  "aadt": 10035.0,
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 7.949762,
+  "lon": 98.285227,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4030",
+  "km": 17.05,
+  "aadt": 10386.0,
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 7.927293,
+  "lon": 98.274912,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4030",
+  "km": 24.14,
+  "aadt": 22442.0,
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 7.881373,
+  "lon": 98.294131,
+  "located": "by km post"
+ },
+ {
+  "source": "DOH",
+  "route": "4031",
+  "km": 1.2,
+  "aadt": 13133.0,
+  "name": "มุดดอกขาว - สนามบินภูเก็ต",
+  "lat": 8.070602,
+  "lon": 98.301308,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4031",
+  "km": 10.722,
+  "aadt": 9312.0,
+  "name": "มุดดอกขาว - สนามบินภูเก็ต",
+  "lat": 8.070602,
+  "lon": 98.301308,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4302",
+  "km": 2.0,
+  "aadt": 8788.0,
+  "name": "หาดทรายแก้ว - ท่านุ่น",
+  "lat": 8.194712,
+  "lon": 98.290583,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DOH",
+  "route": "4353",
+  "km": 0.6,
+  "aadt": 2130.0,
+  "name": "ท่าฉัตรไชย - หมวดถลาง",
+  "lat": 8.197522,
+  "lon": 98.299882,
+  "located": "route midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.3001",
+  "km": null,
+  "aadt": 4138.0,
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 43+500) -บ้านทุ่งทอง",
+  "lat": 7.9410825,
+  "lon": 98.3829448,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.3015",
+  "km": null,
+  "aadt": 17379.0,
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 35+200) - บ้านบางโจ",
+  "lat": 7.990945,
+  "lon": 98.331098,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.3029",
+  "km": null,
+  "aadt": 1175.0,
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 28+200) - บ้านเทพกระษัตรี",
+  "lat": 8.068769,
+  "lon": 98.3244704,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.3030",
+  "km": null,
+  "aadt": 1993.0,
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 40+000) - บ้านกะทู้",
+  "lat": 7.9643781,
+  "lon": 98.3657514,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.3032",
+  "km": null,
+  "aadt": 4755.0,
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 36+700) - บ้านม่าหนิก",
+  "lat": 7.9853121,
+  "lon": 98.3382725,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.3033",
+  "km": null,
+  "aadt": 2185.0,
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 14+000) - บ้านหมากปรก",
+  "lat": 8.1422651,
+  "lon": 98.3064859,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.3034",
+  "km": null,
+  "aadt": 862.0,
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 15+600) - บ้านทุ่งคา",
+  "lat": 8.1384671,
+  "lon": 98.3200706,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4003",
+  "km": null,
+  "aadt": 4022.0,
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 3+950) -บ้านผักฉีด",
+  "lat": 8.0014207,
+  "lon": 98.395798,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4005",
+  "km": null,
+  "aadt": 1912.0,
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 16+000) - บ้านพารา",
+  "lat": 8.1174128,
+  "lon": 98.3741009,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4007",
+  "km": null,
+  "aadt": 4547.0,
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 10+400) - บ้านอ่าวปอ",
+  "lat": 8.0679903,
+  "lon": 98.4244021,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4009",
+  "km": null,
+  "aadt": 21875.0,
+  "name": "แยกทางหลวงหมายเลข 4024 (กม.ที่ 2+300) - บ้านกะตะ",
+  "lat": 7.7962438,
+  "lon": 98.3267893,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4010",
+  "km": null,
+  "aadt": 11624.0,
+  "name": "แยกทางหลวงหมายเลข 4022 (กม.ที่ 1+200) - บ้านกะทู้",
+  "lat": 7.8775989,
+  "lon": 98.3550013,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4018",
+  "km": null,
+  "aadt": 9544.0,
+  "name": "แยกทางหลวงหมายเลข 4031 (กม.ที่ 5+600) - บ้านโคกโตนด",
+  "lat": 8.0247649,
+  "lon": 98.2968005,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4023",
+  "km": null,
+  "aadt": 311.0,
+  "name": "แยกทางหลวงหมายเลข 4025 (กม.ที่ 3+200) - บ้านม่าหนิก",
+  "lat": 7.9668057,
+  "lon": 98.3451291,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4024",
+  "km": null,
+  "aadt": 2701.0,
+  "name": "แยกทางหลวงหมายเลข 4030 (กม.ที่ 2+100) - บ้านยา",
+  "lat": 8.0038631,
+  "lon": 98.3309531,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4027",
+  "km": null,
+  "aadt": 3487.0,
+  "name": "แยกทางหลวงหมายเลข 4031 (กม.ที่ 8+750) - สายอุทยานในยาง",
+  "lat": 8.1021782,
+  "lon": 98.3004722,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4031",
+  "km": null,
+  "aadt": 916.0,
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 10+900) - บ้านบางโรง",
+  "lat": 8.091385,
+  "lon": 98.4345044,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4038",
+  "km": null,
+  "aadt": 1492.0,
+  "name": "แยกทางหลวงหมายเลข 4020 (กม.ที่ 4+180) - เขื่อนบางวาด",
+  "lat": 7.8847169,
+  "lon": 98.3312034,
+  "located": "road midpoint"
+ },
+ {
+  "source": "DRR",
+  "route": "ภก.4055",
+  "km": null,
+  "aadt": 1958.0,
+  "name": "ถนนพระเมตตา",
+  "lat": 7.8885238,
+  "lon": 98.3000831,
+  "located": "road midpoint"
+ }
+]

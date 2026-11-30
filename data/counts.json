@@ -1,0 +1,985 @@
+[
+ {
+  "id": "DOH 402 km 11.206",
+  "source": "DOH",
+  "name": "โคกกลอย - หมากปรก",
+  "lat": 8.179562,
+  "lon": 98.298591,
+  "located": "by km post",
+  "aadt": 30152.0,
+  "classes": {
+   "car": 16676.0,
+   "van": 5444.0,
+   "bus": 211.0,
+   "truck": 2806.0,
+   "moto": 5015.0
+  },
+  "links": [
+   596,
+   2256
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 402 km 44.656",
+  "source": "DOH",
+  "name": "หมากปรก - เมืองภูเก็ต",
+  "lat": 7.93853,
+  "lon": 98.395115,
+  "located": "by km post",
+  "aadt": 51020.0,
+  "classes": {
+   "car": 35619.0,
+   "van": 1519.0,
+   "bus": 711.0,
+   "truck": 960.0,
+   "moto": 12211.0
+  },
+  "links": [
+   3346,
+   2327
+  ],
+  "match_km": 0.001,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4020 km 1.112",
+  "source": "DOH",
+  "name": "เมืองภูเก็ต - กะทู้",
+  "lat": 7.893348,
+  "lon": 98.365889,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 34477.0,
+  "classes": {
+   "car": 21426.0,
+   "van": 1779.0,
+   "bus": 897.0,
+   "truck": 724.0,
+   "moto": 9651.0
+  },
+  "links": [
+   3059,
+   3055
+  ],
+  "match_km": 0.001,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4021 km 0.651",
+  "source": "DOH",
+  "name": "เมืองภูเก็ต - ห้าแยกฉลอง",
+  "lat": 7.862499,
+  "lon": 98.369659,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 30174.0,
+  "classes": {
+   "car": 13732.0,
+   "van": 5648.0,
+   "bus": 195.0,
+   "truck": 152.0,
+   "moto": 10447.0
+  },
+  "links": [
+   2613,
+   2612
+  ],
+  "match_km": 0.004,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4022 km 0.2",
+  "source": "DOH",
+  "name": "โรงเรียนวิชิตสงคราม - สนามสุรกุล",
+  "lat": 7.887709,
+  "lon": 98.36902,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 9526.0,
+  "classes": {
+   "car": 6308.0,
+   "van": 359.0,
+   "bus": 65.0,
+   "truck": 48.0,
+   "moto": 2746.0
+  },
+  "links": [
+   3450,
+   3449
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4023 km 2.45",
+  "source": "DOH",
+  "name": "เมืองภูเก็ต - แหลมพันวา",
+  "lat": 7.864736,
+  "lon": 98.380409,
+  "located": "by km post",
+  "aadt": 9618.0,
+  "classes": {
+   "car": 4476.0,
+   "van": 2471.0,
+   "bus": 118.0,
+   "truck": 117.0,
+   "moto": 2436.0
+  },
+  "links": [
+   2045,
+   1721
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4023 km 6.8",
+  "source": "DOH",
+  "name": "เมืองภูเก็ต - แหลมพันวา",
+  "lat": 7.834237,
+  "lon": 98.395765,
+  "located": "by km post",
+  "aadt": 10906.0,
+  "classes": {
+   "car": 5185.0,
+   "van": 2877.0,
+   "bus": 106.0,
+   "truck": 102.0,
+   "moto": 2636.0
+  },
+  "links": [
+   1581
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4024 km 2.0",
+  "source": "DOH",
+  "name": "บางคู - ตีนเขา",
+  "lat": 7.943301,
+  "lon": 98.381941,
+  "located": "by km post",
+  "aadt": 39606.0,
+  "classes": {
+   "car": 25107.0,
+   "van": 4741.0,
+   "bus": 553.0,
+   "truck": 814.0,
+   "moto": 8391.0
+  },
+  "links": [
+   1627,
+   1298
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4024 km 11.037",
+  "source": "DOH",
+  "name": "บางคู - ตีนเขา",
+  "lat": 7.872818,
+  "lon": 98.363252,
+  "located": "by km post",
+  "aadt": 59044.0,
+  "classes": {
+   "car": 40869.0,
+   "van": 1313.0,
+   "bus": 285.0,
+   "truck": 427.0,
+   "moto": 16150.0
+  },
+  "links": [
+   2566,
+   2564
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4024 km 19.559",
+  "source": "DOH",
+  "name": "ตีนเขา - หาดราไวย์",
+  "lat": 7.807539,
+  "lon": 98.337024,
+  "located": "by km post",
+  "aadt": 16447.0,
+  "classes": {
+   "car": 5459.0,
+   "van": 3303.0,
+   "bus": 151.0,
+   "truck": 95.0,
+   "moto": 7439.0
+  },
+  "links": [
+   1693,
+   1677
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4025 km 3.16",
+  "source": "DOH",
+  "name": "ท่าเรือ - เชิงทะเล",
+  "lat": 7.979792,
+  "lon": 98.337787,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 16760.0,
+  "classes": {
+   "car": 8825.0,
+   "van": 4053.0,
+   "bus": 130.0,
+   "truck": 110.0,
+   "moto": 3642.0
+  },
+  "links": [
+   116,
+   2245
+  ],
+  "match_km": 0.012,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4026 km 1.5",
+  "source": "DOH",
+  "name": "ทางเข้าสนามบินภูเก็ต",
+  "lat": 8.090101,
+  "lon": 98.326008,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 19942.0,
+  "classes": {
+   "car": 12885.0,
+   "van": 2364.0,
+   "bus": 332.0,
+   "truck": 250.0,
+   "moto": 4111.0
+  },
+  "links": [
+   2200,
+   1429
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4027 km 0.5",
+  "source": "DOH",
+  "name": "ท่าเรือ - เมืองใหม่",
+  "lat": 8.088571,
+  "lon": 98.34598,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 29508.0,
+  "classes": {
+   "car": 18818.0,
+   "van": 975.0,
+   "bus": 395.0,
+   "truck": 1022.0,
+   "moto": 8298.0
+  },
+  "links": [
+   2194,
+   2195
+  ],
+  "match_km": 0.024,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4028 km 0.5",
+  "source": "DOH",
+  "name": "ห้าแยกฉลอง - กะรน",
+  "lat": 7.823211,
+  "lon": 98.336302,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 15776.0,
+  "classes": {
+   "car": 6835.0,
+   "van": 3456.0,
+   "bus": 105.0,
+   "truck": 71.0,
+   "moto": 5309.0
+  },
+  "links": [
+   2743,
+   2742
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4029 km 0.0",
+  "source": "DOH",
+  "name": "กะทู้ - ป่าตอง",
+  "lat": 7.905412,
+  "lon": 98.322926,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 30623.0,
+  "classes": {
+   "car": 13142.0,
+   "van": 5775.0,
+   "bus": 224.0,
+   "truck": 77.0,
+   "moto": 11405.0
+  },
+  "links": [
+   2531,
+   2532
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4030 km 1.0",
+  "source": "DOH",
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 8.024058,
+  "lon": 98.327982,
+  "located": "by km post",
+  "aadt": 12123.0,
+  "classes": {
+   "car": 5244.0,
+   "van": 1960.0,
+   "bus": 146.0,
+   "truck": 88.0,
+   "moto": 4685.0
+  },
+  "links": [
+   3209,
+   2634
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4030 km 13.95",
+  "source": "DOH",
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 7.949762,
+  "lon": 98.285227,
+  "located": "by km post",
+  "aadt": 10035.0,
+  "classes": {
+   "car": 4663.0,
+   "van": 1397.0,
+   "bus": 130.0,
+   "truck": 82.0,
+   "moto": 3763.0
+  },
+  "links": [
+   2557,
+   2794
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4030 km 17.05",
+  "source": "DOH",
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 7.927293,
+  "lon": 98.274912,
+  "located": "by km post",
+  "aadt": 10386.0,
+  "classes": {
+   "car": 4820.0,
+   "van": 1454.0,
+   "bus": 174.0,
+   "truck": 102.0,
+   "moto": 3836.0
+  },
+  "links": [
+   85,
+   84
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4030 km 24.14",
+  "source": "DOH",
+  "name": "ถลาง - หาดราไวย์",
+  "lat": 7.881373,
+  "lon": 98.294131,
+  "located": "by km post",
+  "aadt": 22442.0,
+  "classes": {
+   "car": 9953.0,
+   "van": 5957.0,
+   "bus": 149.0,
+   "truck": 98.0,
+   "moto": 6285.0
+  },
+  "links": [
+   2868,
+   2867
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4031 km 1.2",
+  "source": "DOH",
+  "name": "มุดดอกขาว - สนามบินภูเก็ต",
+  "lat": 8.111722,
+  "lon": 98.324705,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 13133.0,
+  "classes": {
+   "car": 7177.0,
+   "van": 1964.0,
+   "bus": 287.0,
+   "truck": 311.0,
+   "moto": 3394.0
+  },
+  "links": [
+   53,
+   52
+  ],
+  "match_km": 0.047,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4031 km 10.722",
+  "source": "DOH",
+  "name": "มุดดอกขาว - สนามบินภูเก็ต",
+  "lat": 8.056125,
+  "lon": 98.321686,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 9312.0,
+  "classes": {
+   "car": 4954.0,
+   "van": 1932.0,
+   "bus": 63.0,
+   "truck": 188.0,
+   "moto": 2175.0
+  },
+  "links": [
+   76,
+   77
+  ],
+  "match_km": 0.008,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4302 km 2.0",
+  "source": "DOH",
+  "name": "หาดทรายแก้ว - ท่านุ่น",
+  "lat": 8.183821,
+  "lon": 98.295252,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 8788.0,
+  "classes": {
+   "car": 5507.0,
+   "van": 947.0,
+   "bus": 653.0,
+   "truck": 855.0,
+   "moto": 826.0
+  },
+  "links": [
+   595
+  ],
+  "match_km": 0.151,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DOH 4353 km 0.6",
+  "source": "DOH",
+  "name": "ท่าฉัตรไชย - หมวดถลาง",
+  "lat": 8.19597,
+  "lon": 98.293787,
+  "located": "km post along OSM route (RL_Bus)",
+  "aadt": 2130.0,
+  "classes": {
+   "car": 560.0,
+   "van": 76.0,
+   "bus": 23.0,
+   "truck": 18.0,
+   "moto": 1453.0
+  },
+  "links": [
+   446
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.3001 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 43+500) -บ้านทุ่งทอง",
+  "lat": 7.9410825,
+  "lon": 98.3829448,
+  "located": "road midpoint",
+  "aadt": 4138.0,
+  "classes": null,
+  "links": [
+   404,
+   405
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.3015 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 35+200) - บ้านบางโจ",
+  "lat": 7.990945,
+  "lon": 98.331098,
+  "located": "road midpoint",
+  "aadt": 17379.0,
+  "classes": null,
+  "links": [
+   385,
+   384
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.3029 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 28+200) - บ้านเทพกระษัตรี",
+  "lat": 8.068769,
+  "lon": 98.3244704,
+  "located": "road midpoint",
+  "aadt": 1175.0,
+  "classes": null,
+  "links": [
+   1026,
+   1025
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.3030 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 40+000) - บ้านกะทู้",
+  "lat": 7.9643781,
+  "lon": 98.3657514,
+  "located": "road midpoint",
+  "aadt": 1993.0,
+  "classes": null,
+  "links": [
+   400,
+   401
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.3032 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 36+700) - บ้านม่าหนิก",
+  "lat": 7.9853121,
+  "lon": 98.3382725,
+  "located": "road midpoint",
+  "aadt": 4755.0,
+  "classes": null,
+  "links": [
+   1973,
+   1974
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.3033 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 14+000) - บ้านหมากปรก",
+  "lat": 8.1422651,
+  "lon": 98.3064859,
+  "located": "road midpoint",
+  "aadt": 2185.0,
+  "classes": null,
+  "links": [
+   243,
+   242
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.3034 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 402 (กม.ที่ 15+600) - บ้านทุ่งคา",
+  "lat": 8.1384671,
+  "lon": 98.3200706,
+  "located": "road midpoint",
+  "aadt": 862.0,
+  "classes": null,
+  "links": [
+   222,
+   223
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4003 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 3+950) -บ้านผักฉีด",
+  "lat": 8.0014207,
+  "lon": 98.395798,
+  "located": "road midpoint",
+  "aadt": 4022.0,
+  "classes": null,
+  "links": [
+   1178,
+   1179
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4005 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 16+000) - บ้านพารา",
+  "lat": 8.1174128,
+  "lon": 98.3741009,
+  "located": "road midpoint",
+  "aadt": 1912.0,
+  "classes": null,
+  "links": [
+   1833,
+   610
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4007 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 10+400) - บ้านอ่าวปอ",
+  "lat": 8.0679903,
+  "lon": 98.4244021,
+  "located": "road midpoint",
+  "aadt": 4547.0,
+  "classes": null,
+  "links": [
+   37,
+   38
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4009 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4024 (กม.ที่ 2+300) - บ้านกะตะ",
+  "lat": 7.7962438,
+  "lon": 98.3267893,
+  "located": "road midpoint",
+  "aadt": 21875.0,
+  "classes": null,
+  "links": [
+   146,
+   145
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4010 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4022 (กม.ที่ 1+200) - บ้านกะทู้",
+  "lat": 7.8775989,
+  "lon": 98.3550013,
+  "located": "road midpoint",
+  "aadt": 11624.0,
+  "classes": null,
+  "links": [
+   766,
+   500
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4018 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4031 (กม.ที่ 5+600) - บ้านโคกโตนด",
+  "lat": 8.0247649,
+  "lon": 98.2968005,
+  "located": "road midpoint",
+  "aadt": 9544.0,
+  "classes": null,
+  "links": [
+   1756,
+   1755
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4023 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4025 (กม.ที่ 3+200) - บ้านม่าหนิก",
+  "lat": 7.9668057,
+  "lon": 98.3451291,
+  "located": "road midpoint",
+  "aadt": 311.0,
+  "classes": null,
+  "links": [
+   2024,
+   2023
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4024 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4030 (กม.ที่ 2+100) - บ้านยา",
+  "lat": 8.0038631,
+  "lon": 98.3309531,
+  "located": "road midpoint",
+  "aadt": 2701.0,
+  "classes": null,
+  "links": [
+   802,
+   803
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4027 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4031 (กม.ที่ 8+750) - สายอุทยานในยาง",
+  "lat": 8.1021782,
+  "lon": 98.3004722,
+  "located": "road midpoint",
+  "aadt": 3487.0,
+  "classes": null,
+  "links": [
+   1015,
+   1016
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4031 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4027 (กม.ที่ 10+900) - บ้านบางโรง",
+  "lat": 8.091385,
+  "lon": 98.4345044,
+  "located": "road midpoint",
+  "aadt": 916.0,
+  "classes": null,
+  "links": [
+   126,
+   125
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4038 km None",
+  "source": "DRR",
+  "name": "แยกทางหลวงหมายเลข 4020 (กม.ที่ 4+180) - เขื่อนบางวาด",
+  "lat": 7.8847169,
+  "lon": 98.3312034,
+  "located": "road midpoint",
+  "aadt": 1492.0,
+  "classes": null,
+  "links": [
+   671,
+   670
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "DRR ภก.4055 km None",
+  "source": "DRR",
+  "name": "ถนนพระเมตตา",
+  "lat": 7.8885238,
+  "lon": 98.3000831,
+  "located": "road midpoint",
+  "aadt": 1958.0,
+  "classes": null,
+  "links": [
+   119,
+   120
+  ],
+  "match_km": 0.0,
+  "unit": "veh/day"
+ },
+ {
+  "id": "MB01",
+  "source": "Mahidol 2017",
+  "name": "Chao Fa East Rd, Ban Na Bon school",
+  "lat": 7.859,
+  "lon": 98.369,
+  "located": "approximate (landmark)",
+  "pcu_peak": 3338,
+  "pcu_peak_2025": 2268,
+  "growth": 0.68,
+  "hour": "08-09",
+  "links": [
+   2606,
+   2609
+  ],
+  "match_km": 0.231,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB02",
+  "source": "Mahidol 2017",
+  "name": "402 at Siam Niramit",
+  "lat": 7.9235,
+  "lon": 98.388,
+  "located": "approximate (landmark)",
+  "pcu_peak": 4298,
+  "pcu_peak_2025": 2921,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   3683,
+   3684
+  ],
+  "match_km": 0.869,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB03",
+  "source": "Mahidol 2017",
+  "name": "Sri Sutat Rd, Ko Sire monkey hill",
+  "lat": 7.879,
+  "lon": 98.41,
+  "located": "approximate (landmark)",
+  "pcu_peak": 1322,
+  "pcu_peak_2025": 898,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": null,
+  "match_km": null,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB08",
+  "source": "Mahidol 2017",
+  "name": "Sakdidet Rd, The Wide hotel",
+  "lat": 7.876,
+  "lon": 98.383,
+  "located": "approximate (landmark)",
+  "pcu_peak": 1239,
+  "pcu_peak_2025": 842,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   113,
+   112
+  ],
+  "match_km": 0.612,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB10",
+  "source": "Mahidol 2017",
+  "name": "Bangkok Rd",
+  "lat": 7.882,
+  "lon": 98.39,
+  "located": "approximate (landmark)",
+  "pcu_peak": 1650,
+  "pcu_peak_2025": 1121,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   19,
+   20
+  ],
+  "match_km": 0.308,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB11",
+  "source": "Mahidol 2017",
+  "name": "Ranong Rd",
+  "lat": 7.884,
+  "lon": 98.386,
+  "located": "approximate (landmark)",
+  "pcu_peak": 1038,
+  "pcu_peak_2025": 705,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   3559
+  ],
+  "match_km": 0.192,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB12",
+  "source": "Mahidol 2017",
+  "name": "Mae Luan Rd, Wat Khunchi",
+  "lat": 7.893,
+  "lon": 98.388,
+  "located": "approximate (landmark)",
+  "pcu_peak": 1482,
+  "pcu_peak_2025": 1007,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   2540,
+   2541
+  ],
+  "match_km": 0.447,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB13",
+  "source": "Mahidol 2017",
+  "name": "Thepkasattri Rd, Wat Sapam",
+  "lat": 7.948,
+  "lon": 98.393,
+  "located": "approximate (landmark)",
+  "pcu_peak": 3280,
+  "pcu_peak_2025": 2229,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   2325,
+   3348
+  ],
+  "match_km": 0.106,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB14",
+  "source": "Mahidol 2017",
+  "name": "4020 (Phuket - Kathu), Phae Ma Nam restaurant",
+  "lat": 7.895,
+  "lon": 98.356,
+  "located": "approximate (landmark)",
+  "pcu_peak": 2174,
+  "pcu_peak_2025": 1477,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   2899,
+   2898
+  ],
+  "match_km": 0.418,
+  "unit": "PCU/h"
+ },
+ {
+  "id": "MB16",
+  "source": "Mahidol 2017",
+  "name": "4021 at Phuket Bird Park",
+  "lat": 7.866,
+  "lon": 98.368,
+  "located": "approximate (landmark)",
+  "pcu_peak": 3176,
+  "pcu_peak_2025": 2158,
+  "growth": 0.68,
+  "hour": "peak",
+  "links": [
+   2615,
+   2610
+  ],
+  "match_km": 0.344,
+  "unit": "PCU/h"
+ }
+]

@@ -1,0 +1,5872 @@
+{
+ "scenario": "existing",
+ "params": {
+  "pop_min": 1000.0,
+  "place_km": 0.25,
+  "merge_km": 0.2,
+  "gap_dense_km": 0.4,
+  "gap_rural_km": 0.6,
+  "walk_kmh": 4.5,
+  "detour": 1.3,
+  "walk_max_km": 0.8,
+  "walk_min_km": 0.25,
+  "w_walk": 1.0,
+  "w_wait": 1.0,
+  "transfer_min": 7.5,
+  "transfer_km": 0.25,
+  "dwell_s": 25.0,
+  "bus_time_factor": 1.1,
+  "bus_vmax": 50.0,
+  "pcu_bus": 2.1,
+  "pcu_pothong": 1.5,
+  "fare": 15.0,
+  "peak_hours": 4.0,
+  "offpeak_hours": 11.0,
+  "layover": 0.1,
+  "cap_bus": 60.0,
+  "cap_pothong": 40.0,
+  "pax_per_vehicle_day": 45.75,
+  "new_service_constants": true,
+  "capacity_limit": true,
+  "pen_ev": 167.89000000000001,
+  "pen_lrt": 0.0
+ },
+ "asc": {
+  "res_car": -0.7609644887511529,
+  "res_moto": 4.339863087944846,
+  "res_none": -5.823083264085586,
+  "tour_thai": -5.930279732264276,
+  "tour_for": 10.75251445544802,
+  "hub": 6.676508814474271
+ },
+ "old_route_penalty_min": {
+  "res_car": 267.04,
+  "res_moto": 267.04,
+  "res_none": 267.04,
+  "tour_thai": 267.04,
+  "tour_for": 267.04,
+  "hub": 267.04
+ },
+ "riders_day": 9348,
+ "riders_demand_day": 9631,
+ "capacity_limit": {
+  "iterations": 12,
+  "excess_pax_h": 0.0,
+  "stretches_cut": 4
+ },
+ "boardings_day": 11440,
+ "transfers_per_rider": 0.224,
+ "segments": {
+  "res_car": {
+   "riders_day": 883,
+   "share_of_motorised": 0.0019
+  },
+  "res_moto": {
+   "riders_day": 1420,
+   "share_of_motorised": 0.002
+  },
+  "res_none": {
+   "riders_day": 1852,
+   "share_of_motorised": 0.0299
+  },
+  "tour_thai": {
+   "riders_day": 434,
+   "share_of_motorised": 0.0153
+  },
+  "tour_for": {
+   "riders_day": 3854,
+   "share_of_motorised": 0.0155
+  },
+  "hub": {
+   "riders_day": 905,
+   "share_of_motorised": 0.0066
+  }
+ },
+ "od_pairs_served_share": 0.106,
+ "trips_served_share": 0.573,
+ "pcu_trips_removed_peak": -8.3,
+ "vehicles_removed_day": {
+  "car": -37,
+  "moto": -5,
+  "taxi": -49,
+  "hired": -7,
+  "van": 0
+ },
+ "riders_gained_by_mode_day": {
+  "res_car:car:fuel": -13,
+  "res_car:moto:fuel": 0,
+  "res_moto:moto:fuel": -7,
+  "res_moto:car:fuel": -1,
+  "res_none:moto:fuel": 0,
+  "res_none:car:fuel": 0,
+  "res_none:taxi:ride": -4,
+  "tour_thai:taxi:street": -8,
+  "tour_thai:taxi:ride": 0,
+  "tour_thai:car:fuel": 0,
+  "tour_thai:car:rent": -7,
+  "tour_thai:moto:rent": 0,
+  "tour_thai:hired": -11,
+  "tour_for:taxi:street": -61,
+  "tour_for:taxi:ride": -3,
+  "tour_for:car:rent": -44,
+  "tour_for:moto:rent": -3,
+  "tour_for:van": 0,
+  "tour_for:hired": -84,
+  "hub:taxi:street": -15,
+  "hub:taxi:ride": -2,
+  "hub:van": 0,
+  "hub:car:fuel": 0,
+  "hub:car:rent": -12,
+  "hub:moto:fuel": 0,
+  "hub:moto:rent": -3,
+  "hub:hired": -5
+ },
+ "bus_pcu_km_peak": 2468,
+ "delay_pcu_h_peak": 1017.3,
+ "pcu_km_peak": 442668,
+ "km_vc_over_0_9": 16.3,
+ "max_vc": 1.85,
+ "fw": {
+  "iterations": 13,
+  "relative_gap": 8.710694015090404e-05
+ },
+ "fleet": 73,
+ "bus_km_day": 14281,
+ "lrt_riders_boardings_day": 0,
+ "routes": [
+  {
+   "route": "1-1",
+   "name": "Saphan Hin - Central Phuket (pothong)",
+   "headway_min": 20,
+   "km_round_trip": 21.4,
+   "stops": 52,
+   "boardings_day": 293,
+   "peak_load_pax_h": 8,
+   "peak_capacity_pax_h": 120,
+   "fleet": 4,
+   "bus_km_day": 610,
+   "run_min_round_trip": 66.1,
+   "stops_dirs": [
+    [
+     [
+      7.86932,
+      98.39386,
+      "start"
+     ],
+     [
+      7.86942,
+      98.39191,
+      "Vocational Education Phuket"
+     ],
+     [
+      7.87275,
+      98.39385,
+      "Phuket Public Library"
+     ],
+     [
+      7.87651,
+      98.39369,
+      "Phuket Samakkhi Association"
+     ],
+     [
+      7.87794,
+      98.39312,
+      "Somsak Clinic 2"
+     ],
+     [
+      7.87928,
+      98.39257,
+      "Soi Hub Ek"
+     ],
+     [
+      7.8823,
+      98.3926,
+      "Pearl Hotel"
+     ],
+     [
+      7.88364,
+      98.3928,
+      "Opp Royal City Hotel"
+     ],
+     [
+      7.88452,
+      98.39294,
+      "Phuket Provincial Bus Station"
+     ],
+     [
+      7.88533,
+      98.39307,
+      "Montri Hotel"
+     ],
+     [
+      7.88599,
+      98.39316,
+      "Sirikit Park (Opp Limeloght Community Mall)"
+     ],
+     [
+      7.88653,
+      98.39041,
+      "Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.89037,
+      98.38963,
+      "Opp Phuket Witthayalai School (Rd Chumphon)"
+     ],
+     [
+      7.89245,
+      98.38583,
+      "Provincial Police Phuket"
+     ],
+     [
+      7.89477,
+      98.38526,
+      "Opp Phuket Technical College"
+     ],
+     [
+      7.89757,
+      98.38391,
+      "Vachira Phuket Hospital"
+     ],
+     [
+      7.90092,
+      98.38135,
+      "Rd Yaowarat Soi 6"
+     ],
+     [
+      7.90433,
+      98.37766,
+      "Bangkok Hospital (Sam Kong)"
+     ],
+     [
+      7.90712,
+      98.37679,
+      "Opp Soi Paniang"
+     ],
+     [
+      7.9069,
+      98.37328,
+      "Yaowarat Soi 3 Junction"
+     ],
+     [
+      7.90603,
+      98.3691,
+      "Lotus Sam Kong (Rd Yaowarat)"
+     ],
+     [
+      7.90472,
+      98.36786,
+      "Lotus Samkong"
+     ],
+     [
+      7.89572,
+      98.36875,
+      "Opp Big C"
+     ],
+     [
+      7.89217,
+      98.36904,
+      "Baan And Beyond"
+     ],
+     [
+      7.89035,
+      98.36835,
+      "Central Phuket Floresta Bus Shelter"
+     ]
+    ],
+    [
+     [
+      7.89357,
+      98.36565,
+      "start"
+     ],
+     [
+      7.89121,
+      98.36694,
+      "Central Phuket Floresta Bus Shelter"
+     ],
+     [
+      7.89284,
+      98.3689,
+      "Central Festival (Rd Chalerm Phrakiat R.9)"
+     ],
+     [
+      7.89641,
+      98.36854,
+      "Big C"
+     ],
+     [
+      7.90437,
+      98.36772,
+      "Medicare"
+     ],
+     [
+      7.90595,
+      98.36834,
+      "Opp Lotus Sam Kong (Rd Yaowarat)"
+     ],
+     [
+      7.90697,
+      98.37347,
+      "Opp Yaowarat Soi 3"
+     ],
+     [
+      7.90493,
+      98.37771,
+      "Opp Bangkok Hospital"
+     ],
+     [
+      7.9029,
+      98.37785,
+      "Opp Government Savings Bank (Sam Kong)"
+     ],
+     [
+      7.90092,
+      98.38135,
+      "Opp Yaowarat Road Soi 6"
+     ],
+     [
+      7.89757,
+      98.38391,
+      "Opp Vachira Phuket Hospital"
+     ],
+     [
+      7.8951,
+      98.3851,
+      "Phuket Technical College"
+     ],
+     [
+      7.89192,
+      98.38584,
+      "Opp Phuket Provincial Police"
+     ],
+     [
+      7.89037,
+      98.38963,
+      "Phuket Witthayalai School (Rd Chumphon)"
+     ],
+     [
+      7.8868,
+      98.39038,
+      "Opp Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.88456,
+      98.39082,
+      "Old Town Junction"
+     ],
+     [
+      7.88357,
+      98.39121,
+      "Phuket Government Savings Bank"
+     ],
+     [
+      7.88352,
+      98.39221,
+      "Opp NBTC Phuket"
+     ],
+     [
+      7.88348,
+      98.39277,
+      "Opp Royal City Hotel"
+     ],
+     [
+      7.8823,
+      98.3926,
+      "Opp Pearl Hotel"
+     ],
+     [
+      7.88111,
+      98.39241,
+      "Opp Uthaisilp Optical Shop Rd Montri"
+     ],
+     [
+      7.87806,
+      98.39315,
+      "Opp Somsak Clinic 2"
+     ],
+     [
+      7.87644,
+      98.39376,
+      "Bang Niao Shrine"
+     ],
+     [
+      7.87579,
+      98.3938,
+      "Soi Saen Suk 1"
+     ],
+     [
+      7.87283,
+      98.39393,
+      "Opp Public Library"
+     ],
+     [
+      7.87208,
+      98.39395,
+      "Opp Customs Checkpoint"
+     ],
+     [
+      7.87005,
+      98.39422,
+      "Royal Thai Navy 3 Phuket"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1-2",
+   "name": "Ao Chalong pier - Super Cheap (pothong)",
+   "headway_min": 20,
+   "km_round_trip": 47.7,
+   "stops": 77,
+   "boardings_day": 445,
+   "peak_load_pax_h": 11,
+   "peak_capacity_pax_h": 120,
+   "fleet": 8,
+   "bus_km_day": 1359,
+   "run_min_round_trip": 136.8,
+   "stops_dirs": [
+    [
+     [
+      7.918,
+      98.39459,
+      "start"
+     ],
+     [
+      7.92032,
+      98.39552,
+      "Super Cheap Store"
+     ],
+     [
+      7.92691,
+      98.39553,
+      "Kasikorn Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.92416,
+      98.39601,
+      "Kietsin Village"
+     ],
+     [
+      7.92275,
+      98.39616,
+      "Soi Bang Chee Lao"
+     ],
+     [
+      7.92061,
+      98.39579,
+      "Opp Super Cheap (DR Mansion)"
+     ],
+     [
+      7.91794,
+      98.39473,
+      "Bus Terminal 2"
+     ],
+     [
+      7.91373,
+      98.39332,
+      "Soi Phatchani"
+     ],
+     [
+      7.90947,
+      98.39184,
+      "Big C Market"
+     ],
+     [
+      7.90746,
+      98.39084,
+      "Ratsada Hotel (Rd Thep Krasattri)"
+     ],
+     [
+      7.90665,
+      98.3903,
+      "Mission Hospital"
+     ],
+     [
+      7.90338,
+      98.38856,
+      "Opp Kanchana Uthit Rd."
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Phuket Technology College"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Satri Phuket School (Rd 402)"
+     ],
+     [
+      7.89108,
+      98.39192,
+      "Phuket Municipal Waterworks"
+     ],
+     [
+      7.88996,
+      98.39772,
+      "Provincial Hall Phuket (Old) Shelter"
+     ],
+     [
+      7.8881,
+      98.3983,
+      "Opp Phuket Municipality"
+     ],
+     [
+      7.88589,
+      98.39893,
+      "Rd Surin Soi 2"
+     ],
+     [
+      7.88274,
+      98.39991,
+      "Mazda Center"
+     ],
+     [
+      7.88318,
+      98.39552,
+      "Krung Thai Bank"
+     ],
+     [
+      7.88324,
+      98.39492,
+      "Royal City Hotel"
+     ],
+     [
+      7.87936,
+      98.3932,
+      "Phuket Expo (Rd Dilok)"
+     ],
+     [
+      7.87718,
+      98.39431,
+      "Nr Bang Niao Four Junction"
+     ],
+     [
+      7.87644,
+      98.39376,
+      "Bang Niao Shrine"
+     ],
+     [
+      7.87584,
+      98.39373,
+      "Soi Saen Suk 1"
+     ],
+     [
+      7.8774,
+      98.38707,
+      "Krua Muang Lung Restaurant (Rd Pool Phon)"
+     ],
+     [
+      7.87915,
+      98.38521,
+      "PTT Gas Station (Rd Phoon Phon)"
+     ],
+     [
+      7.87906,
+      98.38118,
+      "ESSO Gas Station"
+     ],
+     [
+      7.87569,
+      98.37916,
+      "PPAO Baan Taladnua School (Rd Chao Fa)"
+     ],
+     [
+      7.87109,
+      98.38015,
+      "Chid Cushion Shop (Rd Sakdidej)"
+     ],
+     [
+      7.86729,
+      98.38056,
+      "Khon 101 Restaurant"
+     ],
+     [
+      7.86618,
+      98.38052,
+      "Nattakan Driving School"
+     ],
+     [
+      7.86266,
+      98.38041,
+      "Lek 101 Restaurant"
+     ],
+     [
+      7.86264,
+      98.36991,
+      "Grocery (Chaofa Branch)"
+     ],
+     [
+      7.85831,
+      98.36467,
+      "Phuket Villa 3 Village"
+     ],
+     [
+      7.85381,
+      98.35594,
+      "Opp PPAO Phuket Nabon School"
+     ],
+     [
+      7.84762,
+      98.35127,
+      "Opp Robinson Chalong"
+     ],
+     [
+      7.83156,
+      98.34524,
+      "Opp Phuket Regional Revenue Office 2"
+     ],
+     [
+      7.82315,
+      98.34171,
+      "Chalong Police Station"
+     ],
+     [
+      7.82041,
+      98.3441,
+      "Chalong Pier"
+     ],
+     [
+      7.82028,
+      98.34456,
+      "end"
+     ]
+    ],
+    [
+     [
+      7.82028,
+      98.34456,
+      "start"
+     ],
+     [
+      7.82041,
+      98.3441,
+      "Chalong Pier"
+     ],
+     [
+      7.82315,
+      98.34171,
+      "Chalong Police Station"
+     ],
+     [
+      7.83156,
+      98.34524,
+      "Phuket Regional Revenue Office 2"
+     ],
+     [
+      7.84762,
+      98.35127,
+      "Robinson Chalong"
+     ],
+     [
+      7.85367,
+      98.35569,
+      "PPAO Phuket Nabon School"
+     ],
+     [
+      7.85757,
+      98.36115,
+      "Eak Karn Yang Shop Bus Shelter"
+     ],
+     [
+      7.85898,
+      98.36543,
+      "Lotus Chaofah"
+     ],
+     [
+      7.86265,
+      98.36986,
+      "Opp Grocery (Chaofa Branch)"
+     ],
+     [
+      7.86139,
+      98.37341,
+      "Opp Laem Chan Health Center (Rd Phattana Thongtin)"
+     ],
+     [
+      7.85998,
+      98.37573,
+      "Thanthong 5 Village (Rd Phattana Thongtin)"
+     ],
+     [
+      7.86148,
+      98.3804,
+      "TMT Mobile Shop (Rd Sakdidej)"
+     ],
+     [
+      7.8664,
+      98.38046,
+      "Kwang Tung Cemetery Bus Shelter"
+     ],
+     [
+      7.87137,
+      98.37984,
+      "Nr Art In Frame Gallery (Rd Sakdidej)"
+     ],
+     [
+      7.87551,
+      98.37907,
+      "Opp PPAO Baan Taladnua School"
+     ],
+     [
+      7.8796,
+      98.3818,
+      "Sign Shop (Rd Bangkok)"
+     ],
+     [
+      7.87929,
+      98.38519,
+      "Municipality Phuket School (Rd Phoon Phon)"
+     ],
+     [
+      7.87735,
+      98.38728,
+      "Ko Bank Saeb Isaan (Rd Pool Phon)"
+     ],
+     [
+      7.87004,
+      98.39417,
+      "Vocational Education Phuket"
+     ],
+     [
+      7.87275,
+      98.39385,
+      "Phuket Public Library"
+     ],
+     [
+      7.87651,
+      98.39369,
+      "Phuket Samakkhi Association"
+     ],
+     [
+      7.87756,
+      98.39539,
+      "Farmers' Market"
+     ],
+     [
+      7.87795,
+      98.39627,
+      "Opp Expo (Phuket Square)"
+     ],
+     [
+      7.8832,
+      98.39979,
+      "Shell Gas Station"
+     ],
+     [
+      7.88386,
+      98.39956,
+      "Opp Surin Soi 3"
+     ],
+     [
+      7.88968,
+      98.3978,
+      "Chai Stadium"
+     ],
+     [
+      7.8902,
+      98.39643,
+      "Opp Provincial Court Phuket"
+     ],
+     [
+      7.89108,
+      98.39192,
+      "Opp Waterworks Office"
+     ],
+     [
+      7.89075,
+      98.39067,
+      "Stree Phuket School"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Phuket Witthayalai School"
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Opp Phuket Technology College"
+     ],
+     [
+      7.9061,
+      98.3898,
+      "Krungthai Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.90815,
+      98.39116,
+      "Phuket Rajabhat University"
+     ],
+     [
+      7.91024,
+      98.39201,
+      "Big C Market Thepkrasattri"
+     ],
+     [
+      7.914,
+      98.39325,
+      "Opp Soi Phatchani (Bang Chi Lao)"
+     ],
+     [
+      7.91674,
+      98.39405,
+      "Opp Bus Terminal 2"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1-3",
+   "name": "Rassada pier - The Mall / water park (pothong)",
+   "headway_min": 20,
+   "km_round_trip": 33.3,
+   "stops": 57,
+   "boardings_day": 475,
+   "peak_load_pax_h": 12,
+   "peak_capacity_pax_h": 120,
+   "fleet": 6,
+   "bus_km_day": 948,
+   "run_min_round_trip": 91.3,
+   "stops_dirs": [
+    [
+     [
+      7.87505,
+      98.4179,
+      "start"
+     ],
+     [
+      7.88063,
+      98.41229,
+      "Rassada Pier Junction"
+     ],
+     [
+      7.88136,
+      98.40873,
+      "Chalermprakiat 50 Years Library (Rd Anuphas Phuket Kan)"
+     ],
+     [
+      7.88256,
+      98.40479,
+      "PPAO Hospital (Rd Anuphas Phuket Kan)"
+     ],
+     [
+      7.88126,
+      98.40123,
+      "Rd Sri Sena"
+     ],
+     [
+      7.88199,
+      98.40017,
+      "Mazda Center (Rd Surin)"
+     ],
+     [
+      7.88274,
+      98.39991,
+      "Mazda Center"
+     ],
+     [
+      7.88318,
+      98.39552,
+      "Krung Thai Bank"
+     ],
+     [
+      7.88324,
+      98.39492,
+      "Royal City Hotel"
+     ],
+     [
+      7.88533,
+      98.39307,
+      "Montri Hotel"
+     ],
+     [
+      7.88599,
+      98.39316,
+      "Sirikit Park (Opp Limeloght Community Mall)"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Phuket Witthayalai School"
+     ],
+     [
+      7.89624,
+      98.38811,
+      "Opp Pawn Shop"
+     ],
+     [
+      7.89604,
+      98.38621,
+      "Opp Witthayasathit School"
+     ],
+     [
+      7.8951,
+      98.3851,
+      "Phuket Technical College"
+     ],
+     [
+      7.89192,
+      98.38584,
+      "Opp Phuket Provincial Police"
+     ],
+     [
+      7.89037,
+      98.38592,
+      "Merlin Hotel (Rd Yaowarat)"
+     ],
+     [
+      7.88884,
+      98.38449,
+      "Opp Soi Phitak Thawip"
+     ],
+     [
+      7.88813,
+      98.38073,
+      "Chino Inn Hotel"
+     ],
+     [
+      7.88752,
+      98.37692,
+      "Mitsibishi Center (Rd Maeluan)"
+     ],
+     [
+      7.88716,
+      98.37463,
+      "Opp Soi Hong Leng Uthit"
+     ],
+     [
+      7.88736,
+      98.37277,
+      "Opp Bangkok Frame Shop"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Opp Surakul Stadium"
+     ],
+     [
+      7.89284,
+      98.3689,
+      "Central Festival (Rd Chalerm Phrakiat R.9)"
+     ],
+     [
+      7.89641,
+      98.36854,
+      "Big C"
+     ],
+     [
+      7.90477,
+      98.36763,
+      "Medicare"
+     ],
+     [
+      7.90473,
+      98.36357,
+      "Andamanda Water Park"
+     ],
+     [
+      7.90818,
+      98.3497,
+      "Kathu Fresh Market"
+     ],
+     [
+      7.91091,
+      98.34712,
+      "Baan Kathu Community School 2"
+     ]
+    ],
+    [
+     [
+      7.90947,
+      98.34769,
+      "start"
+     ],
+     [
+      7.90826,
+      98.34974,
+      "Opp Kathu Fresh Market"
+     ],
+     [
+      7.90825,
+      98.35321,
+      "Heritage Village"
+     ],
+     [
+      7.90481,
+      98.36355,
+      "Opp Andamanda Water Park"
+     ],
+     [
+      7.90472,
+      98.36786,
+      "Lotus Samkong"
+     ],
+     [
+      7.89572,
+      98.36875,
+      "Opp Big C"
+     ],
+     [
+      7.89221,
+      98.3691,
+      "Baan And Beyond"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Surakul Stadium"
+     ],
+     [
+      7.88723,
+      98.37509,
+      "Soi Hong Leng Uhis"
+     ],
+     [
+      7.88818,
+      98.38103,
+      "Opp Sino Inn Hotel"
+     ],
+     [
+      7.88884,
+      98.38449,
+      "Soi Phitak Thawip"
+     ],
+     [
+      7.89245,
+      98.38583,
+      "Provincial Police Phuket"
+     ],
+     [
+      7.89477,
+      98.38526,
+      "Opp Phuket Technical College"
+     ],
+     [
+      7.89609,
+      98.38677,
+      "Witthayasathit School"
+     ],
+     [
+      7.89624,
+      98.38811,
+      "Pawn Shop"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Satri Phuket School (Rd 402)"
+     ],
+     [
+      7.8868,
+      98.39038,
+      "Opp Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.88456,
+      98.39082,
+      "Old Town Junction"
+     ],
+     [
+      7.88357,
+      98.39121,
+      "Phuket Government Savings Bank"
+     ],
+     [
+      7.88352,
+      98.39221,
+      "Opp NBTC Phuket"
+     ],
+     [
+      7.88333,
+      98.3941,
+      "Opp Royal City Hotel"
+     ],
+     [
+      7.88318,
+      98.39552,
+      "Phuket Provincial Bus Station"
+     ],
+     [
+      7.8831,
+      98.39632,
+      "Royal Sport Land"
+     ],
+     [
+      7.88281,
+      98.39918,
+      "Shell Gas Station"
+     ],
+     [
+      7.88199,
+      98.40017,
+      "Opp Mazda Center (Rd Surin)"
+     ],
+     [
+      7.88256,
+      98.40479,
+      "Opp PPAO Hospital (Rd Anuphas Phuket Kan)"
+     ],
+     [
+      7.88136,
+      98.40873,
+      "Opp Library Chalermprakiat 50 Years (Rd Anuphas Phuket Kan)"
+     ],
+     [
+      7.87505,
+      98.4179,
+      "end"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "P-A",
+   "name": "Patong loop A, blue (pothong)",
+   "headway_min": 30,
+   "km_round_trip": 8.5,
+   "stops": 8,
+   "boardings_day": 203,
+   "peak_load_pax_h": 5,
+   "peak_capacity_pax_h": 80,
+   "fleet": 1,
+   "bus_km_day": 162,
+   "run_min_round_trip": 21.2,
+   "stops_dirs": [
+    [
+     [
+      7.89722,
+      98.29967,
+      "start"
+     ],
+     [
+      7.90603,
+      98.29787,
+      "Opp Four Points Hotel Patong"
+     ],
+     [
+      7.90515,
+      98.30101,
+      "Khok Makham Intersection"
+     ],
+     [
+      7.89937,
+      98.30003,
+      "Indigo Hotel"
+     ],
+     [
+      7.8911,
+      98.29767,
+      "Patong Electric Authority"
+     ],
+     [
+      7.88816,
+      98.29537,
+      "Soi Rasdrutthit 200 Pi 2"
+     ],
+     [
+      7.88729,
+      98.29123,
+      "Patong Parking Area"
+     ],
+     [
+      7.89722,
+      98.29967,
+      "end"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "P-B",
+   "name": "Patong loop B, green (pothong)",
+   "headway_min": 30,
+   "km_round_trip": 9.3,
+   "stops": 6,
+   "boardings_day": 55,
+   "peak_load_pax_h": 2,
+   "peak_capacity_pax_h": 80,
+   "fleet": 1,
+   "bus_km_day": 176,
+   "run_min_round_trip": 22.2,
+   "stops_dirs": [
+    [
+     [
+      7.89722,
+      98.29967,
+      "start"
+     ],
+     [
+      7.90603,
+      98.29787,
+      "Opp Four Points Hotel Patong"
+     ],
+     [
+      7.90515,
+      98.30101,
+      "Khok Makham Intersection"
+     ],
+     [
+      7.90398,
+      98.30498,
+      "Government Savings Bank Patong Branch"
+     ],
+     [
+      7.88276,
+      98.29334,
+      "Malin Plaza Market"
+     ],
+     [
+      7.89722,
+      98.29967,
+      "end"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1811",
+   "name": "Phuket - Tha Chatchai",
+   "headway_min": 30,
+   "km_round_trip": 94.6,
+   "stops": 72,
+   "boardings_day": 1557,
+   "peak_load_pax_h": 38,
+   "peak_capacity_pax_h": 80,
+   "fleet": 7,
+   "bus_km_day": 1797,
+   "run_min_round_trip": 170.0,
+   "stops_dirs": [
+    [
+     [
+      7.88487,
+      98.38746,
+      "start"
+     ],
+     [
+      7.88597,
+      98.38918,
+      "Mongkolnimit Temple"
+     ],
+     [
+      7.88593,
+      98.39041,
+      "Tua Pho Intersection"
+     ],
+     [
+      7.88641,
+      98.39042,
+      "Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Phuket Witthayalai School"
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Opp Phuket Technology College"
+     ],
+     [
+      7.9061,
+      98.3898,
+      "Krungthai Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.90815,
+      98.39116,
+      "Phuket Rajabhat University"
+     ],
+     [
+      7.91024,
+      98.39201,
+      "Big C Market Thepkrasattri"
+     ],
+     [
+      7.914,
+      98.39325,
+      "Opp Soi Phatchani (Bang Chi Lao)"
+     ],
+     [
+      7.918,
+      98.39459,
+      "Opp Bus Terminal 2"
+     ],
+     [
+      7.92032,
+      98.39552,
+      "Super Cheap Store"
+     ],
+     [
+      7.92691,
+      98.39553,
+      "Kasikorn Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.93726,
+      98.39515,
+      "Baan Sapam School"
+     ],
+     [
+      7.95923,
+      98.38347,
+      "Opp Muslim School Bus Shelter"
+     ],
+     [
+      7.96718,
+      98.37313,
+      "Isuzu Kohkaew"
+     ],
+     [
+      7.97769,
+      98.3672,
+      "Baan Tharuea School"
+     ],
+     [
+      7.97993,
+      98.36488,
+      "Opp Taruaa Police Booth Bus Shelter"
+     ],
+     [
+      7.9819,
+      98.36287,
+      "Robinson Thalang"
+     ],
+     [
+      7.98236,
+      98.3624,
+      "Shell Gas Station (Tahruaa)"
+     ],
+     [
+      7.98789,
+      98.35691,
+      "Thaiwatsadu Thalang"
+     ],
+     [
+      7.99228,
+      98.35362,
+      "Sinsuk Thani Village"
+     ],
+     [
+      8.00468,
+      98.34424,
+      "Baan Lipon School"
+     ],
+     [
+      8.02049,
+      98.33586,
+      "Makro Thalang"
+     ],
+     [
+      8.02649,
+      98.33323,
+      "Phra Nang Sang Temple"
+     ],
+     [
+      8.03496,
+      98.33345,
+      "Thalang Public Health"
+     ],
+     [
+      8.05291,
+      98.33836,
+      "Mud Dok Khao Traffic Light Junction"
+     ],
+     [
+      8.0666,
+      98.34214,
+      "Muang Thalang School"
+     ],
+     [
+      8.0886,
+      98.3411,
+      "Opp Highway Police Post"
+     ],
+     [
+      8.11229,
+      98.33522,
+      "Baan Muang Mai Bus Shelter (Entrance Old Stadium)"
+     ],
+     [
+      8.13485,
+      98.34091,
+      "Bus Shelter Nr Sky Bridge Opp School Ban Maak Prok"
+     ],
+     [
+      8.15457,
+      98.33796,
+      "Baan Koh En Bus Shelter"
+     ],
+     [
+      8.15756,
+      98.31533,
+      "Hong Yok Bamrung School Sky Bridge Bef Hong Yok Mobile Shop"
+     ],
+     [
+      8.1753,
+      98.2982,
+      "Administrative Court Phuket (Phuket Riding Club)"
+     ],
+     [
+      8.18057,
+      98.29942,
+      "Baan Mai Khaw Bus Stop"
+     ],
+     [
+      8.19664,
+      98.29651,
+      "Thachatchai Bus Stop"
+     ]
+    ],
+    [
+     [
+      8.19596,
+      98.29636,
+      "start"
+     ],
+     [
+      8.18524,
+      98.29804,
+      "Phuket City Gate Bus Shelter"
+     ],
+     [
+      8.17589,
+      98.29839,
+      "Entrance Ban Hin Luk Diao (Opp Administrative Court Phuket)"
+     ],
+     [
+      8.15772,
+      98.31533,
+      "Opp Hong Yok Bamrung School Sky Bridge"
+     ],
+     [
+      8.15325,
+      98.33868,
+      "Baan Koh En Ao To Khun Panich"
+     ],
+     [
+      8.13442,
+      98.34103,
+      "Baan Maak Prok School"
+     ],
+     [
+      8.11218,
+      98.3354,
+      "Baan Muang Mai Side Opp Old Airport"
+     ],
+     [
+      8.0879,
+      98.34166,
+      "Highway Police Post"
+     ],
+     [
+      8.06699,
+      98.34224,
+      "Agricultural Research Development Center"
+     ],
+     [
+      8.05049,
+      98.33775,
+      "Mud Dok Khao Junction"
+     ],
+     [
+      8.03426,
+      98.33354,
+      "Opp Thalang Public Health"
+     ],
+     [
+      8.03309,
+      98.33348,
+      "Prathong Temple"
+     ],
+     [
+      8.03119,
+      98.3334,
+      "Thalang District Office"
+     ],
+     [
+      8.02669,
+      98.33334,
+      "Opp Phra Nang Sang Temple"
+     ],
+     [
+      8.02151,
+      98.33551,
+      "Lotus Thalang"
+     ],
+     [
+      8.00514,
+      98.34407,
+      "Opp Ban Lipon School"
+     ],
+     [
+      7.98007,
+      98.36499,
+      "Monument Junction Uthen Thawai Shelter (Bef Thalang Council)"
+     ],
+     [
+      7.97784,
+      98.36728,
+      "Opp Baan Tharuea School"
+     ],
+     [
+      7.95925,
+      98.38365,
+      "Muslim School Bus Shelter"
+     ],
+     [
+      7.93721,
+      98.39531,
+      "Sky Bridge Bef Temple Sapam"
+     ],
+     [
+      7.92416,
+      98.39601,
+      "Kietsin Village"
+     ],
+     [
+      7.92275,
+      98.39616,
+      "Soi Bang Chee Lao"
+     ],
+     [
+      7.92061,
+      98.39579,
+      "Opp Super Cheap (DR Mansion)"
+     ],
+     [
+      7.91794,
+      98.39473,
+      "Bus Terminal 2"
+     ],
+     [
+      7.91373,
+      98.39332,
+      "Soi Phatchani"
+     ],
+     [
+      7.90947,
+      98.39184,
+      "Big C Market"
+     ],
+     [
+      7.90746,
+      98.39084,
+      "Ratsada Hotel (Rd Thep Krasattri)"
+     ],
+     [
+      7.90665,
+      98.3903,
+      "Mission Hospital"
+     ],
+     [
+      7.90338,
+      98.38856,
+      "Opp Kanchana Uthit Rd."
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Phuket Technology College"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Satri Phuket School (Rd 402)"
+     ],
+     [
+      7.8868,
+      98.39038,
+      "Opp Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.88456,
+      98.39082,
+      "Old Town Junction"
+     ],
+     [
+      7.883,
+      98.39023,
+      "Thaworn Hotel"
+     ],
+     [
+      7.88311,
+      98.38904,
+      "Krungsri Bank"
+     ],
+     [
+      7.88317,
+      98.38789,
+      "Opp Krung Thai Bank"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1812",
+   "name": "Phuket - Kamala",
+   "headway_min": 120,
+   "km_round_trip": 60.8,
+   "stops": 70,
+   "boardings_day": 182,
+   "peak_load_pax_h": 8,
+   "peak_capacity_pax_h": 20,
+   "fleet": 2,
+   "bus_km_day": 289,
+   "run_min_round_trip": 137.9,
+   "stops_dirs": [
+    [
+     [
+      7.88487,
+      98.38746,
+      "start"
+     ],
+     [
+      7.88336,
+      98.38735,
+      "Down Town Bus Stop"
+     ],
+     [
+      7.88597,
+      98.38918,
+      "Mongkolnimit Temple"
+     ],
+     [
+      7.88593,
+      98.39041,
+      "Tua Pho Intersection"
+     ],
+     [
+      7.88641,
+      98.39042,
+      "Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Phuket Witthayalai School"
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Opp Phuket Technology College"
+     ],
+     [
+      7.9061,
+      98.3898,
+      "Krungthai Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.90815,
+      98.39116,
+      "Phuket Rajabhat University"
+     ],
+     [
+      7.91024,
+      98.39201,
+      "Big C Market Thepkrasattri"
+     ],
+     [
+      7.914,
+      98.39325,
+      "Opp Soi Phatchani (Bang Chi Lao)"
+     ],
+     [
+      7.918,
+      98.39459,
+      "Opp Bus Terminal 2"
+     ],
+     [
+      7.92032,
+      98.39552,
+      "Super Cheap Store"
+     ],
+     [
+      7.92691,
+      98.39553,
+      "Kasikorn Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.93726,
+      98.39515,
+      "Baan Sapam School"
+     ],
+     [
+      7.95923,
+      98.38347,
+      "Opp Muslim School Bus Shelter"
+     ],
+     [
+      7.96718,
+      98.37313,
+      "Isuzu Kohkaew"
+     ],
+     [
+      7.97769,
+      98.3672,
+      "Baan Tharuea School"
+     ],
+     [
+      7.97993,
+      98.36488,
+      "Opp Taruaa Police Booth Bus Shelter"
+     ],
+     [
+      7.9801,
+      98.36294,
+      "7-11 (Baan Tharuaa Branch)"
+     ],
+     [
+      7.97965,
+      98.33297,
+      "Baan Ma Nik School"
+     ],
+     [
+      7.98403,
+      98.32158,
+      "Supercheap Bangjo"
+     ],
+     [
+      7.9853,
+      98.32025,
+      "Bang Jo Pharmacy"
+     ],
+     [
+      7.98844,
+      98.3115,
+      "Opp Chengtalay Temple"
+     ],
+     [
+      7.98668,
+      98.30219,
+      "Opp Lotus Cherng Talay"
+     ],
+     [
+      7.98592,
+      98.30218,
+      "Cherngtalay Municipality"
+     ],
+     [
+      7.97898,
+      98.29019,
+      "Opp 7-1  Soi Bangtao 12"
+     ],
+     [
+      7.9766,
+      98.2841,
+      "Opp Soi Surin Beach 4"
+     ],
+     [
+      7.97537,
+      98.28068,
+      "Opp Surin Beach"
+     ],
+     [
+      7.96236,
+      98.28467,
+      "Opp Inter Continental Phuket Hotel"
+     ],
+     [
+      7.95728,
+      98.28433,
+      "Opp Kamala Kubor"
+     ],
+     [
+      7.95417,
+      98.28672,
+      "Rd Hua Khuan Nuea"
+     ],
+     [
+      7.95033,
+      98.28579,
+      "Opp Kamala Post Office"
+     ],
+     [
+      7.9467,
+      98.27973,
+      "Opp Bangkok Bank (Kamala)"
+     ],
+     [
+      7.94729,
+      98.28044,
+      "Big C Kamala"
+     ],
+     [
+      7.95032,
+      98.28562,
+      "Kamala Post Office"
+     ]
+    ],
+    [
+     [
+      7.95041,
+      98.28573,
+      "start"
+     ],
+     [
+      7.9541,
+      98.2867,
+      "Opp Rd Hua Khuan Nuea"
+     ],
+     [
+      7.95728,
+      98.28433,
+      "Kamala Kubor"
+     ],
+     [
+      7.96083,
+      98.28469,
+      "Cafe Del Mar"
+     ],
+     [
+      7.97537,
+      98.28068,
+      "Surin Beach"
+     ],
+     [
+      7.9766,
+      98.2841,
+      "Soi Had Surin 4"
+     ],
+     [
+      7.97898,
+      98.29019,
+      "7-11 Bang Tao (Bang Tao Soi 12)"
+     ],
+     [
+      7.98575,
+      98.30209,
+      "Lotus Cherng Talay"
+     ],
+     [
+      7.98912,
+      98.307,
+      "Cherngtalay Police Station"
+     ],
+     [
+      7.98844,
+      98.3115,
+      "Cherng Talay Temple"
+     ],
+     [
+      7.9853,
+      98.32025,
+      "Baan Pla (Bang Jo Junction)"
+     ],
+     [
+      7.98403,
+      98.32158,
+      "Opp Supercheap Bangjo"
+     ],
+     [
+      7.97972,
+      98.33334,
+      "7-11 Opp School Ban Ma Nik"
+     ],
+     [
+      7.98018,
+      98.3629,
+      "Robinson (Baan Taruaa)"
+     ],
+     [
+      7.98007,
+      98.36499,
+      "Monument Junction Uthen Thawai Shelter (Bef Thalang Council)"
+     ],
+     [
+      7.97784,
+      98.36728,
+      "Opp Baan Tharuea School"
+     ],
+     [
+      7.95925,
+      98.38365,
+      "Muslim School Bus Shelter"
+     ],
+     [
+      7.93721,
+      98.39531,
+      "Sky Bridge Bef Temple Sapam"
+     ],
+     [
+      7.92416,
+      98.39601,
+      "Kietsin Village"
+     ],
+     [
+      7.92275,
+      98.39616,
+      "Soi Bang Chee Lao"
+     ],
+     [
+      7.92061,
+      98.39579,
+      "Opp Super Cheap (DR Mansion)"
+     ],
+     [
+      7.91794,
+      98.39473,
+      "Bus Terminal 2"
+     ],
+     [
+      7.91373,
+      98.39332,
+      "Soi Phatchani"
+     ],
+     [
+      7.90947,
+      98.39184,
+      "Big C Market"
+     ],
+     [
+      7.90746,
+      98.39084,
+      "Ratsada Hotel (Rd Thep Krasattri)"
+     ],
+     [
+      7.90665,
+      98.3903,
+      "Mission Hospital"
+     ],
+     [
+      7.90338,
+      98.38856,
+      "Opp Kanchana Uthit Rd."
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Phuket Technology College"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Satri Phuket School (Rd 402)"
+     ],
+     [
+      7.8868,
+      98.39038,
+      "Opp Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.88456,
+      98.39082,
+      "Old Town Junction"
+     ],
+     [
+      7.883,
+      98.39023,
+      "Thaworn Hotel"
+     ],
+     [
+      7.88311,
+      98.38904,
+      "Krungsri Bank"
+     ],
+     [
+      7.88317,
+      98.38789,
+      "Opp Krung Thai Bank"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1813",
+   "name": "Phuket - Ao Bang Rong",
+   "headway_min": 120,
+   "km_round_trip": 57.3,
+   "stops": 58,
+   "boardings_day": 260,
+   "peak_load_pax_h": 16,
+   "peak_capacity_pax_h": 20,
+   "fleet": 2,
+   "bus_km_day": 272,
+   "run_min_round_trip": 115.0,
+   "stops_dirs": [
+    [
+     [
+      7.88487,
+      98.38746,
+      "start"
+     ],
+     [
+      7.88336,
+      98.38735,
+      "Down Town Bus Stop"
+     ],
+     [
+      7.88597,
+      98.38918,
+      "Mongkolnimit Temple"
+     ],
+     [
+      7.88593,
+      98.39041,
+      "Tua Pho Intersection"
+     ],
+     [
+      7.88641,
+      98.39042,
+      "Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Phuket Witthayalai School"
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Opp Phuket Technology College"
+     ],
+     [
+      7.9061,
+      98.3898,
+      "Krungthai Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.90815,
+      98.39116,
+      "Phuket Rajabhat University"
+     ],
+     [
+      7.91024,
+      98.39201,
+      "Big C Market Thepkrasattri"
+     ],
+     [
+      7.914,
+      98.39325,
+      "Opp Soi Phatchani (Bang Chi Lao)"
+     ],
+     [
+      7.918,
+      98.39459,
+      "Opp Bus Terminal 2"
+     ],
+     [
+      7.92032,
+      98.39552,
+      "Super Cheap Store"
+     ],
+     [
+      7.92691,
+      98.39553,
+      "Kasikorn Bank (Rd Thepkrasattri)"
+     ],
+     [
+      7.93726,
+      98.39515,
+      "Baan Sapam School"
+     ],
+     [
+      7.95923,
+      98.38347,
+      "Opp Muslim School Bus Shelter"
+     ],
+     [
+      7.96718,
+      98.37313,
+      "Isuzu Kohkaew"
+     ],
+     [
+      7.97769,
+      98.3672,
+      "Baan Tharuea School"
+     ],
+     [
+      7.97993,
+      98.36488,
+      "Opp Taruaa Police Booth Bus Shelter"
+     ],
+     [
+      7.98172,
+      98.36458,
+      "Opp Royal Gems Paragon"
+     ],
+     [
+      7.9939,
+      98.38504,
+      "Entrance Kindergarten Pa Khlok Municipality (Soi Na Nuea)"
+     ],
+     [
+      8.00084,
+      98.39189,
+      "Opp 7-11 Ya Mu Junction (Mosque Ban Phak Chit)"
+     ],
+     [
+      8.01413,
+      98.39878,
+      "Opp Pa Khlok Temple"
+     ],
+     [
+      8.02476,
+      98.40123,
+      "Opp Pa Khlok market"
+     ],
+     [
+      8.03078,
+      98.40145,
+      "Pa Khlok Weekend Market"
+     ],
+     [
+      8.04968,
+      98.41571,
+      "Bangrong Bus Stop"
+     ],
+     [
+      8.04915,
+      98.41592,
+      "end"
+     ]
+    ],
+    [
+     [
+      8.04915,
+      98.41592,
+      "start"
+     ],
+     [
+      8.04968,
+      98.41571,
+      "Bangrong Bus Stop"
+     ],
+     [
+      8.05069,
+      98.40962,
+      "OK 20 Shop Bangrong Nr Mosque Bangrong"
+     ],
+     [
+      8.04303,
+      98.40569,
+      "KT Engine Parts (Bang Paeo)"
+     ],
+     [
+      8.03076,
+      98.40155,
+      "Ban Pa Khlok School"
+     ],
+     [
+      8.02472,
+      98.40134,
+      "Engine Parts Shop Opp Weekend Market Pa Khlok"
+     ],
+     [
+      8.0126,
+      98.39861,
+      "Pa Khlok Municipality"
+     ],
+     [
+      8.00087,
+      98.39199,
+      "Ya Mu Three Junction"
+     ],
+     [
+      7.99463,
+      98.38664,
+      "Construction Materials Shop Opp Kindergarten Municipal Tambol Pa Khlok"
+     ],
+     [
+      7.99033,
+      98.37434,
+      "Bang Ka Four Junction"
+     ],
+     [
+      7.98162,
+      98.36466,
+      "Royal Gems Paragon"
+     ],
+     [
+      7.98007,
+      98.36499,
+      "Monument Junction Uthen Thawai Shelter (Bef Thalang Council)"
+     ],
+     [
+      7.97784,
+      98.36728,
+      "Opp Baan Tharuea School"
+     ],
+     [
+      7.95925,
+      98.38365,
+      "Muslim School Bus Shelter"
+     ],
+     [
+      7.93721,
+      98.39531,
+      "Sky Bridge Bef Temple Sapam"
+     ],
+     [
+      7.92416,
+      98.39601,
+      "Kietsin Village"
+     ],
+     [
+      7.92275,
+      98.39616,
+      "Soi Bang Chee Lao"
+     ],
+     [
+      7.92061,
+      98.39579,
+      "Opp Super Cheap (DR Mansion)"
+     ],
+     [
+      7.91794,
+      98.39473,
+      "Bus Terminal 2"
+     ],
+     [
+      7.91373,
+      98.39332,
+      "Soi Phatchani"
+     ],
+     [
+      7.90947,
+      98.39184,
+      "Big C Market"
+     ],
+     [
+      7.90746,
+      98.39084,
+      "Ratsada Hotel (Rd Thep Krasattri)"
+     ],
+     [
+      7.90665,
+      98.3903,
+      "Mission Hospital"
+     ],
+     [
+      7.90338,
+      98.38856,
+      "Opp Kanchana Uthit Rd."
+     ],
+     [
+      7.89818,
+      98.38926,
+      "Phuket Technology College"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Satri Phuket School (Rd 402)"
+     ],
+     [
+      7.8868,
+      98.39038,
+      "Opp Mongkolnimit Temple (Rd Thep Krasattri)"
+     ],
+     [
+      7.88456,
+      98.39082,
+      "Old Town Junction"
+     ],
+     [
+      7.883,
+      98.39023,
+      "Thaworn Hotel"
+     ],
+     [
+      7.88311,
+      98.38904,
+      "Krungsri Bank"
+     ],
+     [
+      7.88317,
+      98.38789,
+      "Opp Krung Thai Bank"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1814",
+   "name": "Phuket - Patong",
+   "headway_min": 60,
+   "km_round_trip": 33.2,
+   "stops": 39,
+   "boardings_day": 457,
+   "peak_load_pax_h": 29,
+   "peak_capacity_pax_h": 40,
+   "fleet": 2,
+   "bus_km_day": 315,
+   "run_min_round_trip": 82.1,
+   "stops_dirs": [
+    [
+     [
+      7.88491,
+      98.38244,
+      "start"
+     ],
+     [
+      7.8843,
+      98.38127,
+      "Opp J.N. Water Filter Shop"
+     ],
+     [
+      7.88736,
+      98.37277,
+      "Opp Bangkok Frame Shop"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Opp Surakul Stadium"
+     ],
+     [
+      7.89113,
+      98.36679,
+      "Central Phuket Floresta Bus Shelter"
+     ],
+     [
+      7.89387,
+      98.36541,
+      "Bang Yai Alley Bus Shelter"
+     ],
+     [
+      7.89462,
+      98.3648,
+      "Makro Rd Wichit Songkhram Bus Shelter"
+     ],
+     [
+      7.89888,
+      98.35613,
+      "Kathu Municipal Pak Soi Bae Hao Bus Shelter (Bef 7-11 Kathu Village Irrawadee Get Ho)"
+     ],
+     [
+      7.89982,
+      98.34943,
+      "Jomthong Apartment"
+     ],
+     [
+      7.90293,
+      98.33605,
+      "Bus Shelter at 7-11 Bangthong Bridge"
+     ],
+     [
+      7.90695,
+      98.33628,
+      "Thai Rat Witthaya Kathu School"
+     ],
+     [
+      7.90843,
+      98.33529,
+      "Kathu Wittaya School"
+     ],
+     [
+      7.90993,
+      98.33263,
+      "Caltex Gas Station (Si Ko)"
+     ],
+     [
+      7.90567,
+      98.32739,
+      "PTT Soi Bangthong"
+     ],
+     [
+      7.89937,
+      98.30003,
+      "Indigo Hotel"
+     ],
+     [
+      7.8911,
+      98.29767,
+      "Patong Electric Authority"
+     ],
+     [
+      7.88816,
+      98.29537,
+      "Soi Rasdrutthit 200 Pi 2"
+     ],
+     [
+      7.88729,
+      98.29123,
+      "Patong Parking Area"
+     ]
+    ],
+    [
+     [
+      7.88741,
+      98.29123,
+      "start"
+     ],
+     [
+      7.88992,
+      98.29304,
+      "Opp Baan Laimai Beach Resort & Spa"
+     ],
+     [
+      7.89398,
+      98.29518,
+      "Bangla Police Post"
+     ],
+     [
+      7.89845,
+      98.29675,
+      "Loma food center"
+     ],
+     [
+      7.90262,
+      98.29697,
+      "Opp Phuket Graceland Resort & Spa"
+     ],
+     [
+      7.90479,
+      98.29719,
+      "Opp Four Points Hotel Patong"
+     ],
+     [
+      7.90515,
+      98.30101,
+      "Khok Makham Intersection"
+     ],
+     [
+      7.90398,
+      98.30498,
+      "Government Savings Bank Patong Branch"
+     ],
+     [
+      7.90254,
+      98.30998,
+      "Sign shop at Patong Temple"
+     ],
+     [
+      7.9057,
+      98.32732,
+      "Opp PTT Soi Bangthong"
+     ],
+     [
+      7.91001,
+      98.33258,
+      "Opp Caltex Gas Station (Si Ko)"
+     ],
+     [
+      7.91011,
+      98.33411,
+      "Opp Kathu Community Bus Shelter Bef Stationery Shop"
+     ],
+     [
+      7.90188,
+      98.33815,
+      "Opp 7-11 Entrance Bang Wad Dam"
+     ],
+     [
+      7.89945,
+      98.35111,
+      "Bus Shelter Opp Entrance Phuket University"
+     ],
+     [
+      7.89721,
+      98.36304,
+      "Pak Soi Thida Bus Shelter"
+     ],
+     [
+      7.89185,
+      98.36661,
+      "Central Festival (Rd Wichit Songkhram)"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Surakul Stadium"
+     ],
+     [
+      7.8843,
+      98.38127,
+      "J.N. Water Filter (Rd Ranong)"
+     ],
+     [
+      7.88087,
+      98.38599,
+      "Pad Thai Boran (Rd Bangkok)"
+     ],
+     [
+      7.88223,
+      98.38722,
+      "Muang Thong Nalika Shop (Rd Bangkok)"
+     ],
+     [
+      7.88309,
+      98.38728,
+      "Down Town Bus Stop"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1815",
+   "name": "Phuket - Rawai - Nai Harn",
+   "headway_min": 10,
+   "km_round_trip": 40.0,
+   "stops": 38,
+   "boardings_day": 1250,
+   "peak_load_pax_h": 34,
+   "peak_capacity_pax_h": 240,
+   "fleet": 11,
+   "bus_km_day": 2278,
+   "run_min_round_trip": 94.8,
+   "stops_dirs": [
+    [
+     [
+      7.88516,
+      98.38522,
+      "start"
+     ],
+     [
+      7.87906,
+      98.38118,
+      "ESSO Gas Station"
+     ],
+     [
+      7.87569,
+      98.37916,
+      "PPAO Baan Taladnua School (Rd Chao Fa)"
+     ],
+     [
+      7.86844,
+      98.37397,
+      "Daorung Wittaya School"
+     ],
+     [
+      7.86264,
+      98.36991,
+      "Grocery (Chaofa Branch)"
+     ],
+     [
+      7.85831,
+      98.36467,
+      "Phuket Villa 3 Village"
+     ],
+     [
+      7.85381,
+      98.35594,
+      "Opp PPAO Phuket Nabon School"
+     ],
+     [
+      7.84762,
+      98.35127,
+      "Opp Robinson Chalong"
+     ],
+     [
+      7.83156,
+      98.34524,
+      "Opp Phuket Regional Revenue Office 2"
+     ],
+     [
+      7.82315,
+      98.34171,
+      "Chalong Police Station"
+     ],
+     [
+      7.81784,
+      98.33982,
+      "Opp PPAO Muang Phuket School"
+     ],
+     [
+      7.81035,
+      98.33789,
+      "Opp Masjid Nuruddee Neeyah"
+     ],
+     [
+      7.80795,
+      98.33726,
+      "Soi Suksan 2"
+     ],
+     [
+      7.80181,
+      98.33571,
+      "Opp Soi Saiyuan"
+     ],
+     [
+      7.77904,
+      98.32864,
+      "Opp Sawang Arom Temple"
+     ],
+     [
+      7.77219,
+      98.32183,
+      "Rawai Beach"
+     ],
+     [
+      7.77979,
+      98.31811,
+      "Opp Soi Hua Phru"
+     ],
+     [
+      7.78131,
+      98.3117,
+      "end"
+     ]
+    ],
+    [
+     [
+      7.77893,
+      98.31062,
+      "start"
+     ],
+     [
+      7.77945,
+      98.31846,
+      "7-11 Soi Hua Phru Rawai"
+     ],
+     [
+      7.77905,
+      98.32855,
+      "Sawang Arom Temple"
+     ],
+     [
+      7.80183,
+      98.33557,
+      "Soi Saiyuan"
+     ],
+     [
+      7.80798,
+      98.33714,
+      "Soi Suksan 2"
+     ],
+     [
+      7.81023,
+      98.33773,
+      "Masjid Nuruddee Neeyah (Baan Bang Kon Tee Bon)"
+     ],
+     [
+      7.8179,
+      98.3397,
+      "PPAO Muang Phuket School"
+     ],
+     [
+      7.82315,
+      98.34171,
+      "Chalong Police Station"
+     ],
+     [
+      7.83156,
+      98.34524,
+      "Phuket Regional Revenue Office 2"
+     ],
+     [
+      7.84762,
+      98.35127,
+      "Robinson Chalong"
+     ],
+     [
+      7.85367,
+      98.35569,
+      "PPAO Phuket Nabon School"
+     ],
+     [
+      7.85757,
+      98.36115,
+      "Eak Karn Yang Shop Bus Shelter"
+     ],
+     [
+      7.85898,
+      98.36543,
+      "Lotus Chaofah"
+     ],
+     [
+      7.86265,
+      98.36986,
+      "Opp Grocery (Chaofa Branch)"
+     ],
+     [
+      7.86927,
+      98.37452,
+      "Toyota Dawrung"
+     ],
+     [
+      7.87551,
+      98.37907,
+      "Opp PPAO Baan Taladnua School"
+     ],
+     [
+      7.8796,
+      98.3818,
+      "Sign Shop (Rd Bangkok)"
+     ],
+     [
+      7.88087,
+      98.38599,
+      "Pad Thai Boran (Rd Bangkok)"
+     ],
+     [
+      7.88223,
+      98.38722,
+      "Muang Thong Nalika Shop (Rd Bangkok)"
+     ],
+     [
+      7.88309,
+      98.38728,
+      "Down Town Bus Stop"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1817",
+   "name": "Phuket - Koh Siray",
+   "headway_min": 120,
+   "km_round_trip": 10.4,
+   "stops": 27,
+   "boardings_day": 18,
+   "peak_load_pax_h": 1,
+   "peak_capacity_pax_h": 20,
+   "fleet": 1,
+   "bus_km_day": 49,
+   "run_min_round_trip": 33.4,
+   "stops_dirs": [
+    [
+     [
+      7.88627,
+      98.38765,
+      ""
+     ],
+     [
+      7.88594,
+      98.39054,
+      "Lime Light"
+     ],
+     [
+      7.8836,
+      98.39085,
+      "Midtown Phuket Night Market Walking Street (หลาดมิดทาวน์)"
+     ],
+     [
+      7.88342,
+      98.39334,
+      ""
+     ],
+     [
+      7.88316,
+      98.39582,
+      "Phuket Bus Terminal 1"
+     ],
+     [
+      7.88282,
+      98.39908,
+      ""
+     ],
+     [
+      7.88128,
+      98.40133,
+      ""
+     ],
+     [
+      7.88246,
+      98.40424,
+      ""
+     ],
+     [
+      7.88186,
+      98.40739,
+      "Good Shepherd School"
+     ],
+     [
+      7.88065,
+      98.41205,
+      ""
+     ],
+     [
+      7.88307,
+      98.4127,
+      ""
+     ],
+     [
+      7.88585,
+      98.41436,
+      ""
+     ],
+     [
+      7.88605,
+      98.4192,
+      ""
+     ],
+     [
+      7.88611,
+      98.42403,
+      "end"
+     ]
+    ],
+    [
+     [
+      7.88611,
+      98.42403,
+      "start"
+     ],
+     [
+      7.88605,
+      98.4192,
+      ""
+     ],
+     [
+      7.88585,
+      98.41436,
+      ""
+     ],
+     [
+      7.88307,
+      98.4127,
+      ""
+     ],
+     [
+      7.88065,
+      98.41205,
+      ""
+     ],
+     [
+      7.88186,
+      98.40739,
+      "Good Shepherd School"
+     ],
+     [
+      7.88245,
+      98.4042,
+      ""
+     ],
+     [
+      7.88126,
+      98.40124,
+      ""
+     ],
+     [
+      7.88281,
+      98.39913,
+      ""
+     ],
+     [
+      7.88316,
+      98.39582,
+      "Phuket Bus Terminal 1"
+     ],
+     [
+      7.88352,
+      98.39224,
+      ""
+     ],
+     [
+      7.8831,
+      98.38917,
+      "Midtown Phuket Night Market Walking Street (หลาดมิดทาวน์)"
+     ],
+     [
+      7.88346,
+      98.38732,
+      "เมืองอาหารตลาด"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "1818",
+   "name": "Phuket - Ao Makham - Marine biology institute",
+   "headway_min": 160,
+   "km_round_trip": 23.5,
+   "stops": 27,
+   "boardings_day": 79,
+   "peak_load_pax_h": 5,
+   "peak_capacity_pax_h": 15,
+   "fleet": 1,
+   "bus_km_day": 84,
+   "run_min_round_trip": 52.2,
+   "stops_dirs": [
+    [
+     [
+      7.88627,
+      98.38765,
+      "start"
+     ],
+     [
+      7.87906,
+      98.38118,
+      "ESSO Gas Station"
+     ],
+     [
+      7.87569,
+      98.37916,
+      "PPAO Baan Taladnua School (Rd Chao Fa)"
+     ],
+     [
+      7.87109,
+      98.38015,
+      "Chid Cushion Shop (Rd Sakdidej)"
+     ],
+     [
+      7.86729,
+      98.38056,
+      "Khon 101 Restaurant"
+     ],
+     [
+      7.86618,
+      98.38052,
+      "Nattakan Driving School"
+     ],
+     [
+      7.86297,
+      98.3805,
+      "Lek 101 Restaurant"
+     ],
+     [
+      7.86019,
+      98.38046,
+      "Soi Udom Suk (Rd Sakdidej)"
+     ],
+     [
+      7.85632,
+      98.38049,
+      "Rd Sakdidej Opp Soi Nikhom"
+     ],
+     [
+      7.83431,
+      98.39589,
+      "Rd Sakdidej Nr Company Vision Transport Limited"
+     ],
+     [
+      7.82337,
+      98.40054,
+      "Deep Sea Port Bus Shelter"
+     ],
+     [
+      7.80648,
+      98.40457,
+      "Opp Royal Thai Navy 3"
+     ],
+     [
+      7.80468,
+      98.40669,
+      "Marine Science and Fisheries Research Institute"
+     ]
+    ],
+    [
+     [
+      7.80468,
+      98.40669,
+      "start"
+     ],
+     [
+      7.80648,
+      98.40457,
+      "Royal Thai Navy 3"
+     ],
+     [
+      7.82207,
+      98.4006,
+      "Deep Sea Port Pier Nr Seven Eleven"
+     ],
+     [
+      7.83431,
+      98.39564,
+      "Rd Sakdidej Nr Muay Thai Camp Kiatkamlaiyok"
+     ],
+     [
+      7.84713,
+      98.38238,
+      "Soi Nanachart"
+     ],
+     [
+      7.85609,
+      98.38046,
+      "Rd Sakdidej Nr Soi Por Khun"
+     ],
+     [
+      7.86148,
+      98.3804,
+      "TMT Mobile Shop (Rd Sakdidej)"
+     ],
+     [
+      7.8664,
+      98.38046,
+      "Kwang Tung Cemetery Bus Shelter"
+     ],
+     [
+      7.87137,
+      98.37984,
+      "Nr Art In Frame Gallery (Rd Sakdidej)"
+     ],
+     [
+      7.87551,
+      98.37907,
+      "Opp PPAO Baan Taladnua School"
+     ],
+     [
+      7.8796,
+      98.3818,
+      "Sign Shop (Rd Bangkok)"
+     ],
+     [
+      7.88087,
+      98.38599,
+      "Pad Thai Boran (Rd Bangkok)"
+     ],
+     [
+      7.88223,
+      98.38722,
+      "Muang Thong Nalika Shop (Rd Bangkok)"
+     ],
+     [
+      7.88309,
+      98.38728,
+      "Down Town Bus Stop"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "8357",
+   "name": "Airport - Surin - Patong - Rawai (Smart Bus)",
+   "headway_min": 60,
+   "km_round_trip": 117.9,
+   "stops": 102,
+   "boardings_day": 1578,
+   "peak_load_pax_h": 40,
+   "peak_capacity_pax_h": 40,
+   "fleet": 5,
+   "bus_km_day": 1120,
+   "run_min_round_trip": 242.4,
+   "stops_dirs": [
+    [
+     [
+      7.76439,
+      98.30873,
+      "start"
+     ],
+     [
+      7.77979,
+      98.31811,
+      "Opp Soi Hua Phru"
+     ],
+     [
+      7.78889,
+      98.31736,
+      "Opp Soi Anant"
+     ],
+     [
+      7.7945,
+      98.3156,
+      "Sai Yuan"
+     ],
+     [
+      7.81254,
+      98.30105,
+      "Opp Andaman Kanesia"
+     ],
+     [
+      7.81668,
+      98.30063,
+      "Karon Municipality"
+     ],
+     [
+      7.81834,
+      98.3003,
+      "Opp Pamookkoo Resort"
+     ],
+     [
+      7.81888,
+      98.30011,
+      "Opp Kata Palm Hotel"
+     ],
+     [
+      7.82055,
+      98.29944,
+      "Opp 7-11 Katekwan Road"
+     ],
+     [
+      7.82244,
+      98.29869,
+      "Opp Ibis"
+     ],
+     [
+      7.82427,
+      98.29757,
+      "Opp Patak Road Soi 3 "
+     ],
+     [
+      7.82508,
+      98.29703,
+      "Ozo Hotel"
+     ],
+     [
+      7.82556,
+      98.29684,
+      "Kata Center"
+     ],
+     [
+      7.82625,
+      98.29671,
+      "Tai Na Road Junction"
+     ],
+     [
+      7.83026,
+      98.29511,
+      "Opp Karon Stadium"
+     ],
+     [
+      7.83217,
+      98.29512,
+      "Opp Andaman Seaview Hotel"
+     ],
+     [
+      7.83417,
+      98.29516,
+      "Opp Karon Rd - Bangla Rd Intersection"
+     ],
+     [
+      7.84368,
+      98.29427,
+      "Virupaksa Naga Statue (Karon Beach) "
+     ],
+     [
+      7.84772,
+      98.29337,
+      "Karon Circle"
+     ],
+     [
+      7.85396,
+      98.29246,
+      "Karon Beach Public Park"
+     ],
+     [
+      7.86095,
+      98.28456,
+      "Secret Cliff Restaurant"
+     ],
+     [
+      7.87811,
+      98.2913,
+      "SM Resort"
+     ],
+     [
+      7.88276,
+      98.29334,
+      "Malin Plaza Market"
+     ],
+     [
+      7.88752,
+      98.29137,
+      "Patong Parking Area"
+     ],
+     [
+      7.88992,
+      98.29304,
+      "Opp Baan Laimai Beach Resort & Spa"
+     ],
+     [
+      7.89398,
+      98.29518,
+      "Bangla Police Post"
+     ],
+     [
+      7.89845,
+      98.29675,
+      "Loma food center"
+     ],
+     [
+      7.90262,
+      98.29697,
+      "Opp Phuket Graceland Resort & Spa"
+     ],
+     [
+      7.90479,
+      98.29719,
+      "Opp Four Points Hotel Patong"
+     ],
+     [
+      7.91072,
+      98.29576,
+      "Kahlim Beach Parking Area"
+     ],
+     [
+      7.91473,
+      98.29294,
+      "Opp Soi Phra Barami 8"
+     ],
+     [
+      7.94729,
+      98.28044,
+      "Big C Kamala"
+     ],
+     [
+      7.95041,
+      98.28573,
+      "Kamala Post Office"
+     ],
+     [
+      7.9541,
+      98.2867,
+      "Opp Rd Hua Khuan Nuea"
+     ],
+     [
+      7.95728,
+      98.28433,
+      "Kamala Kubor"
+     ],
+     [
+      7.96083,
+      98.28469,
+      "Cafe Del Mar"
+     ],
+     [
+      7.97537,
+      98.28068,
+      "Surin Beach"
+     ],
+     [
+      7.9766,
+      98.2841,
+      "Soi Had Surin 4"
+     ],
+     [
+      7.97898,
+      98.29019,
+      "7-11 Bang Tao (Bang Tao Soi 12)"
+     ],
+     [
+      7.98575,
+      98.30209,
+      "Lotus Cherng Talay"
+     ],
+     [
+      7.99241,
+      98.30627,
+      "Z Cape Condominium"
+     ],
+     [
+      7.9945,
+      98.30731,
+      "Cherng Talay Witthayakom School"
+     ],
+     [
+      8.01128,
+      98.31588,
+      "Soi Pa Sak 13"
+     ],
+     [
+      8.02031,
+      98.32517,
+      "Ananda Village"
+     ],
+     [
+      8.0266,
+      98.32994,
+      "TOT Thalang"
+     ],
+     [
+      8.03496,
+      98.33345,
+      "Thalang Public Health"
+     ],
+     [
+      8.05222,
+      98.33773,
+      "Mud Dok Khao Junction (To Airport)"
+     ],
+     [
+      8.08574,
+      98.3043,
+      "Soi Bang Ma Lao"
+     ],
+     [
+      8.09492,
+      98.30567,
+      "Soi Nai Yang 2"
+     ],
+     [
+      8.10091,
+      98.3072,
+      "Soi Naiyang 16"
+     ],
+     [
+      8.1058,
+      98.30755,
+      "Phuket International Airport"
+     ]
+    ],
+    [
+     [
+      8.10577,
+      98.30767,
+      "start"
+     ],
+     [
+      8.09837,
+      98.30671,
+      "Sugar Marine Hotel"
+     ],
+     [
+      8.08574,
+      98.3043,
+      "Opp Soi Bang Ma Lao"
+     ],
+     [
+      8.05049,
+      98.33775,
+      "Mud Dok Khao Junction"
+     ],
+     [
+      8.03426,
+      98.33354,
+      "Opp Thalang Public Health"
+     ],
+     [
+      8.03309,
+      98.33348,
+      "Prathong Temple"
+     ],
+     [
+      8.03119,
+      98.3334,
+      "Thalang District Office"
+     ],
+     [
+      8.0267,
+      98.33017,
+      "Opp TOT Thalang"
+     ],
+     [
+      8.02004,
+      98.32484,
+      "Opp Ananda Village"
+     ],
+     [
+      8.01647,
+      98.32093,
+      "Thep Krasattri School"
+     ],
+     [
+      8.01193,
+      98.31622,
+      "Tylor Hotel"
+     ],
+     [
+      7.9945,
+      98.30731,
+      "Opp Cherng Talay Witthayakom School"
+     ],
+     [
+      7.99241,
+      98.30627,
+      "Opp Z Cape Condominium"
+     ],
+     [
+      7.98668,
+      98.30219,
+      "Opp Lotus Cherng Talay"
+     ],
+     [
+      7.98592,
+      98.30218,
+      "Cherngtalay Municipality"
+     ],
+     [
+      7.97898,
+      98.29019,
+      "Opp 7-1  Soi Bangtao 12"
+     ],
+     [
+      7.9766,
+      98.2841,
+      "Opp Soi Surin Beach 4"
+     ],
+     [
+      7.97537,
+      98.28068,
+      "Opp Surin Beach"
+     ],
+     [
+      7.96236,
+      98.28467,
+      "Opp Inter Continental Phuket Hotel"
+     ],
+     [
+      7.95728,
+      98.28433,
+      "Opp Kamala Kubor"
+     ],
+     [
+      7.95417,
+      98.28672,
+      "Rd Hua Khuan Nuea"
+     ],
+     [
+      7.95033,
+      98.28579,
+      "Opp Kamala Post Office"
+     ],
+     [
+      7.9467,
+      98.27973,
+      "Opp Bangkok Bank (Kamala)"
+     ],
+     [
+      7.91473,
+      98.29294,
+      "Soi Phra Barami 8"
+     ],
+     [
+      7.91147,
+      98.29488,
+      "Baan Kahlim School"
+     ],
+     [
+      7.90828,
+      98.29697,
+      "Diamond Cliff Resort And Spa"
+     ],
+     [
+      7.90515,
+      98.30101,
+      "Khok Makham Intersection"
+     ],
+     [
+      7.89937,
+      98.30003,
+      "Indigo Hotel"
+     ],
+     [
+      7.8911,
+      98.29767,
+      "Patong Electric Authority"
+     ],
+     [
+      7.88816,
+      98.29537,
+      "Soi Rasdrutthit 200 Pi 2"
+     ],
+     [
+      7.88276,
+      98.29334,
+      "Opp Malin Plaza"
+     ],
+     [
+      7.87811,
+      98.2913,
+      "Opp SM Resort"
+     ],
+     [
+      7.86071,
+      98.28511,
+      "Secret Cliff Resort"
+     ],
+     [
+      7.85396,
+      98.29246,
+      "Opp Karon Beach Public Park"
+     ],
+     [
+      7.848,
+      98.29336,
+      "Karon Circle"
+     ],
+     [
+      7.84404,
+      98.29418,
+      "Woraburi Phuket Resort"
+     ],
+     [
+      7.83417,
+      98.29516,
+      "Karon Rd - Bangla Rd Intersection"
+     ],
+     [
+      7.83217,
+      98.29512,
+      "Andaman Seaview Hotel"
+     ],
+     [
+      7.83048,
+      98.29511,
+      "Karon Stadium"
+     ],
+     [
+      7.82556,
+      98.29684,
+      "Kata Center"
+     ],
+     [
+      7.82427,
+      98.29757,
+      "Rd Patak Soi 3"
+     ],
+     [
+      7.82244,
+      98.29869,
+      "Ibis Hotel"
+     ],
+     [
+      7.82055,
+      98.29944,
+      "7-11 Katekwan Road"
+     ],
+     [
+      7.81888,
+      98.30011,
+      "Baan Kata Bus Stop"
+     ],
+     [
+      7.81834,
+      98.3003,
+      "Pamookkoo Resort"
+     ],
+     [
+      7.81668,
+      98.30063,
+      "Opp Karon Municipality"
+     ],
+     [
+      7.81262,
+      98.30132,
+      "Andaman Kanesia"
+     ],
+     [
+      7.7945,
+      98.3156,
+      "Sai Yuan"
+     ],
+     [
+      7.78889,
+      98.31736,
+      "7-11 Soi Anant"
+     ],
+     [
+      7.77945,
+      98.31846,
+      "7-11 Soi Hua Phru Rawai"
+     ],
+     [
+      7.76439,
+      98.30873,
+      "end"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "8359",
+   "name": "Phuket - Karon - Kata Noi",
+   "headway_min": 30,
+   "km_round_trip": 54.9,
+   "stops": 57,
+   "boardings_day": 1817,
+   "peak_load_pax_h": 64,
+   "peak_capacity_pax_h": 80,
+   "fleet": 5,
+   "bus_km_day": 1042,
+   "run_min_round_trip": 119.5,
+   "stops_dirs": [
+    [
+     [
+      7.88491,
+      98.38244,
+      "start"
+     ],
+     [
+      7.8843,
+      98.38127,
+      "Opp J.N. Water Filter Shop"
+     ],
+     [
+      7.88736,
+      98.37277,
+      "Opp Bangkok Frame Shop"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Opp Surakul Stadium"
+     ],
+     [
+      7.88739,
+      98.36782,
+      "Central Floresta (Dara Hotel Side)"
+     ],
+     [
+      7.88078,
+      98.36379,
+      "Market Chao Fa Variety Three Junction (Market Tai Rot Naka)"
+     ],
+     [
+      7.87117,
+      98.36059,
+      "Phuket Villa 2 Village Bus Shelter"
+     ],
+     [
+      7.86217,
+      98.3446,
+      "GT Home Mart"
+     ],
+     [
+      7.85788,
+      98.33992,
+      "TOT Chalong"
+     ],
+     [
+      7.8463,
+      98.33442,
+      "Phuket Silathong (Nattaton Trading) Chalong Temple"
+     ],
+     [
+      7.84046,
+      98.33507,
+      "SCG Cement Factory Opp Lotus Chalong"
+     ],
+     [
+      7.83197,
+      98.33933,
+      "Yaowarat Gold Shop (Chalong)"
+     ],
+     [
+      7.82218,
+      98.34044,
+      "Chalong Roundabout on Patak Road"
+     ],
+     [
+      7.81937,
+      98.31033,
+      "Three Junction Kod Tonod Bus Shelter"
+     ],
+     [
+      7.848,
+      98.29336,
+      "Karon Circle"
+     ],
+     [
+      7.84404,
+      98.29418,
+      "Woraburi Phuket Resort"
+     ],
+     [
+      7.83417,
+      98.29516,
+      "Karon Rd - Bangla Rd Intersection"
+     ],
+     [
+      7.83217,
+      98.29512,
+      "Andaman Seaview Hotel"
+     ],
+     [
+      7.83048,
+      98.29511,
+      "Karon Stadium"
+     ],
+     [
+      7.82556,
+      98.29684,
+      "Kata Center"
+     ],
+     [
+      7.82427,
+      98.29757,
+      "Rd Patak Soi 3"
+     ],
+     [
+      7.82244,
+      98.29869,
+      "Ibis Hotel"
+     ],
+     [
+      7.82055,
+      98.29944,
+      "7-11 Katekwan Road"
+     ],
+     [
+      7.81888,
+      98.30011,
+      "Baan Kata Bus Stop"
+     ],
+     [
+      7.81834,
+      98.3003,
+      "Pamookkoo Resort"
+     ],
+     [
+      7.81668,
+      98.30063,
+      "Opp Karon Municipality"
+     ],
+     [
+      7.80302,
+      98.30226,
+      "end"
+     ]
+    ],
+    [
+     [
+      7.80302,
+      98.30226,
+      "start"
+     ],
+     [
+      7.81627,
+      98.30067,
+      "Karon Municipality"
+     ],
+     [
+      7.81834,
+      98.3003,
+      "Opp Pamookkoo Resort"
+     ],
+     [
+      7.81888,
+      98.30011,
+      "Opp Kata Palm Hotel"
+     ],
+     [
+      7.82055,
+      98.29944,
+      "Opp 7-11 Katekwan Road"
+     ],
+     [
+      7.82244,
+      98.29869,
+      "Opp Ibis"
+     ],
+     [
+      7.82427,
+      98.29757,
+      "Opp Patak Road Soi 3 "
+     ],
+     [
+      7.82508,
+      98.29703,
+      "Ozo Hotel"
+     ],
+     [
+      7.82556,
+      98.29684,
+      "Kata Center"
+     ],
+     [
+      7.82625,
+      98.29671,
+      "Tai Na Road Junction"
+     ],
+     [
+      7.83026,
+      98.29511,
+      "Opp Karon Stadium"
+     ],
+     [
+      7.83217,
+      98.29512,
+      "Opp Andaman Seaview Hotel"
+     ],
+     [
+      7.83417,
+      98.29516,
+      "Opp Karon Rd - Bangla Rd Intersection"
+     ],
+     [
+      7.84368,
+      98.29427,
+      "Virupaksa Naga Statue (Karon Beach) "
+     ],
+     [
+      7.84772,
+      98.29337,
+      "Karon Circle"
+     ],
+     [
+      7.81936,
+      98.31027,
+      "Ruam Chok Wood Trading"
+     ],
+     [
+      7.82241,
+      98.34071,
+      "Chalong Roundabout on Chaofa West Road"
+     ],
+     [
+      7.8327,
+      98.33882,
+      "Entrance Soi Yod Sanae"
+     ],
+     [
+      7.84062,
+      98.33494,
+      "Lotus Chalong"
+     ],
+     [
+      7.84573,
+      98.33438,
+      "GM Latex Company Limited Outlet"
+     ],
+     [
+      7.85818,
+      98.34049,
+      "Nr Chao Fa Thani Village"
+     ],
+     [
+      7.8625,
+      98.34483,
+      "Bed Chill Company Limited (Nr Bird Park Entrance)"
+     ],
+     [
+      7.87125,
+      98.36057,
+      "Dibuk Hospital"
+     ],
+     [
+      7.88076,
+      98.36371,
+      "Naka Recycle Shop"
+     ],
+     [
+      7.88832,
+      98.36705,
+      "Central"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Surakul Stadium"
+     ],
+     [
+      7.8843,
+      98.38127,
+      "J.N. Water Filter (Rd Ranong)"
+     ],
+     [
+      7.88087,
+      98.38599,
+      "Pad Thai Boran (Rd Bangkok)"
+     ],
+     [
+      7.88223,
+      98.38722,
+      "Muang Thong Nalika Shop (Rd Bangkok)"
+     ],
+     [
+      7.88309,
+      98.38728,
+      "Down Town Bus Stop"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "8360",
+   "name": "Phuket - Ao Chalong",
+   "headway_min": 30,
+   "km_round_trip": 24.1,
+   "stops": 72,
+   "boardings_day": 359,
+   "peak_load_pax_h": 12,
+   "peak_capacity_pax_h": 80,
+   "fleet": 3,
+   "bus_km_day": 458,
+   "run_min_round_trip": 79.0,
+   "stops_dirs": [
+    [
+     [
+      7.88487,
+      98.38746,
+      "โรงเรียนพุทธมงคลนิมิตร"
+     ],
+     [
+      7.88516,
+      98.38534,
+      ""
+     ],
+     [
+      7.88491,
+      98.38248,
+      ""
+     ],
+     [
+      7.88209,
+      98.38264,
+      ""
+     ],
+     [
+      7.87954,
+      98.38146,
+      ""
+     ],
+     [
+      7.87708,
+      98.37998,
+      "Bantaladnua school (wankroo 2502)"
+     ],
+     [
+      7.87447,
+      98.37859,
+      "Suan Luang Park (King Rama IX)"
+     ],
+     [
+      7.8719,
+      98.37742,
+      ""
+     ],
+     [
+      7.87031,
+      98.37522,
+      "Sabai Spa"
+     ],
+     [
+      7.87037,
+      98.37212,
+      ""
+     ],
+     [
+      7.87224,
+      98.36914,
+      ""
+     ],
+     [
+      7.87362,
+      98.36589,
+      ""
+     ],
+     [
+      7.87375,
+      98.3634,
+      "furniture mall"
+     ],
+     [
+      7.87204,
+      98.3621,
+      "King Power Duty Free Mall"
+     ],
+     [
+      7.87095,
+      98.36021,
+      ""
+     ],
+     [
+      7.86974,
+      98.35841,
+      "The Courtyard"
+     ],
+     [
+      7.86784,
+      98.35601,
+      ""
+     ],
+     [
+      7.86711,
+      98.3532,
+      ""
+     ],
+     [
+      7.86661,
+      98.35033,
+      ""
+     ],
+     [
+      7.86479,
+      98.34788,
+      ""
+     ],
+     [
+      7.86294,
+      98.34545,
+      "Fruit Market"
+     ],
+     [
+      7.86062,
+      98.34345,
+      ""
+     ],
+     [
+      7.85841,
+      98.34143,
+      ""
+     ],
+     [
+      7.85695,
+      98.33884,
+      ""
+     ],
+     [
+      7.85433,
+      98.33723,
+      ""
+     ],
+     [
+      7.85161,
+      98.33578,
+      ""
+     ],
+     [
+      7.84927,
+      98.33388,
+      "Banchalong School"
+     ],
+     [
+      7.84651,
+      98.33446,
+      ""
+     ],
+     [
+      7.84364,
+      98.33444,
+      ""
+     ],
+     [
+      7.84081,
+      98.33499,
+      ""
+     ],
+     [
+      7.83805,
+      98.33579,
+      "โรงเรียนบ้านฉลอง"
+     ],
+     [
+      7.83513,
+      98.33757,
+      ""
+     ],
+     [
+      7.83214,
+      98.33923,
+      ""
+     ],
+     [
+      7.82903,
+      98.34045,
+      ""
+     ],
+     [
+      7.82561,
+      98.34049,
+      ""
+     ],
+     [
+      7.82228,
+      98.34091,
+      "(unnamed marketplace)"
+     ],
+     [
+      7.82105,
+      98.34258,
+      ""
+     ],
+     [
+      7.82028,
+      98.34456,
+      "end"
+     ]
+    ],
+    [
+     [
+      7.82028,
+      98.34456,
+      "start"
+     ],
+     [
+      7.82095,
+      98.34278,
+      ""
+     ],
+     [
+      7.82198,
+      98.34118,
+      "(unnamed marketplace)"
+     ],
+     [
+      7.82595,
+      98.34037,
+      ""
+     ],
+     [
+      7.83036,
+      98.34014,
+      ""
+     ],
+     [
+      7.83424,
+      98.33796,
+      ""
+     ],
+     [
+      7.83806,
+      98.33569,
+      "โรงเรียนบ้านฉลอง"
+     ],
+     [
+      7.84075,
+      98.33492,
+      ""
+     ],
+     [
+      7.84352,
+      98.33446,
+      ""
+     ],
+     [
+      7.84632,
+      98.33442,
+      ""
+     ],
+     [
+      7.84899,
+      98.33382,
+      "Banchalong School"
+     ],
+     [
+      7.85281,
+      98.33634,
+      ""
+     ],
+     [
+      7.85689,
+      98.33869,
+      ""
+     ],
+     [
+      7.85933,
+      98.3425,
+      ""
+     ],
+     [
+      7.86299,
+      98.34543,
+      "Fruit Market"
+     ],
+     [
+      7.86488,
+      98.34784,
+      ""
+     ],
+     [
+      7.86672,
+      98.3503,
+      ""
+     ],
+     [
+      7.8672,
+      98.35319,
+      ""
+     ],
+     [
+      7.86797,
+      98.356,
+      ""
+     ],
+     [
+      7.86987,
+      98.35841,
+      "The Courtyard"
+     ],
+     [
+      7.87123,
+      98.36053,
+      ""
+     ],
+     [
+      7.87252,
+      98.36271,
+      "King Power Duty Free Mall"
+     ],
+     [
+      7.87473,
+      98.36337,
+      "โรงเรียนกาละพัฒน์"
+     ],
+     [
+      7.87352,
+      98.36645,
+      ""
+     ],
+     [
+      7.87215,
+      98.36948,
+      ""
+     ],
+     [
+      7.87039,
+      98.37228,
+      ""
+     ],
+     [
+      7.87043,
+      98.37524,
+      "Sabai Spa"
+     ],
+     [
+      7.87194,
+      98.37747,
+      ""
+     ],
+     [
+      7.87447,
+      98.37859,
+      "Suan Luang Park (King Rama IX)"
+     ],
+     [
+      7.87708,
+      98.37998,
+      "Bantaladnua school (wankroo 2502)"
+     ],
+     [
+      7.8796,
+      98.38165,
+      ""
+     ],
+     [
+      7.87964,
+      98.38477,
+      "Daonairoi phuket"
+     ],
+     [
+      7.88138,
+      98.38654,
+      ""
+     ],
+     [
+      7.88346,
+      98.38732,
+      "Lard Yai Sunday Walking Street"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "8411",
+   "name": "Bus Terminal - Phuket Airport (airport bus)",
+   "headway_min": 60,
+   "km_round_trip": 70.8,
+   "stops": 72,
+   "boardings_day": 556,
+   "peak_load_pax_h": 24,
+   "peak_capacity_pax_h": 40,
+   "fleet": 3,
+   "bus_km_day": 673,
+   "run_min_round_trip": 139.9,
+   "stops_dirs": [
+    [
+     [
+      7.88348,
+      98.39277,
+      "start"
+     ],
+     [
+      7.88452,
+      98.39294,
+      "Phuket Provincial Bus Station"
+     ],
+     [
+      7.88642,
+      98.39323,
+      "Amazon Seangho Book Store"
+     ],
+     [
+      7.89108,
+      98.39192,
+      "Opp Waterworks Office"
+     ],
+     [
+      7.89075,
+      98.39067,
+      "Stree Phuket School"
+     ],
+     [
+      7.89037,
+      98.38963,
+      "Used car at Satree Phuket School Intersection"
+     ],
+     [
+      7.88984,
+      98.38801,
+      "Phuket Cable Company Limited Office"
+     ],
+     [
+      7.88957,
+      98.38709,
+      "Sound Gallery"
+     ],
+     [
+      7.88884,
+      98.38449,
+      "Opp Soi Phitak Thawip"
+     ],
+     [
+      7.88813,
+      98.38073,
+      "Chino Inn Hotel"
+     ],
+     [
+      7.88752,
+      98.37692,
+      "Mitsibishi Center (Rd Maeluan)"
+     ],
+     [
+      7.88716,
+      98.37463,
+      "Opp Soi Hong Leng Uthit"
+     ],
+     [
+      7.88736,
+      98.37277,
+      "Opp Bangkok Frame Shop"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Opp Surakul Stadium"
+     ],
+     [
+      7.89284,
+      98.3689,
+      "Central Festival (Rd Chalerm Phrakiat R.9)"
+     ],
+     [
+      7.89641,
+      98.36854,
+      "Big C"
+     ],
+     [
+      7.90437,
+      98.36772,
+      "Medicare"
+     ],
+     [
+      7.90732,
+      98.36774,
+      "Kittiwonaram Temple"
+     ],
+     [
+      7.91977,
+      98.36985,
+      "James Gallery"
+     ],
+     [
+      7.92389,
+      98.37144,
+      "Pornthip Shop"
+     ],
+     [
+      7.93691,
+      98.37807,
+      "Opp IKEA"
+     ],
+     [
+      7.93965,
+      98.37974,
+      "Opp Ratsadaram Temple"
+     ],
+     [
+      7.94674,
+      98.38421,
+      "Opp Premium Outlet"
+     ],
+     [
+      7.95275,
+      98.38789,
+      "Opp Toyota Pearl (Bypass)"
+     ],
+     [
+      7.95923,
+      98.38347,
+      "Opp Muslim School Bus Shelter"
+     ],
+     [
+      7.96718,
+      98.37313,
+      "Isuzu Kohkaew"
+     ],
+     [
+      7.97769,
+      98.3672,
+      "Baan Tharuea School"
+     ],
+     [
+      7.97993,
+      98.36488,
+      "Opp Taruaa Police Booth Bus Shelter"
+     ],
+     [
+      7.9819,
+      98.36287,
+      "Robinson Thalang"
+     ],
+     [
+      7.98236,
+      98.3624,
+      "Shell Gas Station (Tahruaa)"
+     ],
+     [
+      7.98789,
+      98.35691,
+      "Thaiwatsadu Thalang"
+     ],
+     [
+      7.99228,
+      98.35362,
+      "Sinsuk Thani Village"
+     ],
+     [
+      8.00468,
+      98.34424,
+      "Baan Lipon School"
+     ],
+     [
+      8.02049,
+      98.33586,
+      "Makro Thalang"
+     ],
+     [
+      8.02649,
+      98.33323,
+      "Phra Nang Sang Temple"
+     ],
+     [
+      8.03496,
+      98.33345,
+      "Thalang Public Health"
+     ],
+     [
+      8.05222,
+      98.33773,
+      "Mud Dok Khao Junction (To Airport)"
+     ],
+     [
+      8.08574,
+      98.3043,
+      "Soi Bang Ma Lao"
+     ],
+     [
+      8.09492,
+      98.30567,
+      "Soi Nai Yang 2"
+     ],
+     [
+      8.10091,
+      98.3072,
+      "Soi Naiyang 16"
+     ],
+     [
+      8.1058,
+      98.30755,
+      "Phuket International Airport"
+     ]
+    ],
+    [
+     [
+      8.10577,
+      98.30767,
+      "start"
+     ],
+     [
+      8.09837,
+      98.30671,
+      "Sugar Marine Hotel"
+     ],
+     [
+      8.08574,
+      98.3043,
+      "Opp Soi Bang Ma Lao"
+     ],
+     [
+      8.05049,
+      98.33775,
+      "Mud Dok Khao Junction"
+     ],
+     [
+      8.03426,
+      98.33354,
+      "Opp Thalang Public Health"
+     ],
+     [
+      8.03309,
+      98.33348,
+      "Prathong Temple"
+     ],
+     [
+      8.03119,
+      98.3334,
+      "Thalang District Office"
+     ],
+     [
+      8.02669,
+      98.33334,
+      "Opp Phra Nang Sang Temple"
+     ],
+     [
+      8.02151,
+      98.33551,
+      "Lotus Thalang"
+     ],
+     [
+      8.00514,
+      98.34407,
+      "Opp Ban Lipon School"
+     ],
+     [
+      7.99263,
+      98.3536,
+      "Provincial Electricity Authority Thalang"
+     ],
+     [
+      7.98007,
+      98.36499,
+      "Monument Junction Uthen Thawai Shelter (Bef Thalang Council)"
+     ],
+     [
+      7.97784,
+      98.36728,
+      "Opp Baan Tharuea School"
+     ],
+     [
+      7.95925,
+      98.38365,
+      "Muslim School Bus Shelter"
+     ],
+     [
+      7.95252,
+      98.38791,
+      "Toyota Pearl (Bypass)"
+     ],
+     [
+      7.94646,
+      98.38418,
+      "Premium Outlet"
+     ],
+     [
+      7.93955,
+      98.37989,
+      "Ratsadaram Temple"
+     ],
+     [
+      7.93658,
+      98.37809,
+      "IKEA"
+     ],
+     [
+      7.91808,
+      98.36933,
+      "Krungsri Bank (Bypass)"
+     ],
+     [
+      7.91243,
+      98.36789,
+      "Big Gym"
+     ],
+     [
+      7.91026,
+      98.36785,
+      "Thanachart Bank (Bypass Branch)"
+     ],
+     [
+      7.90438,
+      98.36778,
+      "Lotus Samkong"
+     ],
+     [
+      7.89572,
+      98.36875,
+      "Opp Big C"
+     ],
+     [
+      7.89221,
+      98.3691,
+      "Baan And Beyond"
+     ],
+     [
+      7.88779,
+      98.37169,
+      "Surakul Stadium"
+     ],
+     [
+      7.88723,
+      98.37509,
+      "Soi Hong Leng Uhis"
+     ],
+     [
+      7.88818,
+      98.38103,
+      "Opp Sino Inn Hotel"
+     ],
+     [
+      7.88884,
+      98.38449,
+      "Soi Phitak Thawip"
+     ],
+     [
+      7.88597,
+      98.38918,
+      "Mongkolnimit Temple"
+     ],
+     [
+      7.88593,
+      98.39041,
+      "Tua Pho Intersection"
+     ],
+     [
+      7.88336,
+      98.39387,
+      "Luang Por Road Parking Area"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "8537",
+   "name": "Phuket - Patong (B)",
+   "headway_min": 60,
+   "km_round_trip": 37.2,
+   "stops": 55,
+   "boardings_day": 182,
+   "peak_load_pax_h": 11,
+   "peak_capacity_pax_h": 40,
+   "fleet": 2,
+   "bus_km_day": 354,
+   "run_min_round_trip": 102.2,
+   "stops_dirs": [
+    [
+     [
+      7.88348,
+      98.39277,
+      "start"
+     ],
+     [
+      7.88318,
+      98.39552,
+      "Phuket Provincial Bus Station"
+     ],
+     [
+      7.8831,
+      98.39632,
+      "Royal Sport Land"
+     ],
+     [
+      7.88281,
+      98.39918,
+      "Shell Gas Station"
+     ],
+     [
+      7.88386,
+      98.39956,
+      "Opp Surin Soi 3"
+     ],
+     [
+      7.88968,
+      98.3978,
+      "Chai Stadium"
+     ],
+     [
+      7.8902,
+      98.39643,
+      "Opp Provincial Court Phuket"
+     ],
+     [
+      7.89108,
+      98.39192,
+      "Opp Waterworks Office"
+     ],
+     [
+      7.89075,
+      98.39067,
+      "Stree Phuket School"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Phuket Witthayalai School"
+     ],
+     [
+      7.89624,
+      98.38811,
+      "Opp Pawn Shop"
+     ],
+     [
+      7.89604,
+      98.38621,
+      "Opp Witthayasathit School"
+     ],
+     [
+      7.89757,
+      98.38391,
+      "Vachira Phuket Hospital"
+     ],
+     [
+      7.90092,
+      98.38135,
+      "Rd Yaowarat Soi 6"
+     ],
+     [
+      7.90433,
+      98.37766,
+      "Bangkok Hospital (Sam Kong)"
+     ],
+     [
+      7.90712,
+      98.37679,
+      "Opp Soi Paniang"
+     ],
+     [
+      7.9069,
+      98.37328,
+      "Yaowarat Soi 3 Junction"
+     ],
+     [
+      7.90603,
+      98.3691,
+      "Lotus Sam Kong (Rd Yaowarat)"
+     ],
+     [
+      7.90473,
+      98.36357,
+      "Andamanda Water Park"
+     ],
+     [
+      7.90818,
+      98.3497,
+      "Kathu Fresh Market"
+     ],
+     [
+      7.9119,
+      98.34252,
+      "PTT Kathu"
+     ],
+     [
+      7.91127,
+      98.33612,
+      "Dcondo Kathu-Patong"
+     ],
+     [
+      7.90993,
+      98.33263,
+      "Caltex Gas Station (Si Ko)"
+     ],
+     [
+      7.90567,
+      98.32739,
+      "PTT Soi Bangthong"
+     ],
+     [
+      7.884,
+      98.30181,
+      "Opp Makro Na Nai"
+     ],
+     [
+      7.88276,
+      98.29334,
+      "Malin Plaza Market"
+     ],
+     [
+      7.88729,
+      98.29123,
+      "Patong Parking Area"
+     ]
+    ],
+    [
+     [
+      7.88729,
+      98.29123,
+      "start"
+     ],
+     [
+      7.88276,
+      98.29334,
+      "Opp Malin Plaza"
+     ],
+     [
+      7.884,
+      98.30181,
+      "Makro Na Nai"
+     ],
+     [
+      7.90254,
+      98.30998,
+      "Sign shop at Patong Temple"
+     ],
+     [
+      7.9057,
+      98.32732,
+      "Opp PTT Soi Bangthong"
+     ],
+     [
+      7.91001,
+      98.33258,
+      "Opp Caltex Gas Station (Si Ko)"
+     ],
+     [
+      7.91137,
+      98.33609,
+      "Opp Dcondo Kathu-Patong"
+     ],
+     [
+      7.91194,
+      98.34262,
+      "Opp PTT Kathu"
+     ],
+     [
+      7.90826,
+      98.34974,
+      "Opp Kathu Fresh Market"
+     ],
+     [
+      7.90825,
+      98.35321,
+      "Heritage Village"
+     ],
+     [
+      7.90481,
+      98.36355,
+      "Opp Andamanda Water Park"
+     ],
+     [
+      7.90595,
+      98.36834,
+      "Opp Lotus Sam Kong (Rd Yaowarat)"
+     ],
+     [
+      7.90697,
+      98.37347,
+      "Opp Yaowarat Soi 3"
+     ],
+     [
+      7.90493,
+      98.37771,
+      "Opp Bangkok Hospital"
+     ],
+     [
+      7.9029,
+      98.37785,
+      "Opp Government Savings Bank (Sam Kong)"
+     ],
+     [
+      7.90092,
+      98.38135,
+      "Opp Yaowarat Road Soi 6"
+     ],
+     [
+      7.89757,
+      98.38391,
+      "Opp Vachira Phuket Hospital"
+     ],
+     [
+      7.89609,
+      98.38677,
+      "Witthayasathit School"
+     ],
+     [
+      7.89624,
+      98.38811,
+      "Pawn Shop"
+     ],
+     [
+      7.89262,
+      98.3897,
+      "Satri Phuket School (Rd 402)"
+     ],
+     [
+      7.89108,
+      98.39192,
+      "Phuket Municipal Waterworks"
+     ],
+     [
+      7.88996,
+      98.39772,
+      "Provincial Hall Phuket (Old) Shelter"
+     ],
+     [
+      7.8881,
+      98.3983,
+      "Opp Phuket Municipality"
+     ],
+     [
+      7.88589,
+      98.39893,
+      "Rd Surin Soi 2"
+     ],
+     [
+      7.88274,
+      98.39991,
+      "Mazda Center"
+     ],
+     [
+      7.88318,
+      98.39552,
+      "Krung Thai Bank"
+     ],
+     [
+      7.88324,
+      98.39492,
+      "Royal City Hotel"
+     ],
+     [
+      7.88333,
+      98.39409,
+      "end"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "8580",
+   "name": "Airport - Chalermprakiat Rd (bypass) - Ban Rawai",
+   "headway_min": 60,
+   "km_round_trip": 131.0,
+   "stops": 75,
+   "boardings_day": 611,
+   "peak_load_pax_h": 28,
+   "peak_capacity_pax_h": 40,
+   "fleet": 5,
+   "bus_km_day": 1245,
+   "run_min_round_trip": 244.5,
+   "stops_dirs": [
+    [
+     [
+      8.10577,
+      98.30767,
+      "start"
+     ],
+     [
+      7.77231,
+      98.32202,
+      "Rawai Beach"
+     ],
+     [
+      7.77905,
+      98.32855,
+      "Sawang Arom Temple"
+     ],
+     [
+      7.78257,
+      98.32924,
+      "Seashell Museum"
+     ],
+     [
+      7.80183,
+      98.33557,
+      "Soi Saiyuan"
+     ],
+     [
+      7.80798,
+      98.33714,
+      "Soi Suksan 2"
+     ],
+     [
+      7.81023,
+      98.33773,
+      "Masjid Nuruddee Neeyah (Baan Bang Kon Tee Bon)"
+     ],
+     [
+      7.8179,
+      98.3397,
+      "PPAO Muang Phuket School"
+     ],
+     [
+      7.82241,
+      98.34071,
+      "Chalong Roundabout on Chaofa West Road"
+     ],
+     [
+      7.8327,
+      98.33882,
+      "Entrance Soi Yod Sanae"
+     ],
+     [
+      7.84062,
+      98.33494,
+      "Lotus Chalong"
+     ],
+     [
+      7.84573,
+      98.33438,
+      "GM Latex Company Limited Outlet"
+     ],
+     [
+      7.85818,
+      98.34049,
+      "Nr Chao Fa Thani Village"
+     ],
+     [
+      7.8625,
+      98.34483,
+      "Bed Chill Company Limited (Nr Bird Park Entrance)"
+     ],
+     [
+      7.87125,
+      98.36057,
+      "Dibuk Hospital"
+     ],
+     [
+      7.88076,
+      98.36371,
+      "Naka Recycle Shop"
+     ],
+     [
+      7.88857,
+      98.36729,
+      "Central"
+     ],
+     [
+      7.89297,
+      98.36897,
+      "Central Festival (Rd Chalerm Phrakiat R.9)"
+     ],
+     [
+      7.89641,
+      98.36854,
+      "Big C"
+     ],
+     [
+      7.90437,
+      98.36772,
+      "Medicare"
+     ],
+     [
+      7.90732,
+      98.36774,
+      "Kittiwonaram Temple"
+     ],
+     [
+      7.91977,
+      98.36985,
+      "James Gallery"
+     ],
+     [
+      7.92389,
+      98.37144,
+      "Pornthip Shop"
+     ],
+     [
+      7.93691,
+      98.37807,
+      "Opp IKEA"
+     ],
+     [
+      7.93965,
+      98.37974,
+      "Opp Ratsadaram Temple"
+     ],
+     [
+      7.94674,
+      98.38421,
+      "Opp Premium Outlet"
+     ],
+     [
+      7.95275,
+      98.38789,
+      "Opp Toyota Pearl (Bypass)"
+     ],
+     [
+      7.95923,
+      98.38347,
+      "Opp Muslim School Bus Shelter"
+     ],
+     [
+      7.96483,
+      98.37623,
+      "Plern Jai Market"
+     ],
+     [
+      7.96718,
+      98.37313,
+      "Isuzu Kohkaew"
+     ],
+     [
+      7.97769,
+      98.3672,
+      "Baan Tharuea School"
+     ],
+     [
+      7.97993,
+      98.36488,
+      "Opp Taruaa Police Booth Bus Shelter"
+     ],
+     [
+      7.98079,
+      98.36393,
+      "Robinson Thalang"
+     ]
+    ],
+    [
+     [
+      8.10577,
+      98.30767,
+      "start"
+     ],
+     [
+      8.09837,
+      98.30671,
+      "Sugar Marine Hotel"
+     ],
+     [
+      8.08994,
+      98.32392,
+      "Opp Thalang Technical College"
+     ],
+     [
+      8.0879,
+      98.34166,
+      "Highway Police Post"
+     ],
+     [
+      8.06699,
+      98.34224,
+      "Agricultural Research Development Center"
+     ],
+     [
+      8.05049,
+      98.33775,
+      "Mud Dok Khao Junction"
+     ],
+     [
+      8.03426,
+      98.33354,
+      "Opp Thalang Public Health"
+     ],
+     [
+      8.03309,
+      98.33348,
+      "Prathong Temple"
+     ],
+     [
+      8.03119,
+      98.3334,
+      "Thalang District Office"
+     ],
+     [
+      8.02669,
+      98.33334,
+      "Opp Phra Nang Sang Temple"
+     ],
+     [
+      8.02151,
+      98.33551,
+      "Lotus Thalang"
+     ],
+     [
+      8.00514,
+      98.34407,
+      "Opp Ban Lipon School"
+     ],
+     [
+      7.99263,
+      98.3536,
+      "Provincial Electricity Authority Thalang"
+     ],
+     [
+      7.98007,
+      98.36499,
+      "Monument Junction Uthen Thawai Shelter (Bef Thalang Council)"
+     ],
+     [
+      7.97784,
+      98.36728,
+      "Opp Baan Tharuea School"
+     ],
+     [
+      7.96483,
+      98.37643,
+      "Supalai Lankview Phuket"
+     ],
+     [
+      7.95925,
+      98.38365,
+      "Muslim School Bus Shelter"
+     ],
+     [
+      7.95252,
+      98.38791,
+      "Toyota Pearl (Bypass)"
+     ],
+     [
+      7.94646,
+      98.38418,
+      "Premium Outlet"
+     ],
+     [
+      7.93955,
+      98.37989,
+      "Ratsadaram Temple"
+     ],
+     [
+      7.93658,
+      98.37809,
+      "IKEA"
+     ],
+     [
+      7.91808,
+      98.36933,
+      "Krungsri Bank (Bypass)"
+     ],
+     [
+      7.91243,
+      98.36789,
+      "Big Gym"
+     ],
+     [
+      7.91026,
+      98.36785,
+      "Thanachart Bank (Bypass Branch)"
+     ],
+     [
+      7.90438,
+      98.36778,
+      "Lotus Samkong"
+     ],
+     [
+      7.89572,
+      98.36875,
+      "Opp Big C"
+     ],
+     [
+      7.89217,
+      98.36904,
+      "Baan And Beyond"
+     ],
+     [
+      7.88855,
+      98.36734,
+      "Central Floresta (Dara Hotel Side)"
+     ],
+     [
+      7.88078,
+      98.36379,
+      "Market Chao Fa Variety Three Junction (Market Tai Rot Naka)"
+     ],
+     [
+      7.87117,
+      98.36059,
+      "Phuket Villa 2 Village Bus Shelter"
+     ],
+     [
+      7.86217,
+      98.3446,
+      "GT Home Mart"
+     ],
+     [
+      7.85788,
+      98.33992,
+      "TOT Chalong"
+     ],
+     [
+      7.8463,
+      98.33442,
+      "Phuket Silathong (Nattaton Trading) Chalong Temple"
+     ],
+     [
+      7.84046,
+      98.33507,
+      "SCG Cement Factory Opp Lotus Chalong"
+     ],
+     [
+      7.83197,
+      98.33933,
+      "Yaowarat Gold Shop (Chalong)"
+     ],
+     [
+      7.81784,
+      98.33982,
+      "Opp PPAO Muang Phuket School"
+     ],
+     [
+      7.81035,
+      98.33789,
+      "Opp Masjid Nuruddee Neeyah"
+     ],
+     [
+      7.80795,
+      98.33726,
+      "Soi Suksan 2"
+     ],
+     [
+      7.80181,
+      98.33571,
+      "Opp Soi Saiyuan"
+     ],
+     [
+      7.78256,
+      98.32934,
+      "Opp Seashell Museum"
+     ],
+     [
+      7.77904,
+      98.32864,
+      "Opp Sawang Arom Temple"
+     ],
+     [
+      7.77231,
+      98.32202,
+      "Rawai Beach"
+     ]
+    ]
+   ]
+  },
+  {
+   "route": "8581",
+   "name": "Airport - Patong - Ban Kata",
+   "headway_min": 60,
+   "km_round_trip": 110.5,
+   "stops": 104,
+   "boardings_day": 1065,
+   "peak_load_pax_h": 33,
+   "peak_capacity_pax_h": 40,
+   "fleet": 4,
+   "bus_km_day": 1050,
+   "run_min_round_trip": 212.5,
+   "stops_dirs": [
+    [
+     [
+      7.8156,
+      98.30076,
+      "start"
+     ],
+     [
+      7.81834,
+      98.3003,
+      "Pamookkoo Resort"
+     ],
+     [
+      7.81888,
+      98.30011,
+      "Opp Kata Palm Hotel"
+     ],
+     [
+      7.82055,
+      98.29944,
+      "Opp 7-11 Katekwan Road"
+     ],
+     [
+      7.82244,
+      98.29869,
+      "Opp Ibis"
+     ],
+     [
+      7.82427,
+      98.29757,
+      "Opp Patak Road Soi 3 "
+     ],
+     [
+      7.82508,
+      98.29703,
+      "Ozo Hotel"
+     ],
+     [
+      7.82556,
+      98.29684,
+      "Kata Center"
+     ],
+     [
+      7.82625,
+      98.29671,
+      "Tai Na Road Junction"
+     ],
+     [
+      7.83026,
+      98.29511,
+      "Opp Karon Stadium"
+     ],
+     [
+      7.83217,
+      98.29512,
+      "Opp Andaman Seaview Hotel"
+     ],
+     [
+      7.83417,
+      98.29516,
+      "Opp Karon Rd - Bangla Rd Intersection"
+     ],
+     [
+      7.84368,
+      98.29427,
+      "Virupaksa Naga Statue (Karon Beach) "
+     ],
+     [
+      7.84772,
+      98.29337,
+      "Karon Circle"
+     ],
+     [
+      7.85396,
+      98.29246,
+      "Karon Beach Public Park"
+     ],
+     [
+      7.86095,
+      98.28456,
+      "Secret Cliff Restaurant"
+     ],
+     [
+      7.87811,
+      98.2913,
+      "SM Resort"
+     ],
+     [
+      7.88276,
+      98.29334,
+      "Malin Plaza Market"
+     ],
+     [
+      7.88752,
+      98.29137,
+      "Patong Parking Area"
+     ],
+     [
+      7.88992,
+      98.29304,
+      "Opp Baan Laimai Beach Resort & Spa"
+     ],
+     [
+      7.89398,
+      98.29518,
+      "Bangla Police Post"
+     ],
+     [
+      7.89845,
+      98.29675,
+      "Loma food center"
+     ],
+     [
+      7.90262,
+      98.29697,
+      "Opp Phuket Graceland Resort & Spa"
+     ],
+     [
+      7.90479,
+      98.29719,
+      "Opp Four Points Hotel Patong"
+     ],
+     [
+      7.90515,
+      98.30101,
+      "Khok Makham Intersection"
+     ],
+     [
+      7.90398,
+      98.30498,
+      "Government Savings Bank Patong Branch"
+     ],
+     [
+      7.90254,
+      98.30998,
+      "Sign shop at Patong Temple"
+     ],
+     [
+      7.9057,
+      98.32732,
+      "Opp PTT Soi Bangthong"
+     ],
+     [
+      7.91001,
+      98.33258,
+      "Opp Caltex Gas Station (Si Ko)"
+     ],
+     [
+      7.91137,
+      98.33609,
+      "Opp Dcondo Kathu-Patong"
+     ],
+     [
+      7.91194,
+      98.34262,
+      "Opp PTT Kathu"
+     ],
+     [
+      7.90826,
+      98.34974,
+      "Opp Kathu Fresh Market"
+     ],
+     [
+      7.90825,
+      98.35321,
+      "Heritage Village"
+     ],
+     [
+      7.90481,
+      98.36355,
+      "Opp Andamanda Water Park"
+     ],
+     [
+      7.9086,
+      98.36766,
+      "Kittiwonaram Temple"
+     ],
+     [
+      7.91977,
+      98.36985,
+      "James Gallery"
+     ],
+     [
+      7.92389,
+      98.37144,
+      "Pornthip Shop"
+     ],
+     [
+      7.93691,
+      98.37807,
+      "Opp IKEA"
+     ],
+     [
+      7.93965,
+      98.37974,
+      "Opp Ratsadaram Temple"
+     ],
+     [
+      7.94674,
+      98.38421,
+      "Opp Premium Outlet"
+     ],
+     [
+      7.95275,
+      98.38789,
+      "Opp Toyota Pearl (Bypass)"
+     ],
+     [
+      7.95923,
+      98.38347,
+      "Opp Muslim School Bus Shelter"
+     ],
+     [
+      7.96718,
+      98.37313,
+      "Isuzu Kohkaew"
+     ],
+     [
+      7.97769,
+      98.3672,
+      "Baan Tharuea School"
+     ],
+     [
+      7.97993,
+      98.36488,
+      "Opp Taruaa Police Booth Bus Shelter"
+     ],
+     [
+      7.9819,
+      98.36287,
+      "Robinson Thalang"
+     ],
+     [
+      7.98236,
+      98.3624,
+      "Shell Gas Station (Tahruaa)"
+     ],
+     [
+      7.98789,
+      98.35691,
+      "Thaiwatsadu Thalang"
+     ],
+     [
+      7.99228,
+      98.35362,
+      "Sinsuk Thani Village"
+     ],
+     [
+      8.00468,
+      98.34424,
+      "Baan Lipon School"
+     ],
+     [
+      8.02049,
+      98.33586,
+      "Makro Thalang"
+     ],
+     [
+      8.02649,
+      98.33323,
+      "Phra Nang Sang Temple"
+     ],
+     [
+      8.03496,
+      98.33345,
+      "Thalang Public Health"
+     ],
+     [
+      8.05291,
+      98.33836,
+      "Mud Dok Khao Traffic Light Junction"
+     ],
+     [
+      8.0666,
+      98.34214,
+      "Muang Thalang School"
+     ],
+     [
+      8.08863,
+      98.34101,
+      "Opp Highway Police Post"
+     ],
+     [
+      8.10091,
+      98.3072,
+      "Soi Naiyang 16"
+     ],
+     [
+      8.1058,
+      98.30755,
+      "Phuket International Airport"
+     ]
+    ],
+    [
+     [
+      8.10577,
+      98.30767,
+      "start"
+     ],
+     [
+      8.09837,
+      98.30671,
+      "Sugar Marine Hotel"
+     ],
+     [
+      8.0879,
+      98.34166,
+      "Highway Police Post"
+     ],
+     [
+      8.06699,
+      98.34224,
+      "Agricultural Research Development Center"
+     ],
+     [
+      8.05049,
+      98.33775,
+      "Mud Dok Khao Junction"
+     ],
+     [
+      8.03426,
+      98.33354,
+      "Opp Thalang Public Health"
+     ],
+     [
+      8.03309,
+      98.33348,
+      "Prathong Temple"
+     ],
+     [
+      8.03119,
+      98.3334,
+      "Thalang District Office"
+     ],
+     [
+      8.02669,
+      98.33334,
+      "Opp Phra Nang Sang Temple"
+     ],
+     [
+      8.02151,
+      98.33551,
+      "Lotus Thalang"
+     ],
+     [
+      8.00514,
+      98.34407,
+      "Opp Ban Lipon School"
+     ],
+     [
+      7.98007,
+      98.36499,
+      "Monument Junction Uthen Thawai Shelter (Bef Thalang Council)"
+     ],
+     [
+      7.97784,
+      98.36728,
+      "Opp Baan Tharuea School"
+     ],
+     [
+      7.95925,
+      98.38365,
+      "Muslim School Bus Shelter"
+     ],
+     [
+      7.95252,
+      98.38791,
+      "Toyota Pearl (Bypass)"
+     ],
+     [
+      7.94646,
+      98.38418,
+      "Premium Outlet"
+     ],
+     [
+      7.93955,
+      98.37989,
+      "Ratsadaram Temple"
+     ],
+     [
+      7.93658,
+      98.37809,
+      "IKEA"
+     ],
+     [
+      7.91808,
+      98.36933,
+      "Krungsri Bank (Bypass)"
+     ],
+     [
+      7.91243,
+      98.36789,
+      "Big Gym"
+     ],
+     [
+      7.91004,
+      98.36793,
+      "Thanachart Bank (Bypass Branch)"
+     ],
+     [
+      7.90473,
+      98.36357,
+      "Andamanda Water Park"
+     ],
+     [
+      7.90818,
+      98.3497,
+      "Kathu Fresh Market"
+     ],
+     [
+      7.9119,
+      98.34252,
+      "PTT Kathu"
+     ],
+     [
+      7.91127,
+      98.33612,
+      "Dcondo Kathu-Patong"
+     ],
+     [
+      7.90993,
+      98.33263,
+      "Caltex Gas Station (Si Ko)"
+     ],
+     [
+      7.90567,
+      98.32739,
+      "PTT Soi Bangthong"
+     ],
+     [
+      7.89937,
+      98.30003,
+      "Indigo Hotel"
+     ],
+     [
+      7.8911,
+      98.29767,
+      "Patong Electric Authority"
+     ],
+     [
+      7.88816,
+      98.29537,
+      "Soi Rasdrutthit 200 Pi 2"
+     ],
+     [
+      7.88276,
+      98.29334,
+      "Opp Malin Plaza"
+     ],
+     [
+      7.87811,
+      98.2913,
+      "Opp SM Resort"
+     ],
+     [
+      7.86071,
+      98.28511,
+      "Secret Cliff Resort"
+     ],
+     [
+      7.85396,
+      98.29246,
+      "Opp Karon Beach Public Park"
+     ],
+     [
+      7.848,
+      98.29336,
+      "Karon Circle"
+     ],
+     [
+      7.84404,
+      98.29418,
+      "Woraburi Phuket Resort"
+     ],
+     [
+      7.83417,
+      98.29516,
+      "Karon Rd - Bangla Rd Intersection"
+     ],
+     [
+      7.83217,
+      98.29512,
+      "Andaman Seaview Hotel"
+     ],
+     [
+      7.83048,
+      98.29511,
+      "Karon Stadium"
+     ],
+     [
+      7.82556,
+      98.29684,
+      "Kata Center"
+     ],
+     [
+      7.82427,
+      98.29757,
+      "Rd Patak Soi 3"
+     ],
+     [
+      7.82244,
+      98.29869,
+      "Ibis Hotel"
+     ],
+     [
+      7.82055,
+      98.29944,
+      "7-11 Katekwan Road"
+     ],
+     [
+      7.81888,
+      98.30011,
+      "Baan Kata Bus Stop"
+     ],
+     [
+      7.81834,
+      98.3003,
+      "Pamookkoo Resort"
+     ],
+     [
+      7.81627,
+      98.30067,
+      "end"
+     ]
+    ]
+   ]
+  }
+ ],
+ "calibration": {
+  "target_riders_day": 9699,
+  "dlt_fleet_mid": 212.0,
+  "tourist_hub_factor": 0.087,
+  "base_transit_trips_day": {
+   "res_car": 909,
+   "res_moto": 1442,
+   "res_none": 1856,
+   "tour_thai": 5321,
+   "tour_for": 46847,
+   "hub": 10985
+  },
+  "fixed_route_share": {
+   "res_car": 0.002,
+   "res_moto": 0.002,
+   "res_none": 0.03,
+   "tour_thai": 0.0163472212659772,
+   "tour_for": 0.0163472212659772,
+   "hub": 0.0069562643685009366
+  },
+  "asc_calibrated": {
+   "res_car": -7.543780488751153,
+   "res_moto": -2.442952912055154,
+   "res_none": -12.605899264085586,
+   "tour_thai": -10.915916532264276,
+   "tour_for": -7.646541544551981,
+   "hub": -11.72254718552573
+  }
+ },
+ "vs_existing": {
+  "riders_day": 0,
+  "delay_pcu_h_peak": 0.0,
+  "pcu_km_peak": 0,
+  "pcu_trips_removed_peak": 0.0,
+  "fleet": 0,
+  "bus_km_day": 0
+ }
+}
