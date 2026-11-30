@@ -1,0 +1,737 @@
+[
+ {
+  "name": "Chalong",
+  "name_th": "ฉลอง",
+  "kind": "town",
+  "lat": 7.8465199,
+  "lon": 98.3344152
+ },
+ {
+  "name": "Phromthep Cape",
+  "name_th": "แหลมพรหมเทพ",
+  "kind": "cape",
+  "lat": 7.7588917,
+  "lon": 98.3033822
+ },
+ {
+  "name": "Pa Tong",
+  "name_th": "ป่าตอง",
+  "kind": "town",
+  "lat": 7.8949476,
+  "lon": 98.2988023
+ },
+ {
+  "name": "Karon",
+  "name_th": "กะรน",
+  "kind": "town",
+  "lat": 7.84752,
+  "lon": 98.2981141
+ },
+ {
+  "name": "Kamala",
+  "name_th": "กมลา",
+  "kind": "village",
+  "lat": 7.949931,
+  "lon": 98.2827611
+ },
+ {
+  "name": "Kathu",
+  "name_th": "กะทู้",
+  "kind": "town",
+  "lat": 7.9107004,
+  "lon": 98.3337592
+ },
+ {
+  "name": "Pa Khlok",
+  "name_th": "ป่าคลอก",
+  "kind": "village",
+  "lat": 7.9637583,
+  "lon": 98.3858554
+ },
+ {
+  "name": "Mai Khao",
+  "name_th": "ไม้ขาว",
+  "kind": "neighbourhood",
+  "lat": 8.1255701,
+  "lon": 98.3080305
+ },
+ {
+  "name": "Kata Yai Beach",
+  "name_th": "หาดกะตะใหญ่",
+  "kind": "neighbourhood",
+  "lat": 7.8210348,
+  "lon": 98.2983685
+ },
+ {
+  "name": "Tawan Place",
+  "name_th": "ตะวันเพลส",
+  "kind": "neighbourhood",
+  "lat": 7.9831812,
+  "lon": 98.3527179
+ },
+ {
+  "name": "Nai Harn",
+  "name_th": "ในหาน",
+  "kind": "neighbourhood",
+  "lat": 7.7767879,
+  "lon": 98.3057706
+ },
+ {
+  "name": "Rawai",
+  "name_th": "ราไวย์",
+  "kind": "town",
+  "lat": 7.7758136,
+  "lon": 98.3277162
+ },
+ {
+  "name": "Bang Thao Beach",
+  "name_th": "หาดบางเทา",
+  "kind": "neighbourhood",
+  "lat": 8.0116924,
+  "lon": 98.292826
+ },
+ {
+  "name": "Surin Beach",
+  "name_th": "หาดสุรินทร์",
+  "kind": "neighbourhood",
+  "lat": 7.9758217,
+  "lon": 98.2790818
+ },
+ {
+  "name": "Nai Thon Beach",
+  "name_th": "หาดในทอน",
+  "kind": "neighbourhood",
+  "lat": 8.0594295,
+  "lon": 98.2788674
+ },
+ {
+  "name": "Nai Yang Beach",
+  "name_th": "หาดในยาง",
+  "kind": "neighbourhood",
+  "lat": 8.0921345,
+  "lon": 98.3005192
+ },
+ {
+  "name": "Kata Noi Beach",
+  "name_th": "หาดกะตะน้อย",
+  "kind": "neighbourhood",
+  "lat": 7.8074484,
+  "lon": 98.3004932
+ },
+ {
+  "name": "Leam Yamu",
+  "name_th": "แหลมยามู",
+  "kind": "cape",
+  "lat": 7.9862686,
+  "lon": 98.4237694
+ },
+ {
+  "name": "Laem Khao Khat",
+  "name_th": "แหลมเขาขาด",
+  "kind": "cape",
+  "lat": 7.808164,
+  "lon": 98.3882263
+ },
+ {
+  "name": "Laem Panwa",
+  "name_th": "แหลมพันวา",
+  "kind": "cape",
+  "lat": 7.7997305,
+  "lon": 98.4083894
+ },
+ {
+  "name": "Phuket Old Town",
+  "name_th": "เมืองเก่าภูเก็ต",
+  "kind": "neighbourhood",
+  "lat": 7.8847774,
+  "lon": 98.3892206
+ },
+ {
+  "name": "Ban Khlong Kian",
+  "name_th": "บ้านคลองเคียน",
+  "kind": "village",
+  "lat": 8.1816134,
+  "lon": 98.436019
+ },
+ {
+  "name": "Ban Khlong Sai",
+  "name_th": "บ้านคลองไส",
+  "kind": "village",
+  "lat": 8.1971066,
+  "lon": 98.4259816
+ },
+ {
+  "name": "Ban Ti Tae",
+  "name_th": "บ้านติเตะ",
+  "kind": "village",
+  "lat": 8.1936081,
+  "lon": 98.3976005
+ },
+ {
+  "name": "Ban Chao Khrua",
+  "name_th": "บ้านเจ้าขรัว",
+  "kind": "village",
+  "lat": 8.1537571,
+  "lon": 98.3958289
+ },
+ {
+  "name": "Ban Yan Sa Ba",
+  "name_th": "บ้านย่านสะบ้า",
+  "kind": "village",
+  "lat": 8.1553763,
+  "lon": 98.436738
+ },
+ {
+  "name": "Ban Laem Hin",
+  "name_th": "บ้านแหลมหิน",
+  "kind": "village",
+  "lat": 8.1865779,
+  "lon": 98.3419146
+ },
+ {
+  "name": "Ban Tong Lang",
+  "name_th": "บ้านทองหลาง",
+  "kind": "village",
+  "lat": 8.2043447,
+  "lon": 98.3733836
+ },
+ {
+  "name": "Ban Ba Gan",
+  "name_th": "บ้านบากัน",
+  "kind": "village",
+  "lat": 8.1695547,
+  "lon": 98.3708092
+ },
+ {
+  "name": "Ban Bang Chan",
+  "name_th": "บ้านบางจัน",
+  "kind": "village",
+  "lat": 8.1522223,
+  "lon": 98.3775308
+ },
+ {
+  "name": "Ban Sa Pam",
+  "name_th": "บ้านสะปำ",
+  "kind": "village",
+  "lat": 7.9408853,
+  "lon": 98.3959891
+ },
+ {
+  "name": "Ban Bang Ku",
+  "name_th": "บ้านบางคู",
+  "kind": "village",
+  "lat": 7.9557486,
+  "lon": 98.3801094
+ },
+ {
+  "name": "Ban Kata",
+  "name_th": "บ้านกะตะ",
+  "kind": "quarter",
+  "lat": 7.8188485,
+  "lon": 98.3087961
+ },
+ {
+  "name": "Ban Hat Sai Plueak Ho",
+  "name_th": "บ้านหาดทรายเปลือกหอย",
+  "kind": "hamlet",
+  "lat": 8.2057574,
+  "lon": 98.4358487
+ },
+ {
+  "name": "Ban Tha Ruea",
+  "name_th": "บ้านท่าเรือ",
+  "kind": "village",
+  "lat": 8.1907868,
+  "lon": 98.4029225
+ },
+ {
+  "name": "Thalang",
+  "name_th": "ถลาง",
+  "kind": "town",
+  "lat": 8.0294356,
+  "lon": 98.3332379
+ },
+ {
+  "name": "Ban Yid",
+  "name_th": "",
+  "kind": "village",
+  "lat": 8.1548869,
+  "lon": 98.3207175
+ },
+ {
+  "name": "Ban Makprok",
+  "name_th": "",
+  "kind": "village",
+  "lat": 8.1369169,
+  "lon": 98.3417996
+ },
+ {
+  "name": "Ratsada",
+  "name_th": "รัษฎา",
+  "kind": "town",
+  "lat": 7.9077741,
+  "lon": 98.4016642
+ },
+ {
+  "name": "Wichit",
+  "name_th": "วิชิต",
+  "kind": "town",
+  "lat": 7.8617292,
+  "lon": 98.3687689
+ },
+ {
+  "name": "Ban Chalong",
+  "name_th": "บ้านฉลอง",
+  "kind": "quarter",
+  "lat": 7.8465725,
+  "lon": 98.3344152
+ },
+ {
+  "name": "Ban Rawai",
+  "name_th": "บ้านราไวย์",
+  "kind": "quarter",
+  "lat": 7.7759592,
+  "lon": 98.3284822
+ },
+ {
+  "name": "Ban Karon",
+  "name_th": "บ้านกะรน",
+  "kind": "quarter",
+  "lat": 7.8475475,
+  "lon": 98.2980412
+ },
+ {
+  "name": "Choeng Thale",
+  "name_th": "เชิงทะเล",
+  "kind": "town",
+  "lat": 7.9890546,
+  "lon": 98.3070153
+ },
+ {
+  "name": "Ban Bang Thao",
+  "name_th": "บ้านบางเทา",
+  "kind": "village",
+  "lat": 7.9798471,
+  "lon": 98.2945503
+ },
+ {
+  "name": "Laem Yang",
+  "name_th": "แหลมยาง",
+  "kind": "cape",
+  "lat": 8.0702734,
+  "lon": 98.440222
+ },
+ {
+  "name": "Laem Nga",
+  "name_th": "แหลมหงา",
+  "kind": "cape",
+  "lat": 7.913971,
+  "lon": 98.4404953
+ },
+ {
+  "name": "Laem Kho Kwang",
+  "name_th": "แหลมคอกวาง",
+  "kind": "cape",
+  "lat": 7.7809278,
+  "lon": 98.3887922
+ },
+ {
+  "name": "Laem Ka",
+  "name_th": "แหลมกา",
+  "kind": "cape",
+  "lat": 7.7790641,
+  "lon": 98.3348383
+ },
+ {
+  "name": "Laem Son",
+  "name_th": "แหลมสน",
+  "kind": "cape",
+  "lat": 7.9878939,
+  "lon": 98.2702586
+ },
+ {
+  "name": "Laem Rap",
+  "name_th": "แหลมราบ",
+  "kind": "cape",
+  "lat": 7.8119837,
+  "lon": 98.2960417
+ },
+ {
+  "name": "Laem Sai",
+  "name_th": "แหลมไทร",
+  "kind": "cape",
+  "lat": 7.8254105,
+  "lon": 98.290708
+ },
+ {
+  "name": "Laem Tor",
+  "name_th": "แหลมตอ",
+  "kind": "cape",
+  "lat": 8.0338892,
+  "lon": 98.2791226
+ },
+ {
+  "name": "Laem Son",
+  "name_th": "แหลมสน",
+  "kind": "cape",
+  "lat": 8.0392856,
+  "lon": 98.2719206
+ },
+ {
+  "name": "Laem Thai Phao",
+  "name_th": "แหลมท้ายเภา",
+  "kind": "cape",
+  "lat": 7.941583,
+  "lon": 98.2720801
+ },
+ {
+  "name": "Laem Mai Phai",
+  "name_th": "แหลมไม้พาย",
+  "kind": "cape",
+  "lat": 7.9702523,
+  "lon": 98.2763904
+ },
+ {
+  "name": "The Royal Valley",
+  "name_th": "The Royal Valley",
+  "kind": "locality",
+  "lat": 7.8449085,
+  "lon": 98.3465252
+ },
+ {
+  "name": "Sea Gypsy Village",
+  "name_th": "หมู่บ้านชาวเล",
+  "kind": "neighbourhood",
+  "lat": 7.8748186,
+  "lon": 98.4218235
+ },
+ {
+  "name": "Nanai",
+  "name_th": "นาใน",
+  "kind": "neighbourhood",
+  "lat": 7.8867179,
+  "lon": 98.3028165
+ },
+ {
+  "name": "บ้านทรายทอง",
+  "name_th": "บ้านทรายทอง",
+  "kind": "neighbourhood",
+  "lat": 7.9008956,
+  "lon": 98.3359255
+ },
+ {
+  "name": "Tak Dad",
+  "name_th": "ตากแดด",
+  "kind": "village",
+  "lat": 7.9020255,
+  "lon": 98.3548915
+ },
+ {
+  "name": "Ban Nakok",
+  "name_th": "บ้านนากก",
+  "kind": "village",
+  "lat": 7.8622077,
+  "lon": 98.3359688
+ },
+ {
+  "name": "Ban Nai Trok",
+  "name_th": "บ้านในตรอก",
+  "kind": "village",
+  "lat": 7.8594434,
+  "lon": 98.3308586
+ },
+ {
+  "name": "บ้านตีนเขา",
+  "name_th": "บ้านตีนเขา",
+  "kind": "village",
+  "lat": 7.8752922,
+  "lon": 98.3462468
+ },
+ {
+  "name": "บ้านเก็ตโฮ่",
+  "name_th": "บ้านเก็ตโฮ่",
+  "kind": "village",
+  "lat": 7.9010379,
+  "lon": 98.3518866
+ },
+ {
+  "name": "Ban Kata Kiri",
+  "name_th": "บ้านกะตะคีรี",
+  "kind": "neighbourhood",
+  "lat": 7.8131291,
+  "lon": 98.2984266
+ },
+ {
+  "name": "Reception",
+  "name_th": "Reception",
+  "kind": "locality",
+  "lat": 7.8725587,
+  "lon": 98.4292474
+ },
+ {
+  "name": "Laem Tuk Kae",
+  "name_th": "แหลมตุ๊กแก",
+  "kind": "cape",
+  "lat": 7.8702151,
+  "lon": 98.4169036
+ },
+ {
+  "name": "ชุมชนประชาคม",
+  "name_th": "ชุมชนประชาคม",
+  "kind": "neighbourhood",
+  "lat": 7.8839443,
+  "lon": 98.4228695
+ },
+ {
+  "name": "บ้านท่าฉัตรไชย",
+  "name_th": "บ้านท่าฉัตรไชย",
+  "kind": "village",
+  "lat": 8.1970441,
+  "lon": 98.2944347
+ },
+ {
+  "name": "ชุมชนสามัคคีสามกอง",
+  "name_th": "ชุมชนสามัคคีสามกอง",
+  "kind": "village",
+  "lat": 7.902399,
+  "lon": 98.3769458
+ },
+ {
+  "name": "Ban Yid",
+  "name_th": "Ban Yid",
+  "kind": "village",
+  "lat": 8.1576566,
+  "lon": 98.315985
+ },
+ {
+  "name": "Ban Suanma Prao",
+  "name_th": "Ban Suanma Prao",
+  "kind": "village",
+  "lat": 8.1577446,
+  "lon": 98.3129396
+ },
+ {
+  "name": "Nai Thon Beach",
+  "name_th": "หาดในทอน",
+  "kind": "beach",
+  "lat": 8.0579841,
+  "lon": 98.2773254
+ },
+ {
+  "name": "Karon Beach",
+  "name_th": "หาดกะรน",
+  "kind": "beach",
+  "lat": 7.8439856,
+  "lon": 98.2917816
+ },
+ {
+  "name": "Paradise Beach",
+  "name_th": "Paradise Beach",
+  "kind": "beach",
+  "lat": 7.8910259,
+  "lon": 98.2653866
+ },
+ {
+  "name": "Yae Beach",
+  "name_th": "Yae Beach",
+  "kind": "beach",
+  "lat": 7.9254755,
+  "lon": 98.2669782
+ },
+ {
+  "name": "Kamala Rock Beach / The Other Kamala Beach / Rayee Beach",
+  "name_th": "หาดกมลาร็อค / หาดกมลาอีกแห่ง / หาดรายี",
+  "kind": "beach",
+  "lat": 7.9477454,
+  "lon": 98.2705059
+ },
+ {
+  "name": "Karon Noi Beach",
+  "name_th": "หาดกะรนน้อย",
+  "kind": "beach",
+  "lat": 7.8647384,
+  "lon": 98.2823516
+ },
+ {
+  "name": "Panwa Beach",
+  "name_th": "Panwa Beach",
+  "kind": "beach",
+  "lat": 7.8061108,
+  "lon": 98.4103265
+ },
+ {
+  "name": "Laem Nga Beach",
+  "name_th": "หาดแหลมงา",
+  "kind": "beach",
+  "lat": 7.9104078,
+  "lon": 98.4412147
+ },
+ {
+  "name": "Bang Tao Beach",
+  "name_th": "หาดบางเทา",
+  "kind": "beach",
+  "lat": 8.0083116,
+  "lon": 98.2885582
+ },
+ {
+  "name": "Layan Beach",
+  "name_th": "Layan Beach",
+  "kind": "beach",
+  "lat": 8.0345651,
+  "lon": 98.284102
+ },
+ {
+  "name": "Tri Trang Beach",
+  "name_th": "Tri Trang Beach",
+  "kind": "beach",
+  "lat": 7.8864203,
+  "lon": 98.2749487
+ },
+ {
+  "name": "Kalim Beach",
+  "name_th": "Kalim Beach",
+  "kind": "beach",
+  "lat": 7.9104809,
+  "lon": 98.2953576
+ },
+ {
+  "name": "Krathing Beach",
+  "name_th": "หาดกระทิง",
+  "kind": "beach",
+  "lat": 7.7778859,
+  "lon": 98.2951304
+ },
+ {
+  "name": "หาดเกาะมาลี",
+  "name_th": "หาดเกาะมาลี",
+  "kind": "beach",
+  "lat": 7.923983,
+  "lon": 98.4554506
+ },
+ {
+  "name": "Chalong Beach",
+  "name_th": "Chalong Beach",
+  "kind": "beach",
+  "lat": 7.813472,
+  "lon": 98.3418962
+ },
+ {
+  "name": "Siray Bay Beach",
+  "name_th": "Siray Bay Beach",
+  "kind": "beach",
+  "lat": 7.8725104,
+  "lon": 98.4283247
+ },
+ {
+  "name": "Merlin Beach",
+  "name_th": "Merlin Beach",
+  "kind": "beach",
+  "lat": 7.8824032,
+  "lon": 98.2715521
+ },
+ {
+  "name": "Freedom Beach",
+  "name_th": "หาดไม้ง้าว",
+  "kind": "beach",
+  "lat": 7.8749101,
+  "lon": 98.2750415
+ },
+ {
+  "name": "Laem Ka nude beach",
+  "name_th": "Laem Ka nude beach",
+  "kind": "beach",
+  "lat": 7.7768747,
+  "lon": 98.3361115
+ },
+ {
+  "name": "Banana Beach",
+  "name_th": "บาบาน่าบีช",
+  "kind": "beach",
+  "lat": 8.0419675,
+  "lon": 98.2762751
+ },
+ {
+  "name": "Trisara Beach",
+  "name_th": "Trisara Beach",
+  "kind": "beach",
+  "lat": 8.0356196,
+  "lon": 98.2754506
+ },
+ {
+  "name": "Haad Pak Phra Beach",
+  "name_th": "หาดปากพระ",
+  "kind": "beach",
+  "lat": 8.1997373,
+  "lon": 98.2900113
+ },
+ {
+  "name": "Sai Kaew Beach",
+  "name_th": "หาดทรายแก้ว",
+  "kind": "beach",
+  "lat": 8.1950243,
+  "lon": 98.2854364
+ },
+ {
+  "name": "Ao He Beach",
+  "name_th": "หาดอ่าวเฮ",
+  "kind": "beach",
+  "lat": 7.7427964,
+  "lon": 98.3727461
+ },
+ {
+  "name": "Nai Yang Beach",
+  "name_th": "Nai Yang Beach",
+  "kind": "beach",
+  "lat": 8.0902432,
+  "lon": 98.2955778
+ },
+ {
+  "name": "Kamala Beach Estate Apartments",
+  "name_th": "Kamala Beach Estate Apartments",
+  "kind": "beach",
+  "lat": 7.9500302,
+  "lon": 98.2755581
+ },
+ {
+  "name": "Hua Beach",
+  "name_th": "หาดหัว",
+  "kind": "beach",
+  "lat": 7.9474405,
+  "lon": 98.2651896
+ },
+ {
+  "name": "Bang Kwan Beach",
+  "name_th": "หาดบางขวัญ",
+  "kind": "beach",
+  "lat": 8.219957,
+  "lon": 98.2822182
+ },
+ {
+  "name": "Lek Beach",
+  "name_th": "หาดเล็ก",
+  "kind": "beach",
+  "lat": 7.7899142,
+  "lon": 98.3836793
+ },
+ {
+  "name": "Daeng Beach",
+  "name_th": "หาดแดง",
+  "kind": "beach",
+  "lat": 7.7866479,
+  "lon": 98.3868548
+ },
+ {
+  "name": "Kho Kwang Beach",
+  "name_th": "หาดคอกวาง",
+  "kind": "beach",
+  "lat": 7.7820757,
+  "lon": 98.3862462
+ },
+ {
+  "name": "Mai Phai Beach",
+  "name_th": "หาดไม้ไผ่",
+  "kind": "beach",
+  "lat": 7.7823277,
+  "lon": 98.3887282
+ }
+]

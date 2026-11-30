@@ -1,0 +1,1 @@
+COLLAPSED at episode 608: last 200 episodes used 16% of the budget (threshold 20% after 600 episodes); training stopped

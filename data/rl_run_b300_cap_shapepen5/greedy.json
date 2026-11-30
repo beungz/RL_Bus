@@ -1,0 +1,12 @@
+{
+ "network": [],
+ "fast": {
+  "delay_saved_pcu_h": 0.0,
+  "value": 0.0,
+  "fleet": 0,
+  "riders_day": 0.0,
+  "peak_load": [],
+  "capacity": [],
+  "overload_pax_h": 0.0
+ }
+}

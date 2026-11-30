@@ -1,0 +1,5519 @@
+{
+ "b150_cap_shape_best": {
+  "budget": 150,
+  "fleet_rl_routes": 150,
+  "within_budget": true,
+  "fleet_full_model": 148,
+  "fast_value": 85.05763279447378,
+  "full_saved": 93.0,
+  "full_pcu_trips_removed_peak": 2252.2,
+  "full_pcu_km_removed_peak": 23574,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 743,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 9699,
+   "res_moto:car:fuel": 121,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -809,
+   "tour_thai:taxi:street": 137,
+   "tour_thai:taxi:ride": 11,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -12,
+   "tour_thai:moto:rent": 5,
+   "tour_thai:hired": 189,
+   "tour_for:taxi:street": 10375,
+   "tour_for:taxi:ride": 8434,
+   "tour_for:car:rent": 5592,
+   "tour_for:moto:rent": 4305,
+   "tour_for:van": 6417,
+   "tour_for:hired": 14247,
+   "hub:taxi:street": 7110,
+   "hub:taxi:ride": 3495,
+   "hub:van": 534,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2036,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 675,
+   "hub:hired": 2308
+  },
+  "riders_day": 85246,
+  "boardings_day": 104014,
+  "bus_km_day": 28533,
+  "share_of_motorised": 0.05159151401295267,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1640,
+    "share_of_motorised": 0.0036
+   },
+   "res_moto": {
+    "riders_day": 11247,
+    "share_of_motorised": 0.0156
+   },
+   "res_none": {
+    "riders_day": 1048,
+    "share_of_motorised": 0.0169
+   },
+   "tour_thai": {
+    "riders_day": 791,
+    "share_of_motorised": 0.0279
+   },
+   "tour_for": {
+    "riders_day": 53418,
+    "share_of_motorised": 0.2144
+   },
+   "hub": {
+    "riders_day": 17102,
+    "share_of_motorised": 0.1245
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 73.4,
+    "boardings_day": 23733,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 39
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 64.0,
+    "boardings_day": 6545,
+    "peak_load_pax_h": 200,
+    "peak_capacity_pax_h": 240,
+    "fleet": 12
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 121.1,
+    "boardings_day": 48724,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 56
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 48.0,
+    "boardings_day": 3520,
+    "peak_load_pax_h": 89,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 127.2,
+    "boardings_day": 16194,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 27
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 25.3,
+    "boardings_day": 5297,
+    "peak_load_pax_h": 157,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   }
+  ]
+ },
+ "b150_cap_shape_greedy": {
+  "budget": 150,
+  "fleet_rl_routes": 111,
+  "within_budget": true,
+  "fleet_full_model": 110,
+  "fast_value": 27.455771210348644,
+  "full_saved": 34.0,
+  "full_pcu_trips_removed_peak": 1058.6,
+  "full_pcu_km_removed_peak": 7732,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": -154,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 5203,
+   "res_moto:car:fuel": 6,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -1,
+   "res_none:taxi:ride": -1120,
+   "tour_thai:taxi:street": -44,
+   "tour_thai:taxi:ride": -2,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -75,
+   "tour_thai:moto:rent": -7,
+   "tour_thai:hired": -60,
+   "tour_for:taxi:street": 5021,
+   "tour_for:taxi:ride": 4298,
+   "tour_for:car:rent": 1954,
+   "tour_for:moto:rent": 1691,
+   "tour_for:van": 2711,
+   "tour_for:hired": 6895,
+   "hub:taxi:street": 4652,
+   "hub:taxi:ride": 1963,
+   "hub:van": 160,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1023,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 365,
+   "hub:hired": 1510
+  },
+  "riders_day": 45621,
+  "boardings_day": 54197,
+  "bus_km_day": 22074,
+  "share_of_motorised": 0.027610168932089642,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 742,
+    "share_of_motorised": 0.0016
+   },
+   "res_moto": {
+    "riders_day": 6636,
+    "share_of_motorised": 0.0092
+   },
+   "res_none": {
+    "riders_day": 736,
+    "share_of_motorised": 0.0119
+   },
+   "tour_thai": {
+    "riders_day": 272,
+    "share_of_motorised": 0.0096
+   },
+   "tour_for": {
+    "riders_day": 26619,
+    "share_of_motorised": 0.1068
+   },
+   "hub": {
+    "riders_day": 10616,
+    "share_of_motorised": 0.0773
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 67.9,
+    "boardings_day": 2042,
+    "peak_load_pax_h": 92,
+    "peak_capacity_pax_h": 240,
+    "fleet": 11
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 75.4,
+    "boardings_day": 3241,
+    "peak_load_pax_h": 80,
+    "peak_capacity_pax_h": 240,
+    "fleet": 13
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 34.6,
+    "boardings_day": 4142,
+    "peak_load_pax_h": 89,
+    "peak_capacity_pax_h": 240,
+    "fleet": 9
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 119.1,
+    "boardings_day": 22531,
+    "peak_load_pax_h": 457,
+    "peak_capacity_pax_h": 600,
+    "fleet": 52
+   },
+   {
+    "route": "R5",
+    "headway_min": 8,
+    "km_round_trip": 34.6,
+    "boardings_day": 15128,
+    "peak_load_pax_h": 401,
+    "peak_capacity_pax_h": 450,
+    "fleet": 15
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 40.3,
+    "boardings_day": 7112,
+    "peak_load_pax_h": 191,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   }
+  ]
+ },
+ "b150_cap_shapepen2_best": {
+  "budget": 150,
+  "fleet_rl_routes": 150,
+  "within_budget": true,
+  "fleet_full_model": 146,
+  "fast_value": 77.80636420145468,
+  "full_saved": 81.2,
+  "full_pcu_trips_removed_peak": 2117.1,
+  "full_pcu_km_removed_peak": 20974,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 155,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 7086,
+   "res_moto:car:fuel": 54,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 0,
+   "res_none:taxi:ride": -1002,
+   "tour_thai:taxi:street": 152,
+   "tour_thai:taxi:ride": 12,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -4,
+   "tour_thai:moto:rent": 5,
+   "tour_thai:hired": 208,
+   "tour_for:taxi:street": 9858,
+   "tour_for:taxi:ride": 8550,
+   "tour_for:car:rent": 5688,
+   "tour_for:moto:rent": 4659,
+   "tour_for:van": 7126,
+   "tour_for:hired": 13538,
+   "hub:taxi:street": 6235,
+   "hub:taxi:ride": 3005,
+   "hub:van": 451,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1664,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 556,
+   "hub:hired": 2024
+  },
+  "riders_day": 79654,
+  "boardings_day": 92912,
+  "bus_km_day": 28691,
+  "share_of_motorised": 0.04820719397024766,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1052,
+    "share_of_motorised": 0.0023
+   },
+   "res_moto": {
+    "riders_day": 8567,
+    "share_of_motorised": 0.0119
+   },
+   "res_none": {
+    "riders_day": 854,
+    "share_of_motorised": 0.0138
+   },
+   "tour_thai": {
+    "riders_day": 834,
+    "share_of_motorised": 0.0295
+   },
+   "tour_for": {
+    "riders_day": 53469,
+    "share_of_motorised": 0.2146
+   },
+   "hub": {
+    "riders_day": 14879,
+    "share_of_motorised": 0.1084
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 8,
+    "km_round_trip": 67.9,
+    "boardings_day": 6904,
+    "peak_load_pax_h": 315,
+    "peak_capacity_pax_h": 450,
+    "fleet": 20
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 70.3,
+    "boardings_day": 27589,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 60.8,
+    "boardings_day": 23957,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 32
+   },
+   {
+    "route": "R4",
+    "headway_min": 8,
+    "km_round_trip": 116.5,
+    "boardings_day": 27144,
+    "peak_load_pax_h": 450,
+    "peak_capacity_pax_h": 450,
+    "fleet": 40
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 24.0,
+    "boardings_day": 4808,
+    "peak_load_pax_h": 233,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 16.7,
+    "boardings_day": 931,
+    "peak_load_pax_h": 25,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 19.7,
+    "boardings_day": 221,
+    "peak_load_pax_h": 8,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 21.3,
+    "boardings_day": 1358,
+    "peak_load_pax_h": 51,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   }
+  ]
+ },
+ "b150_cap_shapepen2_greedy": {
+  "budget": 150,
+  "fleet_rl_routes": 138,
+  "within_budget": true,
+  "fleet_full_model": 136,
+  "fast_value": 68.06267677087452,
+  "full_saved": 89.7,
+  "full_pcu_trips_removed_peak": 2008.1,
+  "full_pcu_km_removed_peak": 21567,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 83,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 6639,
+   "res_moto:car:fuel": 42,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 0,
+   "res_none:taxi:ride": -1072,
+   "tour_thai:taxi:street": 124,
+   "tour_thai:taxi:ride": 10,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -14,
+   "tour_thai:moto:rent": 4,
+   "tour_thai:hired": 170,
+   "tour_for:taxi:street": 9177,
+   "tour_for:taxi:ride": 7905,
+   "tour_for:car:rent": 5213,
+   "tour_for:moto:rent": 4221,
+   "tour_for:van": 6430,
+   "tour_for:hired": 12602,
+   "hub:taxi:street": 6434,
+   "hub:taxi:ride": 3321,
+   "hub:van": 373,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1783,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 635,
+   "hub:hired": 2089
+  },
+  "riders_day": 75801,
+  "boardings_day": 91085,
+  "bus_km_day": 26818,
+  "share_of_motorised": 0.04587532967758986,
+  "over_capacity": [
+   [
+    "R2",
+    603,
+    600
+   ]
+  ],
+  "segments": {
+   "res_car": {
+    "riders_day": 980,
+    "share_of_motorised": 0.0022
+   },
+   "res_moto": {
+    "riders_day": 8108,
+    "share_of_motorised": 0.0112
+   },
+   "res_none": {
+    "riders_day": 784,
+    "share_of_motorised": 0.0127
+   },
+   "tour_thai": {
+    "riders_day": 755,
+    "share_of_motorised": 0.0267
+   },
+   "tour_for": {
+    "riders_day": 49597,
+    "share_of_motorised": 0.199
+   },
+   "hub": {
+    "riders_day": 15578,
+    "share_of_motorised": 0.1134
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 122.3,
+    "boardings_day": 30546,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 53
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 70.3,
+    "boardings_day": 33386,
+    "peak_load_pax_h": 603,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 52.5,
+    "boardings_day": 18357,
+    "peak_load_pax_h": 551,
+    "peak_capacity_pax_h": 600,
+    "fleet": 27
+   },
+   {
+    "route": "R4",
+    "headway_min": 12,
+    "km_round_trip": 74.4,
+    "boardings_day": 8795,
+    "peak_load_pax_h": 256,
+    "peak_capacity_pax_h": 300,
+    "fleet": 19
+   }
+  ]
+ },
+ "b150_cap_shapepen5_best": {
+  "budget": 150,
+  "fleet_rl_routes": 150,
+  "within_budget": true,
+  "fleet_full_model": 147,
+  "fast_value": 54.62752414140257,
+  "full_saved": 55.3,
+  "full_pcu_trips_removed_peak": 2246.2,
+  "full_pcu_km_removed_peak": 12075,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 877,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 12963,
+   "res_moto:car:fuel": 201,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -427,
+   "tour_thai:taxi:street": 196,
+   "tour_thai:taxi:ride": 9,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 8,
+   "tour_thai:moto:rent": -1,
+   "tour_thai:hired": 270,
+   "tour_for:taxi:street": 12204,
+   "tour_for:taxi:ride": 9947,
+   "tour_for:car:rent": 6809,
+   "tour_for:moto:rent": 5192,
+   "tour_for:van": 7190,
+   "tour_for:hired": 16759,
+   "hub:taxi:street": 4506,
+   "hub:taxi:ride": 704,
+   "hub:van": 51,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 619,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 56,
+   "hub:hired": 1463
+  },
+  "riders_day": 89228,
+  "boardings_day": 109205,
+  "bus_km_day": 25790,
+  "share_of_motorised": 0.05400145006625227,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1774,
+    "share_of_motorised": 0.0039
+   },
+   "res_moto": {
+    "riders_day": 14591,
+    "share_of_motorised": 0.0202
+   },
+   "res_none": {
+    "riders_day": 1428,
+    "share_of_motorised": 0.0231
+   },
+   "tour_thai": {
+    "riders_day": 943,
+    "share_of_motorised": 0.0333
+   },
+   "tour_for": {
+    "riders_day": 62150,
+    "share_of_motorised": 0.2494
+   },
+   "hub": {
+    "riders_day": 8342,
+    "share_of_motorised": 0.0608
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 76.0,
+    "boardings_day": 4921,
+    "peak_load_pax_h": 120,
+    "peak_capacity_pax_h": 240,
+    "fleet": 12
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 39.1,
+    "boardings_day": 22735,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 20
+   },
+   {
+    "route": "R3",
+    "headway_min": 12,
+    "km_round_trip": 43.2,
+    "boardings_day": 10452,
+    "peak_load_pax_h": 291,
+    "peak_capacity_pax_h": 300,
+    "fleet": 13
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 58.0,
+    "boardings_day": 24913,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 73.0,
+    "boardings_day": 25061,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 40
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 30.7,
+    "boardings_day": 10501,
+    "peak_load_pax_h": 545,
+    "peak_capacity_pax_h": 600,
+    "fleet": 18
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 46.5,
+    "boardings_day": 10623,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   }
+  ]
+ },
+ "b150_cap_shapepen5_greedy": {
+  "budget": 150,
+  "fleet_rl_routes": 132,
+  "within_budget": true,
+  "fleet_full_model": 131,
+  "fast_value": 41.96660244798022,
+  "full_saved": 42.3,
+  "full_pcu_trips_removed_peak": 2040.5,
+  "full_pcu_km_removed_peak": 10539,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 477,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 10918,
+   "res_moto:car:fuel": 156,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -504,
+   "tour_thai:taxi:street": 179,
+   "tour_thai:taxi:ride": 7,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -1,
+   "tour_thai:moto:rent": -3,
+   "tour_thai:hired": 245,
+   "tour_for:taxi:street": 11842,
+   "tour_for:taxi:ride": 9191,
+   "tour_for:car:rent": 6305,
+   "tour_for:moto:rent": 4766,
+   "tour_for:van": 6493,
+   "tour_for:hired": 16261,
+   "hub:taxi:street": 3923,
+   "hub:taxi:ride": 558,
+   "hub:van": 41,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 326,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 28,
+   "hub:hired": 1273
+  },
+  "riders_day": 82112,
+  "boardings_day": 102483,
+  "bus_km_day": 23169,
+  "share_of_motorised": 0.04969479387456971,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1374,
+    "share_of_motorised": 0.003
+   },
+   "res_moto": {
+    "riders_day": 12501,
+    "share_of_motorised": 0.0173
+   },
+   "res_none": {
+    "riders_day": 1351,
+    "share_of_motorised": 0.0218
+   },
+   "tour_thai": {
+    "riders_day": 887,
+    "share_of_motorised": 0.0313
+   },
+   "tour_for": {
+    "riders_day": 58907,
+    "share_of_motorised": 0.2364
+   },
+   "hub": {
+    "riders_day": 7093,
+    "share_of_motorised": 0.0517
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 56.4,
+    "boardings_day": 7369,
+    "peak_load_pax_h": 183,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 39.0,
+    "boardings_day": 21661,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 19
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 58.2,
+    "boardings_day": 28190,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 54.9,
+    "boardings_day": 23550,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 28
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 34.4,
+    "boardings_day": 12338,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 20
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 60.1,
+    "boardings_day": 7842,
+    "peak_load_pax_h": 239,
+    "peak_capacity_pax_h": 240,
+    "fleet": 14
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 27.1,
+    "boardings_day": 1533,
+    "peak_load_pax_h": 98,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   }
+  ]
+ },
+ "b200_cap_shape_best": {
+  "budget": 200,
+  "fleet_rl_routes": 184,
+  "within_budget": true,
+  "fleet_full_model": 181,
+  "fast_value": 98.76500826260774,
+  "full_saved": 105.2,
+  "full_pcu_trips_removed_peak": 2463.2,
+  "full_pcu_km_removed_peak": 23251,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1353,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 14068,
+   "res_moto:car:fuel": 254,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -271,
+   "tour_thai:taxi:street": 173,
+   "tour_thai:taxi:ride": 13,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 9,
+   "tour_thai:moto:rent": 7,
+   "tour_thai:hired": 238,
+   "tour_for:taxi:street": 11732,
+   "tour_for:taxi:ride": 9088,
+   "tour_for:car:rent": 6178,
+   "tour_for:moto:rent": 4541,
+   "tour_for:van": 6151,
+   "tour_for:hired": 16110,
+   "hub:taxi:street": 7338,
+   "hub:taxi:ride": 2779,
+   "hub:van": 338,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2316,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 574,
+   "hub:hired": 2382
+  },
+  "riders_day": 95006,
+  "boardings_day": 125643,
+  "bus_km_day": 33683,
+  "share_of_motorised": 0.057498338694068715,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2251,
+    "share_of_motorised": 0.005
+   },
+   "res_moto": {
+    "riders_day": 15749,
+    "share_of_motorised": 0.0218
+   },
+   "res_none": {
+    "riders_day": 1587,
+    "share_of_motorised": 0.0256
+   },
+   "tour_thai": {
+    "riders_day": 900,
+    "share_of_motorised": 0.0318
+   },
+   "tour_for": {
+    "riders_day": 57849,
+    "share_of_motorised": 0.2322
+   },
+   "hub": {
+    "riders_day": 16670,
+    "share_of_motorised": 0.1214
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 61.7,
+    "boardings_day": 7364,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 600,
+    "fleet": 25
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 16.4,
+    "boardings_day": 2564,
+    "peak_load_pax_h": 148,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 25.6,
+    "boardings_day": 384,
+    "peak_load_pax_h": 17,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 60.1,
+    "boardings_day": 21160,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 121.0,
+    "boardings_day": 49447,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R6",
+    "headway_min": 10,
+    "km_round_trip": 61.8,
+    "boardings_day": 18303,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 360,
+    "fleet": 22
+   },
+   {
+    "route": "R7",
+    "headway_min": 10,
+    "km_round_trip": 79.6,
+    "boardings_day": 19724,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 360,
+    "fleet": 26
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 25.3,
+    "boardings_day": 6697,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   }
+  ]
+ },
+ "b200_cap_shape_greedy": {
+  "budget": 200,
+  "fleet_rl_routes": 200,
+  "within_budget": true,
+  "fleet_full_model": 196,
+  "fast_value": 74.7191913800782,
+  "full_saved": 102.2,
+  "full_pcu_trips_removed_peak": 2509.7,
+  "full_pcu_km_removed_peak": 24105,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1046,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 11961,
+   "res_moto:car:fuel": 188,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -482,
+   "tour_thai:taxi:street": 185,
+   "tour_thai:taxi:ride": 15,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 16,
+   "tour_thai:moto:rent": 9,
+   "tour_thai:hired": 254,
+   "tour_for:taxi:street": 12213,
+   "tour_for:taxi:ride": 9571,
+   "tour_for:car:rent": 6472,
+   "tour_for:moto:rent": 4771,
+   "tour_for:van": 6433,
+   "tour_for:hired": 16771,
+   "hub:taxi:street": 7407,
+   "hub:taxi:ride": 3084,
+   "hub:van": 303,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2420,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 651,
+   "hub:hired": 2405
+  },
+  "riders_day": 95324,
+  "boardings_day": 118656,
+  "bus_km_day": 35748,
+  "share_of_motorised": 0.05769079466216245,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1943,
+    "share_of_motorised": 0.0043
+   },
+   "res_moto": {
+    "riders_day": 13576,
+    "share_of_motorised": 0.0188
+   },
+   "res_none": {
+    "riders_day": 1375,
+    "share_of_motorised": 0.0222
+   },
+   "tour_thai": {
+    "riders_day": 939,
+    "share_of_motorised": 0.0332
+   },
+   "tour_for": {
+    "riders_day": 60279,
+    "share_of_motorised": 0.2419
+   },
+   "hub": {
+    "riders_day": 17211,
+    "share_of_motorised": 0.1253
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 103.5,
+    "boardings_day": 44203,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 91.2,
+    "boardings_day": 19392,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 40
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 18.8,
+    "boardings_day": 3032,
+    "peak_load_pax_h": 99,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 82.8,
+    "boardings_day": 6487,
+    "peak_load_pax_h": 228,
+    "peak_capacity_pax_h": 240,
+    "fleet": 16
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 52.8,
+    "boardings_day": 18741,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 32
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 70.4,
+    "boardings_day": 22682,
+    "peak_load_pax_h": 532,
+    "peak_capacity_pax_h": 600,
+    "fleet": 39
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 44.5,
+    "boardings_day": 4120,
+    "peak_load_pax_h": 137,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   }
+  ]
+ },
+ "b200_cap_shapepen2_s11_best": {
+  "budget": 200,
+  "fleet_rl_routes": 182,
+  "within_budget": true,
+  "fleet_full_model": 180,
+  "fast_value": 86.76442878157887,
+  "full_saved": 97.3,
+  "full_pcu_trips_removed_peak": 2116.1,
+  "full_pcu_km_removed_peak": 22117,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1348,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 9809,
+   "res_moto:car:fuel": 144,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 3,
+   "res_none:taxi:ride": -682,
+   "tour_thai:taxi:street": 133,
+   "tour_thai:taxi:ride": 15,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 14,
+   "tour_thai:moto:rent": 12,
+   "tour_thai:hired": 183,
+   "tour_for:taxi:street": 8775,
+   "tour_for:taxi:ride": 7374,
+   "tour_for:car:rent": 4848,
+   "tour_for:moto:rent": 3850,
+   "tour_for:van": 5569,
+   "tour_for:hired": 12049,
+   "hub:taxi:street": 8149,
+   "hub:taxi:ride": 3070,
+   "hub:van": 342,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2404,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 661,
+   "hub:hired": 2645
+  },
+  "riders_day": 80349,
+  "boardings_day": 96639,
+  "bus_km_day": 34521,
+  "share_of_motorised": 0.04862781314579844,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2245,
+    "share_of_motorised": 0.0049
+   },
+   "res_moto": {
+    "riders_day": 11380,
+    "share_of_motorised": 0.0158
+   },
+   "res_none": {
+    "riders_day": 1177,
+    "share_of_motorised": 0.019
+   },
+   "tour_thai": {
+    "riders_day": 819,
+    "share_of_motorised": 0.0289
+   },
+   "tour_for": {
+    "riders_day": 46514,
+    "share_of_motorised": 0.1867
+   },
+   "hub": {
+    "riders_day": 18215,
+    "share_of_motorised": 0.1326
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 79.8,
+    "boardings_day": 17353,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 44
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 89.7,
+    "boardings_day": 29132,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 47
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 13.1,
+    "boardings_day": 1040,
+    "peak_load_pax_h": 32,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 117.7,
+    "boardings_day": 40515,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 53
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 128.3,
+    "boardings_day": 7730,
+    "peak_load_pax_h": 144,
+    "peak_capacity_pax_h": 240,
+    "fleet": 22
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 17.1,
+    "boardings_day": 404,
+    "peak_load_pax_h": 35,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 31.9,
+    "boardings_day": 465,
+    "peak_load_pax_h": 26,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   }
+  ]
+ },
+ "b200_cap_shapepen2_s11_greedy": {
+  "budget": 200,
+  "fleet_rl_routes": 178,
+  "within_budget": true,
+  "fleet_full_model": 174,
+  "fast_value": 29.13528723448749,
+  "full_saved": 35.4,
+  "full_pcu_trips_removed_peak": 1746.4,
+  "full_pcu_km_removed_peak": 9883,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1663,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 8761,
+   "res_moto:car:fuel": 111,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 5,
+   "res_none:taxi:ride": -929,
+   "tour_thai:taxi:street": 156,
+   "tour_thai:taxi:ride": 16,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 13,
+   "tour_thai:moto:rent": 12,
+   "tour_thai:hired": 214,
+   "tour_for:taxi:street": 9557,
+   "tour_for:taxi:ride": 8170,
+   "tour_for:car:rent": 5559,
+   "tour_for:moto:rent": 4407,
+   "tour_for:van": 6208,
+   "tour_for:hired": 13125,
+   "hub:taxi:street": 2208,
+   "hub:taxi:ride": 621,
+   "hub:van": 51,
+   "hub:car:fuel": 0,
+   "hub:car:rent": 295,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 88,
+   "hub:hired": 717
+  },
+  "riders_day": 70661,
+  "boardings_day": 86731,
+  "bus_km_day": 34252,
+  "share_of_motorised": 0.04276456340085457,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2560,
+    "share_of_motorised": 0.0056
+   },
+   "res_moto": {
+    "riders_day": 10299,
+    "share_of_motorised": 0.0143
+   },
+   "res_none": {
+    "riders_day": 932,
+    "share_of_motorised": 0.0151
+   },
+   "tour_thai": {
+    "riders_day": 872,
+    "share_of_motorised": 0.0308
+   },
+   "tour_for": {
+    "riders_day": 51075,
+    "share_of_motorised": 0.205
+   },
+   "hub": {
+    "riders_day": 4923,
+    "share_of_motorised": 0.0358
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 104.1,
+    "boardings_day": 37336,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R2",
+    "headway_min": 12,
+    "km_round_trip": 69.6,
+    "boardings_day": 7583,
+    "peak_load_pax_h": 217,
+    "peak_capacity_pax_h": 300,
+    "fleet": 16
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 53.4,
+    "boardings_day": 13815,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 30
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 49.5,
+    "boardings_day": 3948,
+    "peak_load_pax_h": 144,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 97.4,
+    "boardings_day": 6227,
+    "peak_load_pax_h": 162,
+    "peak_capacity_pax_h": 240,
+    "fleet": 17
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 54.1,
+    "boardings_day": 2147,
+    "peak_load_pax_h": 106,
+    "peak_capacity_pax_h": 240,
+    "fleet": 9
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 33.1,
+    "boardings_day": 506,
+    "peak_load_pax_h": 27,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 96.1,
+    "boardings_day": 10690,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 20
+   },
+   {
+    "route": "R9",
+    "headway_min": 15,
+    "km_round_trip": 42.1,
+    "boardings_day": 636,
+    "peak_load_pax_h": 25,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   },
+   {
+    "route": "R10",
+    "headway_min": 15,
+    "km_round_trip": 48.4,
+    "boardings_day": 3843,
+    "peak_load_pax_h": 141,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   }
+  ]
+ },
+ "b200_cap_shapepen5_best": {
+  "budget": 200,
+  "fleet_rl_routes": 177,
+  "within_budget": true,
+  "fleet_full_model": 175,
+  "fast_value": 59.07451293998828,
+  "full_saved": 79.5,
+  "full_pcu_trips_removed_peak": 2068.7,
+  "full_pcu_km_removed_peak": 18632,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 11,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 6718,
+   "res_moto:car:fuel": 49,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -1,
+   "res_none:taxi:ride": -1008,
+   "tour_thai:taxi:street": 131,
+   "tour_thai:taxi:ride": 9,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -18,
+   "tour_thai:moto:rent": 2,
+   "tour_thai:hired": 180,
+   "tour_for:taxi:street": 10054,
+   "tour_for:taxi:ride": 8563,
+   "tour_for:car:rent": 5610,
+   "tour_for:moto:rent": 4484,
+   "tour_for:van": 6859,
+   "tour_for:hired": 13807,
+   "hub:taxi:street": 6180,
+   "hub:taxi:ride": 2517,
+   "hub:van": 131,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1856,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 601,
+   "hub:hired": 2006
+  },
+  "riders_day": 78373,
+  "boardings_day": 95233,
+  "bus_km_day": 31226,
+  "share_of_motorised": 0.04743192323085118,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 908,
+    "share_of_motorised": 0.002
+   },
+   "res_moto": {
+    "riders_day": 8193,
+    "share_of_motorised": 0.0114
+   },
+   "res_none": {
+    "riders_day": 847,
+    "share_of_motorised": 0.0137
+   },
+   "tour_thai": {
+    "riders_day": 764,
+    "share_of_motorised": 0.027
+   },
+   "tour_for": {
+    "riders_day": 53427,
+    "share_of_motorised": 0.2144
+   },
+   "hub": {
+    "riders_day": 14235,
+    "share_of_motorised": 0.1037
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 35.6,
+    "boardings_day": 7550,
+    "peak_load_pax_h": 236,
+    "peak_capacity_pax_h": 600,
+    "fleet": 18
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 19.4,
+    "boardings_day": 36,
+    "peak_load_pax_h": 1,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 56.6,
+    "boardings_day": 21839,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 31
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 52.1,
+    "boardings_day": 18590,
+    "peak_load_pax_h": 564,
+    "peak_capacity_pax_h": 600,
+    "fleet": 29
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 63.2,
+    "boardings_day": 7876,
+    "peak_load_pax_h": 217,
+    "peak_capacity_pax_h": 240,
+    "fleet": 14
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 23.9,
+    "boardings_day": 1862,
+    "peak_load_pax_h": 47,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 30.1,
+    "boardings_day": 5834,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 14.8,
+    "boardings_day": 0,
+    "peak_load_pax_h": 0,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R9",
+    "headway_min": 6,
+    "km_round_trip": 123.7,
+    "boardings_day": 31647,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 60
+   }
+  ]
+ },
+ "b200_cap_shapepen5_greedy": {
+  "budget": 200,
+  "fleet_rl_routes": 112,
+  "within_budget": true,
+  "fleet_full_model": 111,
+  "fast_value": 13.303544253540299,
+  "full_saved": 24.8,
+  "full_pcu_trips_removed_peak": 1525.3,
+  "full_pcu_km_removed_peak": 6668,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 6,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 7882,
+   "res_moto:car:fuel": 84,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -689,
+   "tour_thai:taxi:street": 109,
+   "tour_thai:taxi:ride": 3,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -25,
+   "tour_thai:moto:rent": -5,
+   "tour_thai:hired": 150,
+   "tour_for:taxi:street": 10042,
+   "tour_for:taxi:ride": 7572,
+   "tour_for:car:rent": 5048,
+   "tour_for:moto:rent": 3599,
+   "tour_for:van": 4870,
+   "tour_for:hired": 13790,
+   "hub:taxi:street": 1698,
+   "hub:taxi:ride": 264,
+   "hub:van": 20,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -23,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -5,
+   "hub:hired": 551
+  },
+  "riders_day": 64572,
+  "boardings_day": 85392,
+  "bus_km_day": 18123,
+  "share_of_motorised": 0.03907945525707224,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 902,
+    "share_of_motorised": 0.002
+   },
+   "res_moto": {
+    "riders_day": 9394,
+    "share_of_motorised": 0.013
+   },
+   "res_none": {
+    "riders_day": 1165,
+    "share_of_motorised": 0.0188
+   },
+   "tour_thai": {
+    "riders_day": 692,
+    "share_of_motorised": 0.0245
+   },
+   "tour_for": {
+    "riders_day": 48970,
+    "share_of_motorised": 0.1965
+   },
+   "hub": {
+    "riders_day": 3449,
+    "share_of_motorised": 0.0251
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 10,
+    "km_round_trip": 38.2,
+    "boardings_day": 11511,
+    "peak_load_pax_h": 320,
+    "peak_capacity_pax_h": 360,
+    "fleet": 11
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 27.4,
+    "boardings_day": 8763,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 31.7,
+    "boardings_day": 5710,
+    "peak_load_pax_h": 148,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 33.5,
+    "boardings_day": 9622,
+    "peak_load_pax_h": 200,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 73.4,
+    "boardings_day": 32668,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 39
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 26.6,
+    "boardings_day": 8834,
+    "peak_load_pax_h": 478,
+    "peak_capacity_pax_h": 600,
+    "fleet": 17
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 33.8,
+    "boardings_day": 3711,
+    "peak_load_pax_h": 139,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 18.6,
+    "boardings_day": 4246,
+    "peak_load_pax_h": 117,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R9",
+    "headway_min": 15,
+    "km_round_trip": 24.5,
+    "boardings_day": 325,
+    "peak_load_pax_h": 14,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   }
+  ]
+ },
+ "b250_cap_shape_best": {
+  "budget": 250,
+  "fleet_rl_routes": 246,
+  "within_budget": true,
+  "fleet_full_model": 241,
+  "fast_value": 104.70406107398685,
+  "full_saved": 110.9,
+  "full_pcu_trips_removed_peak": 2661.6,
+  "full_pcu_km_removed_peak": 26464,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1856,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 12744,
+   "res_moto:car:fuel": 204,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 3,
+   "res_none:taxi:ride": -543,
+   "tour_thai:taxi:street": 188,
+   "tour_thai:taxi:ride": 19,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 30,
+   "tour_thai:moto:rent": 15,
+   "tour_thai:hired": 259,
+   "tour_for:taxi:street": 11248,
+   "tour_for:taxi:ride": 9268,
+   "tour_for:car:rent": 6236,
+   "tour_for:moto:rent": 4836,
+   "tour_for:van": 6809,
+   "tour_for:hired": 15446,
+   "hub:taxi:street": 9482,
+   "hub:taxi:ride": 3873,
+   "hub:van": 552,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2943,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 781,
+   "hub:hired": 3078
+  },
+  "riders_day": 98959,
+  "boardings_day": 133455,
+  "bus_km_day": 45625,
+  "share_of_motorised": 0.05989072373141008,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2753,
+    "share_of_motorised": 0.0061
+   },
+   "res_moto": {
+    "riders_day": 14375,
+    "share_of_motorised": 0.0199
+   },
+   "res_none": {
+    "riders_day": 1317,
+    "share_of_motorised": 0.0213
+   },
+   "tour_thai": {
+    "riders_day": 972,
+    "share_of_motorised": 0.0343
+   },
+   "tour_for": {
+    "riders_day": 57892,
+    "share_of_motorised": 0.2323
+   },
+   "hub": {
+    "riders_day": 21652,
+    "share_of_motorised": 0.1577
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 98.5,
+    "boardings_day": 21069,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 50
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 123.3,
+    "boardings_day": 17487,
+    "peak_load_pax_h": 347,
+    "peak_capacity_pax_h": 600,
+    "fleet": 54
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 57.0,
+    "boardings_day": 14523,
+    "peak_load_pax_h": 255,
+    "peak_capacity_pax_h": 600,
+    "fleet": 31
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 119.3,
+    "boardings_day": 48788,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 33.8,
+    "boardings_day": 3596,
+    "peak_load_pax_h": 142,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 27.3,
+    "boardings_day": 10946,
+    "peak_load_pax_h": 466,
+    "peak_capacity_pax_h": 600,
+    "fleet": 17
+   },
+   {
+    "route": "R7",
+    "headway_min": 8,
+    "km_round_trip": 55.2,
+    "boardings_day": 17047,
+    "peak_load_pax_h": 450,
+    "peak_capacity_pax_h": 450,
+    "fleet": 26
+   }
+  ]
+ },
+ "b250_cap_shape_greedy": {
+  "budget": 250,
+  "fleet_rl_routes": 177,
+  "within_budget": true,
+  "fleet_full_model": 175,
+  "fast_value": 49.94052553433009,
+  "full_saved": 75.6,
+  "full_pcu_trips_removed_peak": 2090.0,
+  "full_pcu_km_removed_peak": 18740,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 438,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 7403,
+   "res_moto:car:fuel": 72,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -1017,
+   "tour_thai:taxi:street": 132,
+   "tour_thai:taxi:ride": 10,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -15,
+   "tour_thai:moto:rent": 4,
+   "tour_thai:hired": 182,
+   "tour_for:taxi:street": 9905,
+   "tour_for:taxi:ride": 8441,
+   "tour_for:car:rent": 5552,
+   "tour_for:moto:rent": 4447,
+   "tour_for:van": 6702,
+   "tour_for:hired": 13602,
+   "hub:taxi:street": 6310,
+   "hub:taxi:ride": 2754,
+   "hub:van": 213,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1790,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 577,
+   "hub:hired": 2048
+  },
+  "riders_day": 79184,
+  "boardings_day": 109285,
+  "bus_km_day": 33171,
+  "share_of_motorised": 0.0479227464702349,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1335,
+    "share_of_motorised": 0.0029
+   },
+   "res_moto": {
+    "riders_day": 8902,
+    "share_of_motorised": 0.0123
+   },
+   "res_none": {
+    "riders_day": 840,
+    "share_of_motorised": 0.0136
+   },
+   "tour_thai": {
+    "riders_day": 774,
+    "share_of_motorised": 0.0273
+   },
+   "tour_for": {
+    "riders_day": 52698,
+    "share_of_motorised": 0.2115
+   },
+   "hub": {
+    "riders_day": 14636,
+    "share_of_motorised": 0.1066
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 12,
+    "km_round_trip": 32.6,
+    "boardings_day": 2971,
+    "peak_load_pax_h": 173,
+    "peak_capacity_pax_h": 300,
+    "fleet": 8
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 113.7,
+    "boardings_day": 28676,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 50
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 62.4,
+    "boardings_day": 23540,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 33
+   },
+   {
+    "route": "R4",
+    "headway_min": 8,
+    "km_round_trip": 62.4,
+    "boardings_day": 15161,
+    "peak_load_pax_h": 450,
+    "peak_capacity_pax_h": 450,
+    "fleet": 25
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 17.0,
+    "boardings_day": 1733,
+    "peak_load_pax_h": 109,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 64.3,
+    "boardings_day": 27317,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 36
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 28.6,
+    "boardings_day": 5955,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 68.6,
+    "boardings_day": 3930,
+    "peak_load_pax_h": 79,
+    "peak_capacity_pax_h": 240,
+    "fleet": 13
+   }
+  ]
+ },
+ "b250_cap_shapepen2_best": {
+  "budget": 250,
+  "fleet_rl_routes": 217,
+  "within_budget": true,
+  "fleet_full_model": 214,
+  "fast_value": 100.08388786980012,
+  "full_saved": 116.9,
+  "full_pcu_trips_removed_peak": 2607.3,
+  "full_pcu_km_removed_peak": 26610,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1401,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 12180,
+   "res_moto:car:fuel": 197,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 2,
+   "res_none:taxi:ride": -388,
+   "tour_thai:taxi:street": 168,
+   "tour_thai:taxi:ride": 15,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 11,
+   "tour_thai:moto:rent": 10,
+   "tour_thai:hired": 231,
+   "tour_for:taxi:street": 11641,
+   "tour_for:taxi:ride": 9211,
+   "tour_for:car:rent": 6013,
+   "tour_for:moto:rent": 4584,
+   "tour_for:van": 6775,
+   "tour_for:hired": 15986,
+   "hub:taxi:street": 8729,
+   "hub:taxi:ride": 4062,
+   "hub:van": 424,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2800,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 847,
+   "hub:hired": 2834
+  },
+  "riders_day": 97364,
+  "boardings_day": 124897,
+  "bus_km_day": 39025,
+  "share_of_motorised": 0.058925417853707196,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2298,
+    "share_of_motorised": 0.0051
+   },
+   "res_moto": {
+    "riders_day": 13804,
+    "share_of_motorised": 0.0191
+   },
+   "res_none": {
+    "riders_day": 1470,
+    "share_of_motorised": 0.0238
+   },
+   "tour_thai": {
+    "riders_day": 896,
+    "share_of_motorised": 0.0316
+   },
+   "tour_for": {
+    "riders_day": 58258,
+    "share_of_motorised": 0.2338
+   },
+   "hub": {
+    "riders_day": 20639,
+    "share_of_motorised": 0.1503
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 127.8,
+    "boardings_day": 26745,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 64
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 27.7,
+    "boardings_day": 618,
+    "peak_load_pax_h": 30,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 23.7,
+    "boardings_day": 5136,
+    "peak_load_pax_h": 222,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 49.1,
+    "boardings_day": 20066,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 26
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 116.9,
+    "boardings_day": 41549,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 57
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 27.9,
+    "boardings_day": 684,
+    "peak_load_pax_h": 37,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 23.8,
+    "boardings_day": 6611,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 25.1,
+    "boardings_day": 3018,
+    "peak_load_pax_h": 108,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   },
+   {
+    "route": "R9",
+    "headway_min": 6,
+    "km_round_trip": 56.7,
+    "boardings_day": 19122,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 28
+   },
+   {
+    "route": "R10",
+    "headway_min": 15,
+    "km_round_trip": 22.7,
+    "boardings_day": 1347,
+    "peak_load_pax_h": 46,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   }
+  ]
+ },
+ "b250_cap_shapepen2_greedy": {
+  "budget": 250,
+  "fleet_rl_routes": 193,
+  "within_budget": true,
+  "fleet_full_model": 191,
+  "fast_value": 30.27641953500165,
+  "full_saved": 58.2,
+  "full_pcu_trips_removed_peak": 2208.2,
+  "full_pcu_km_removed_peak": 16100,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 517,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 9140,
+   "res_moto:car:fuel": 105,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -770,
+   "tour_thai:taxi:street": 201,
+   "tour_thai:taxi:ride": 15,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 15,
+   "tour_thai:moto:rent": 9,
+   "tour_thai:hired": 276,
+   "tour_for:taxi:street": 11657,
+   "tour_for:taxi:ride": 9837,
+   "tour_for:car:rent": 6807,
+   "tour_for:moto:rent": 5286,
+   "tour_for:van": 7484,
+   "tour_for:hired": 16008,
+   "hub:taxi:street": 4475,
+   "hub:taxi:ride": 1486,
+   "hub:van": 80,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1189,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 343,
+   "hub:hired": 1453
+  },
+  "riders_day": 85246,
+  "boardings_day": 108654,
+  "bus_km_day": 34892,
+  "share_of_motorised": 0.05159151401295267,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1414,
+    "share_of_motorised": 0.0031
+   },
+   "res_moto": {
+    "riders_day": 10672,
+    "share_of_motorised": 0.0148
+   },
+   "res_none": {
+    "riders_day": 1087,
+    "share_of_motorised": 0.0176
+   },
+   "tour_thai": {
+    "riders_day": 976,
+    "share_of_motorised": 0.0345
+   },
+   "tour_for": {
+    "riders_day": 61129,
+    "share_of_motorised": 0.2453
+   },
+   "hub": {
+    "riders_day": 9969,
+    "share_of_motorised": 0.0726
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 10,
+    "km_round_trip": 120.6,
+    "boardings_day": 10095,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 360,
+    "fleet": 31
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 52.6,
+    "boardings_day": 9670,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 9
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 75.2,
+    "boardings_day": 24775,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 42
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 65.1,
+    "boardings_day": 18819,
+    "peak_load_pax_h": 533,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 65.2,
+    "boardings_day": 24488,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 36
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 33.7,
+    "boardings_day": 6116,
+    "peak_load_pax_h": 167,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 23.2,
+    "boardings_day": 412,
+    "peak_load_pax_h": 16,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R8",
+    "headway_min": 12,
+    "km_round_trip": 68.0,
+    "boardings_day": 11065,
+    "peak_load_pax_h": 275,
+    "peak_capacity_pax_h": 300,
+    "fleet": 19
+   },
+   {
+    "route": "R9",
+    "headway_min": 15,
+    "km_round_trip": 29.2,
+    "boardings_day": 3213,
+    "peak_load_pax_h": 135,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   }
+  ]
+ },
+ "b250_cap_shapepen5_best": {
+  "budget": 250,
+  "fleet_rl_routes": 83,
+  "within_budget": true,
+  "fleet_full_model": 82,
+  "fast_value": 21.410983253204147,
+  "full_saved": 22.6,
+  "full_pcu_trips_removed_peak": 1082.7,
+  "full_pcu_km_removed_peak": 4267,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": -128,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 6042,
+   "res_moto:car:fuel": 42,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -1050,
+   "tour_thai:taxi:street": 34,
+   "tour_thai:taxi:ride": -1,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -50,
+   "tour_thai:moto:rent": -8,
+   "tour_thai:hired": 47,
+   "tour_for:taxi:street": 7055,
+   "tour_for:taxi:ride": 5580,
+   "tour_for:car:rent": 3483,
+   "tour_for:moto:rent": 2563,
+   "tour_for:van": 3610,
+   "tour_for:hired": 9688,
+   "hub:taxi:street": 1640,
+   "hub:taxi:ride": 210,
+   "hub:van": 16,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -54,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -16,
+   "hub:hired": 532
+  },
+  "riders_day": 48869,
+  "boardings_day": 59757,
+  "bus_km_day": 13342,
+  "share_of_motorised": 0.029575882719411868,
+  "over_capacity": [
+   [
+    "R2",
+    601,
+    600
+   ]
+  ],
+  "segments": {
+   "res_car": {
+    "riders_day": 769,
+    "share_of_motorised": 0.0017
+   },
+   "res_moto": {
+    "riders_day": 7511,
+    "share_of_motorised": 0.0104
+   },
+   "res_none": {
+    "riders_day": 804,
+    "share_of_motorised": 0.013
+   },
+   "tour_thai": {
+    "riders_day": 483,
+    "share_of_motorised": 0.0171
+   },
+   "tour_for": {
+    "riders_day": 36029,
+    "share_of_motorised": 0.1446
+   },
+   "hub": {
+    "riders_day": 3272,
+    "share_of_motorised": 0.0238
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 22.7,
+    "boardings_day": 1492,
+    "peak_load_pax_h": 66,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 42.4,
+    "boardings_day": 29132,
+    "peak_load_pax_h": 601,
+    "peak_capacity_pax_h": 600,
+    "fleet": 24
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 53.9,
+    "boardings_day": 18535,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 32
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 35.1,
+    "boardings_day": 10598,
+    "peak_load_pax_h": 444,
+    "peak_capacity_pax_h": 600,
+    "fleet": 21
+   }
+  ]
+ },
+ "b250_cap_shapepen5_greedy": {
+  "budget": 250,
+  "fleet_rl_routes": 0,
+  "within_budget": true,
+  "fleet_full_model": 0,
+  "fast_value": 0.0,
+  "full_saved": -8.3,
+  "full_pcu_trips_removed_peak": -288.8,
+  "full_pcu_km_removed_peak": -2133,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": -896,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": -1303,
+   "res_moto:car:fuel": -124,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -1854,
+   "tour_thai:taxi:street": -143,
+   "tour_thai:taxi:ride": -9,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -100,
+   "tour_thai:moto:rent": -12,
+   "tour_thai:hired": -196,
+   "tour_for:taxi:street": -1359,
+   "tour_for:taxi:ride": -71,
+   "tour_for:car:rent": -666,
+   "tour_for:moto:rent": -80,
+   "tour_for:van": -8,
+   "tour_for:hired": -1866,
+   "hub:taxi:street": -337,
+   "hub:taxi:ride": -29,
+   "hub:van": 0,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -421,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -45,
+   "hub:hired": -109
+  },
+  "riders_day": 0,
+  "boardings_day": 0,
+  "bus_km_day": 0,
+  "share_of_motorised": 0.0,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "res_moto": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "res_none": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "tour_thai": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "tour_for": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "hub": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   }
+  },
+  "routes": []
+ },
+ "b300_cap_shape_best": {
+  "budget": 300,
+  "fleet_rl_routes": 271,
+  "within_budget": true,
+  "fleet_full_model": 267,
+  "fast_value": 117.09863467284877,
+  "full_saved": 118.9,
+  "full_pcu_trips_removed_peak": 3036.5,
+  "full_pcu_km_removed_peak": 27485,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 3808,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 17733,
+   "res_moto:car:fuel": 363,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 8,
+   "res_none:taxi:ride": 96,
+   "tour_thai:taxi:street": 261,
+   "tour_thai:taxi:ride": 23,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 59,
+   "tour_thai:moto:rent": 19,
+   "tour_thai:hired": 358,
+   "tour_for:taxi:street": 13905,
+   "tour_for:taxi:ride": 10568,
+   "tour_for:car:rent": 7643,
+   "tour_for:moto:rent": 5456,
+   "tour_for:van": 7400,
+   "tour_for:hired": 19094,
+   "hub:taxi:street": 8299,
+   "hub:taxi:ride": 3239,
+   "hub:van": 707,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2381,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 659,
+   "hub:hired": 2694
+  },
+  "riders_day": 114408,
+  "boardings_day": 163892,
+  "bus_km_day": 51720,
+  "share_of_motorised": 0.06924057357757418,
+  "over_capacity": [
+   [
+    "R7",
+    601,
+    600
+   ]
+  ],
+  "segments": {
+   "res_car": {
+    "riders_day": 4706,
+    "share_of_motorised": 0.0104
+   },
+   "res_moto": {
+    "riders_day": 19524,
+    "share_of_motorised": 0.0271
+   },
+   "res_none": {
+    "riders_day": 1960,
+    "share_of_motorised": 0.0317
+   },
+   "tour_thai": {
+    "riders_day": 1180,
+    "share_of_motorised": 0.0417
+   },
+   "tour_for": {
+    "riders_day": 68116,
+    "share_of_motorised": 0.2734
+   },
+   "hub": {
+    "riders_day": 18923,
+    "share_of_motorised": 0.1378
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 33.2,
+    "boardings_day": 3462,
+    "peak_load_pax_h": 127,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 40.2,
+    "boardings_day": 7765,
+    "peak_load_pax_h": 535,
+    "peak_capacity_pax_h": 600,
+    "fleet": 16
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 34.1,
+    "boardings_day": 1220,
+    "peak_load_pax_h": 34,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 50.6,
+    "boardings_day": 5553,
+    "peak_load_pax_h": 174,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 110.9,
+    "boardings_day": 8464,
+    "peak_load_pax_h": 191,
+    "peak_capacity_pax_h": 240,
+    "fleet": 20
+   },
+   {
+    "route": "R6",
+    "headway_min": 8,
+    "km_round_trip": 99.5,
+    "boardings_day": 22083,
+    "peak_load_pax_h": 342,
+    "peak_capacity_pax_h": 450,
+    "fleet": 40
+   },
+   {
+    "route": "R7",
+    "headway_min": 6,
+    "km_round_trip": 119.2,
+    "boardings_day": 45635,
+    "peak_load_pax_h": 601,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R8",
+    "headway_min": 6,
+    "km_round_trip": 134.2,
+    "boardings_day": 44306,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 69
+   },
+   {
+    "route": "R9",
+    "headway_min": 6,
+    "km_round_trip": 66.5,
+    "boardings_day": 21437,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   },
+   {
+    "route": "R10",
+    "headway_min": 10,
+    "km_round_trip": 30.2,
+    "boardings_day": 3968,
+    "peak_load_pax_h": 136,
+    "peak_capacity_pax_h": 360,
+    "fleet": 11
+   }
+  ]
+ },
+ "b300_cap_shape_greedy": {
+  "budget": 300,
+  "fleet_rl_routes": 64,
+  "within_budget": true,
+  "fleet_full_model": 62,
+  "fast_value": 17.591183060451954,
+  "full_saved": 21.5,
+  "full_pcu_trips_removed_peak": 1104.8,
+  "full_pcu_km_removed_peak": 5525,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": -323,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 3931,
+   "res_moto:car:fuel": -21,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -1327,
+   "tour_thai:taxi:street": 18,
+   "tour_thai:taxi:ride": -1,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -62,
+   "tour_thai:moto:rent": -7,
+   "tour_thai:hired": 25,
+   "tour_for:taxi:street": 5907,
+   "tour_for:taxi:ride": 5496,
+   "tour_for:car:rent": 3149,
+   "tour_for:moto:rent": 2789,
+   "tour_for:van": 4455,
+   "tour_for:hired": 8111,
+   "hub:taxi:street": 3224,
+   "hub:taxi:ride": 627,
+   "hub:van": 45,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 354,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 58,
+   "hub:hired": 1047
+  },
+  "riders_day": 47125,
+  "boardings_day": 48390,
+  "bus_km_day": 12239,
+  "share_of_motorised": 0.028520400932130475,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 574,
+    "share_of_motorised": 0.0013
+   },
+   "res_moto": {
+    "riders_day": 5337,
+    "share_of_motorised": 0.0074
+   },
+   "res_none": {
+    "riders_day": 528,
+    "share_of_motorised": 0.0085
+   },
+   "tour_thai": {
+    "riders_day": 433,
+    "share_of_motorised": 0.0153
+   },
+   "tour_for": {
+    "riders_day": 33956,
+    "share_of_motorised": 0.1363
+   },
+   "hub": {
+    "riders_day": 6298,
+    "share_of_motorised": 0.0459
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 10,
+    "km_round_trip": 107.5,
+    "boardings_day": 18324,
+    "peak_load_pax_h": 342,
+    "peak_capacity_pax_h": 360,
+    "fleet": 28
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 64.3,
+    "boardings_day": 30066,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   }
+  ]
+ },
+ "b300_cap_shapepen2_best": {
+  "budget": 300,
+  "fleet_rl_routes": 230,
+  "within_budget": true,
+  "fleet_full_model": 227,
+  "fast_value": 95.94938870690464,
+  "full_saved": 132.3,
+  "full_pcu_trips_removed_peak": 2974.5,
+  "full_pcu_km_removed_peak": 28983,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1432,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 14771,
+   "res_moto:car:fuel": 246,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 2,
+   "res_none:taxi:ride": -252,
+   "tour_thai:taxi:street": 256,
+   "tour_thai:taxi:ride": 21,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 44,
+   "tour_thai:moto:rent": 15,
+   "tour_thai:hired": 351,
+   "tour_for:taxi:street": 13594,
+   "tour_for:taxi:ride": 11058,
+   "tour_for:car:rent": 7708,
+   "tour_for:moto:rent": 5900,
+   "tour_for:van": 8242,
+   "tour_for:hired": 18668,
+   "hub:taxi:street": 8967,
+   "hub:taxi:ride": 3475,
+   "hub:van": 279,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2867,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 768,
+   "hub:hired": 2911
+  },
+  "riders_day": 110956,
+  "boardings_day": 144106,
+  "bus_km_day": 41482,
+  "share_of_motorised": 0.06715139747109748,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2329,
+    "share_of_motorised": 0.0051
+   },
+   "res_moto": {
+    "riders_day": 16443,
+    "share_of_motorised": 0.0228
+   },
+   "res_none": {
+    "riders_day": 1606,
+    "share_of_motorised": 0.026
+   },
+   "tour_thai": {
+    "riders_day": 1149,
+    "share_of_motorised": 0.0406
+   },
+   "tour_for": {
+    "riders_day": 69218,
+    "share_of_motorised": 0.2778
+   },
+   "hub": {
+    "riders_day": 20210,
+    "share_of_motorised": 0.1472
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 66.2,
+    "boardings_day": 29040,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 35
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 14.8,
+    "boardings_day": 1915,
+    "peak_load_pax_h": 115,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 108.1,
+    "boardings_day": 24361,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 46
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 80.5,
+    "boardings_day": 27398,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 48
+   },
+   {
+    "route": "R5",
+    "headway_min": 10,
+    "km_round_trip": 72.2,
+    "boardings_day": 16891,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 360,
+    "fleet": 24
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 94.2,
+    "boardings_day": 32938,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 47
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 30.3,
+    "boardings_day": 918,
+    "peak_load_pax_h": 68,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   },
+   {
+    "route": "R8",
+    "headway_min": 10,
+    "km_round_trip": 43.8,
+    "boardings_day": 10646,
+    "peak_load_pax_h": 327,
+    "peak_capacity_pax_h": 360,
+    "fleet": 16
+   }
+  ]
+ },
+ "b300_cap_shapepen2_greedy": {
+  "budget": 300,
+  "fleet_rl_routes": 187,
+  "within_budget": true,
+  "fleet_full_model": 184,
+  "fast_value": 66.65206608590645,
+  "full_saved": 83.3,
+  "full_pcu_trips_removed_peak": 1956.9,
+  "full_pcu_km_removed_peak": 20059,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 609,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 7852,
+   "res_moto:car:fuel": 83,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -998,
+   "tour_thai:taxi:street": 92,
+   "tour_thai:taxi:ride": 11,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -20,
+   "tour_thai:moto:rent": 6,
+   "tour_thai:hired": 127,
+   "tour_for:taxi:street": 8238,
+   "tour_for:taxi:ride": 7185,
+   "tour_for:car:rent": 4473,
+   "tour_for:moto:rent": 3733,
+   "tour_for:van": 5857,
+   "tour_for:hired": 11313,
+   "hub:taxi:street": 7136,
+   "hub:taxi:ride": 3499,
+   "hub:van": 375,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2064,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 685,
+   "hub:hired": 2317
+  },
+  "riders_day": 74271,
+  "boardings_day": 90275,
+  "bus_km_day": 37312,
+  "share_of_motorised": 0.0449493622839313,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1506,
+    "share_of_motorised": 0.0033
+   },
+   "res_moto": {
+    "riders_day": 9362,
+    "share_of_motorised": 0.013
+   },
+   "res_none": {
+    "riders_day": 860,
+    "share_of_motorised": 0.0139
+   },
+   "tour_thai": {
+    "riders_day": 677,
+    "share_of_motorised": 0.0239
+   },
+   "tour_for": {
+    "riders_day": 44847,
+    "share_of_motorised": 0.18
+   },
+   "hub": {
+    "riders_day": 17018,
+    "share_of_motorised": 0.1239
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 55.7,
+    "boardings_day": 2812,
+    "peak_load_pax_h": 64,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 70.3,
+    "boardings_day": 28480,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 34.3,
+    "boardings_day": 5362,
+    "peak_load_pax_h": 134,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 114.5,
+    "boardings_day": 26025,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 49
+   },
+   {
+    "route": "R5",
+    "headway_min": 8,
+    "km_round_trip": 122.0,
+    "boardings_day": 10742,
+    "peak_load_pax_h": 283,
+    "peak_capacity_pax_h": 450,
+    "fleet": 40
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 23.8,
+    "boardings_day": 3444,
+    "peak_load_pax_h": 94,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R7",
+    "headway_min": 10,
+    "km_round_trip": 118.2,
+    "boardings_day": 13410,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 360,
+    "fleet": 34
+   }
+  ]
+ },
+ "b300_cap_shapepen5_best": {
+  "budget": 300,
+  "fleet_rl_routes": 59,
+  "within_budget": true,
+  "fleet_full_model": 58,
+  "fast_value": 9.02212952155105,
+  "full_saved": 12.7,
+  "full_pcu_trips_removed_peak": 246.8,
+  "full_pcu_km_removed_peak": -440,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 382,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 4846,
+   "res_moto:car:fuel": 17,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 2,
+   "res_none:taxi:ride": -1201,
+   "tour_thai:taxi:street": -97,
+   "tour_thai:taxi:ride": -7,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -92,
+   "tour_thai:moto:rent": -11,
+   "tour_thai:hired": -133,
+   "tour_for:taxi:street": 1655,
+   "tour_for:taxi:ride": 1709,
+   "tour_for:car:rent": 589,
+   "tour_for:moto:rent": 600,
+   "tour_for:van": 844,
+   "tour_for:hired": 2273,
+   "hub:taxi:street": 147,
+   "hub:taxi:ride": 11,
+   "hub:van": 3,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -359,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -40,
+   "hub:hired": 48
+  },
+  "riders_day": 20818,
+  "boardings_day": 24611,
+  "bus_km_day": 11508,
+  "share_of_motorised": 0.01259920862822477,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1278,
+    "share_of_motorised": 0.0028
+   },
+   "res_moto": {
+    "riders_day": 6290,
+    "share_of_motorised": 0.0087
+   },
+   "res_none": {
+    "riders_day": 657,
+    "share_of_motorised": 0.0106
+   },
+   "tour_thai": {
+    "riders_day": 121,
+    "share_of_motorised": 0.0043
+   },
+   "tour_for": {
+    "riders_day": 11721,
+    "share_of_motorised": 0.047
+   },
+   "hub": {
+    "riders_day": 752,
+    "share_of_motorised": 0.0055
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 12,
+    "km_round_trip": 118.8,
+    "boardings_day": 11994,
+    "peak_load_pax_h": 267,
+    "peak_capacity_pax_h": 300,
+    "fleet": 28
+   },
+   {
+    "route": "R2",
+    "headway_min": 10,
+    "km_round_trip": 61.5,
+    "boardings_day": 986,
+    "peak_load_pax_h": 66,
+    "peak_capacity_pax_h": 360,
+    "fleet": 14
+   },
+   {
+    "route": "R3",
+    "headway_min": 10,
+    "km_round_trip": 41.5,
+    "boardings_day": 11631,
+    "peak_load_pax_h": 318,
+    "peak_capacity_pax_h": 360,
+    "fleet": 16
+   }
+  ]
+ },
+ "b300_cap_shapepen5_greedy": {
+  "budget": 300,
+  "fleet_rl_routes": 0,
+  "within_budget": true,
+  "fleet_full_model": 0,
+  "fast_value": 0.0,
+  "full_saved": -8.3,
+  "full_pcu_trips_removed_peak": -288.8,
+  "full_pcu_km_removed_peak": -2133,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": -896,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": -1303,
+   "res_moto:car:fuel": -124,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -1854,
+   "tour_thai:taxi:street": -143,
+   "tour_thai:taxi:ride": -9,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -100,
+   "tour_thai:moto:rent": -12,
+   "tour_thai:hired": -196,
+   "tour_for:taxi:street": -1359,
+   "tour_for:taxi:ride": -71,
+   "tour_for:car:rent": -666,
+   "tour_for:moto:rent": -80,
+   "tour_for:van": -8,
+   "tour_for:hired": -1866,
+   "hub:taxi:street": -337,
+   "hub:taxi:ride": -29,
+   "hub:van": 0,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -421,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -45,
+   "hub:hired": -109
+  },
+  "riders_day": 0,
+  "boardings_day": 0,
+  "bus_km_day": 0,
+  "share_of_motorised": 0.0,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "res_moto": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "res_none": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "tour_thai": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "tour_for": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   },
+   "hub": {
+    "riders_day": 0,
+    "share_of_motorised": 0.0
+   }
+  },
+  "routes": []
+ },
+ "b350_cap_shape_best": {
+  "budget": 350,
+  "fleet_rl_routes": 294,
+  "within_budget": true,
+  "fleet_full_model": 289,
+  "fast_value": 117.62312292261997,
+  "full_saved": 145.7,
+  "full_pcu_trips_removed_peak": 3388.9,
+  "full_pcu_km_removed_peak": 31672,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 3734,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 20405,
+   "res_moto:car:fuel": 424,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 5,
+   "res_none:taxi:ride": 151,
+   "tour_thai:taxi:street": 326,
+   "tour_thai:taxi:ride": 26,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 87,
+   "tour_thai:moto:rent": 21,
+   "tour_thai:hired": 448,
+   "tour_for:taxi:street": 15174,
+   "tour_for:taxi:ride": 11998,
+   "tour_for:car:rent": 8879,
+   "tour_for:moto:rent": 6506,
+   "tour_for:van": 8125,
+   "tour_for:hired": 20837,
+   "hub:taxi:street": 10091,
+   "hub:taxi:ride": 2720,
+   "hub:van": 183,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 3445,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 698,
+   "hub:hired": 3276
+  },
+  "riders_day": 127193,
+  "boardings_day": 192050,
+  "bus_km_day": 53409,
+  "share_of_motorised": 0.0769781507853681,
+  "over_capacity": [
+   [
+    "R1",
+    601,
+    600
+   ]
+  ],
+  "segments": {
+   "res_car": {
+    "riders_day": 4631,
+    "share_of_motorised": 0.0102
+   },
+   "res_moto": {
+    "riders_day": 22256,
+    "share_of_motorised": 0.0309
+   },
+   "res_none": {
+    "riders_day": 2013,
+    "share_of_motorised": 0.0325
+   },
+   "tour_thai": {
+    "riders_day": 1370,
+    "share_of_motorised": 0.0484
+   },
+   "tour_for": {
+    "riders_day": 75567,
+    "share_of_motorised": 0.3033
+   },
+   "hub": {
+    "riders_day": 21355,
+    "share_of_motorised": 0.1555
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 65.4,
+    "boardings_day": 20867,
+    "peak_load_pax_h": 601,
+    "peak_capacity_pax_h": 600,
+    "fleet": 27
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 129.4,
+    "boardings_day": 25769,
+    "peak_load_pax_h": 580,
+    "peak_capacity_pax_h": 600,
+    "fleet": 60
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 24.3,
+    "boardings_day": 4711,
+    "peak_load_pax_h": 184,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 101.4,
+    "boardings_day": 44966,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 53
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 114.4,
+    "boardings_day": 40846,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 56
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 55.3,
+    "boardings_day": 21969,
+    "peak_load_pax_h": 591,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   },
+   {
+    "route": "R7",
+    "headway_min": 8,
+    "km_round_trip": 29.7,
+    "boardings_day": 7970,
+    "peak_load_pax_h": 446,
+    "peak_capacity_pax_h": 450,
+    "fleet": 14
+   },
+   {
+    "route": "R8",
+    "headway_min": 6,
+    "km_round_trip": 55.0,
+    "boardings_day": 21531,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   },
+   {
+    "route": "R9",
+    "headway_min": 15,
+    "km_round_trip": 23.5,
+    "boardings_day": 3422,
+    "peak_load_pax_h": 153,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   }
+  ]
+ },
+ "b350_cap_shape_greedy": {
+  "budget": 350,
+  "fleet_rl_routes": 55,
+  "within_budget": true,
+  "fleet_full_model": 52,
+  "fast_value": -0.710776941934796,
+  "full_saved": 8.0,
+  "full_pcu_trips_removed_peak": 268.9,
+  "full_pcu_km_removed_peak": 521,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": -351,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 3009,
+   "res_moto:car:fuel": -9,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -1398,
+   "tour_thai:taxi:street": -86,
+   "tour_thai:taxi:ride": -6,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -86,
+   "tour_thai:moto:rent": -11,
+   "tour_thai:hired": -118,
+   "tour_for:taxi:street": 1258,
+   "tour_for:taxi:ride": 1665,
+   "tour_for:car:rent": 674,
+   "tour_for:moto:rent": 755,
+   "tour_for:van": 1014,
+   "tour_for:hired": 1727,
+   "hub:taxi:street": 1585,
+   "hub:taxi:ride": 171,
+   "hub:van": 11,
+   "hub:car:fuel": 0,
+   "hub:car:rent": 86,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -6,
+   "hub:hired": 515
+  },
+  "riders_day": 20030,
+  "boardings_day": 25669,
+  "bus_km_day": 10591,
+  "share_of_motorised": 0.01212230516011827,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 546,
+    "share_of_motorised": 0.0012
+   },
+   "res_moto": {
+    "riders_day": 4427,
+    "share_of_motorised": 0.0061
+   },
+   "res_none": {
+    "riders_day": 456,
+    "share_of_motorised": 0.0074
+   },
+   "tour_thai": {
+    "riders_day": 152,
+    "share_of_motorised": 0.0054
+   },
+   "tour_for": {
+    "riders_day": 11142,
+    "share_of_motorised": 0.0447
+   },
+   "hub": {
+    "riders_day": 3306,
+    "share_of_motorised": 0.0241
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 49.9,
+    "boardings_day": 6231,
+    "peak_load_pax_h": 155,
+    "peak_capacity_pax_h": 240,
+    "fleet": 9
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 64.8,
+    "boardings_day": 9292,
+    "peak_load_pax_h": 238,
+    "peak_capacity_pax_h": 240,
+    "fleet": 13
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 63.7,
+    "boardings_day": 2924,
+    "peak_load_pax_h": 76,
+    "peak_capacity_pax_h": 240,
+    "fleet": 13
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 39.3,
+    "boardings_day": 3303,
+    "peak_load_pax_h": 100,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 61.0,
+    "boardings_day": 3919,
+    "peak_load_pax_h": 160,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   }
+  ]
+ },
+ "b350_cap_shape_s2_best": {
+  "budget": 350,
+  "fleet_rl_routes": 225,
+  "within_budget": true,
+  "fleet_full_model": 220,
+  "fast_value": 91.10942650934133,
+  "full_saved": 125.7,
+  "full_pcu_trips_removed_peak": 2624.2,
+  "full_pcu_km_removed_peak": 28169,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 2045,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 14002,
+   "res_moto:car:fuel": 244,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 4,
+   "res_none:taxi:ride": -238,
+   "tour_thai:taxi:street": 187,
+   "tour_thai:taxi:ride": 17,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 30,
+   "tour_thai:moto:rent": 13,
+   "tour_thai:hired": 257,
+   "tour_for:taxi:street": 11077,
+   "tour_for:taxi:ride": 8872,
+   "tour_for:car:rent": 6094,
+   "tour_for:moto:rent": 4594,
+   "tour_for:van": 6276,
+   "tour_for:hired": 15212,
+   "hub:taxi:street": 9290,
+   "hub:taxi:ride": 3766,
+   "hub:van": 356,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 3055,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 837,
+   "hub:hired": 3016
+  },
+  "riders_day": 98639,
+  "boardings_day": 128157,
+  "bus_km_day": 40237,
+  "share_of_motorised": 0.059697057348422664,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2942,
+    "share_of_motorised": 0.0065
+   },
+   "res_moto": {
+    "riders_day": 15673,
+    "share_of_motorised": 0.0217
+   },
+   "res_none": {
+    "riders_day": 1622,
+    "share_of_motorised": 0.0262
+   },
+   "tour_thai": {
+    "riders_day": 965,
+    "share_of_motorised": 0.0341
+   },
+   "tour_for": {
+    "riders_day": 56174,
+    "share_of_motorised": 0.2254
+   },
+   "hub": {
+    "riders_day": 21263,
+    "share_of_motorised": 0.1548
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 117.5,
+    "boardings_day": 44973,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 61
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 22.6,
+    "boardings_day": 2906,
+    "peak_load_pax_h": 124,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 54.9,
+    "boardings_day": 19002,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 33
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 114.9,
+    "boardings_day": 28928,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 61
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 96.8,
+    "boardings_day": 28593,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 43
+   },
+   {
+    "route": "R6",
+    "headway_min": 12,
+    "km_round_trip": 60.6,
+    "boardings_day": 3755,
+    "peak_load_pax_h": 54,
+    "peak_capacity_pax_h": 300,
+    "fleet": 16
+   }
+  ]
+ },
+ "b350_cap_shape_s2_greedy": {
+  "budget": 350,
+  "fleet_rl_routes": 237,
+  "within_budget": true,
+  "fleet_full_model": 235,
+  "fast_value": 67.41005735472812,
+  "full_saved": 71.1,
+  "full_pcu_trips_removed_peak": 2876.9,
+  "full_pcu_km_removed_peak": 16225,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1810,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 15345,
+   "res_moto:car:fuel": 256,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -224,
+   "tour_thai:taxi:street": 336,
+   "tour_thai:taxi:ride": 25,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 75,
+   "tour_thai:moto:rent": 18,
+   "tour_thai:hired": 462,
+   "tour_for:taxi:street": 16058,
+   "tour_for:taxi:ride": 12853,
+   "tour_for:car:rent": 9296,
+   "tour_for:moto:rent": 7021,
+   "tour_for:van": 9672,
+   "tour_for:hired": 22051,
+   "hub:taxi:street": 3733,
+   "hub:taxi:ride": 731,
+   "hub:van": 55,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 645,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 90,
+   "hub:hired": 1212
+  },
+  "riders_day": 111155,
+  "boardings_day": 142814,
+  "bus_km_day": 41219,
+  "share_of_motorised": 0.06727183375301779,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2707,
+    "share_of_motorised": 0.006
+   },
+   "res_moto": {
+    "riders_day": 17028,
+    "share_of_motorised": 0.0236
+   },
+   "res_none": {
+    "riders_day": 1633,
+    "share_of_motorised": 0.0264
+   },
+   "tour_thai": {
+    "riders_day": 1377,
+    "share_of_motorised": 0.0487
+   },
+   "tour_for": {
+    "riders_day": 81000,
+    "share_of_motorised": 0.3251
+   },
+   "hub": {
+    "riders_day": 7409,
+    "share_of_motorised": 0.054
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 104.0,
+    "boardings_day": 32387,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 62.5,
+    "boardings_day": 7109,
+    "peak_load_pax_h": 235,
+    "peak_capacity_pax_h": 240,
+    "fleet": 12
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 93.0,
+    "boardings_day": 36684,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 52
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 83.7,
+    "boardings_day": 23525,
+    "peak_load_pax_h": 409,
+    "peak_capacity_pax_h": 600,
+    "fleet": 44
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 39.9,
+    "boardings_day": 4517,
+    "peak_load_pax_h": 149,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 67.8,
+    "boardings_day": 21831,
+    "peak_load_pax_h": 572,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 30.8,
+    "boardings_day": 5178,
+    "peak_load_pax_h": 172,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R8",
+    "headway_min": 8,
+    "km_round_trip": 42.9,
+    "boardings_day": 11582,
+    "peak_load_pax_h": 450,
+    "peak_capacity_pax_h": 450,
+    "fleet": 17
+   }
+  ]
+ },
+ "b350_cap_shapepen2_best": {
+  "budget": 350,
+  "fleet_rl_routes": 202,
+  "within_budget": true,
+  "fleet_full_model": 199,
+  "fast_value": 96.57515816291567,
+  "full_saved": 117.8,
+  "full_pcu_trips_removed_peak": 2844.3,
+  "full_pcu_km_removed_peak": 25571,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1567,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 14663,
+   "res_moto:car:fuel": 257,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -278,
+   "tour_thai:taxi:street": 242,
+   "tour_thai:taxi:ride": 18,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 36,
+   "tour_thai:moto:rent": 13,
+   "tour_thai:hired": 333,
+   "tour_for:taxi:street": 13706,
+   "tour_for:taxi:ride": 10686,
+   "tour_for:car:rent": 7578,
+   "tour_for:moto:rent": 5528,
+   "tour_for:van": 7685,
+   "tour_for:hired": 18821,
+   "hub:taxi:street": 8208,
+   "hub:taxi:ride": 2792,
+   "hub:van": 181,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2514,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 610,
+   "hub:hired": 2665
+  },
+  "riders_day": 107461,
+  "boardings_day": 143064,
+  "bus_km_day": 37043,
+  "share_of_motorised": 0.06503619744440686,
+  "over_capacity": [
+   [
+    "R3",
+    602,
+    600
+   ],
+   [
+    "R9",
+    601,
+    600
+   ]
+  ],
+  "segments": {
+   "res_car": {
+    "riders_day": 2464,
+    "share_of_motorised": 0.0054
+   },
+   "res_moto": {
+    "riders_day": 16348,
+    "share_of_motorised": 0.0227
+   },
+   "res_none": {
+    "riders_day": 1579,
+    "share_of_motorised": 0.0255
+   },
+   "tour_thai": {
+    "riders_day": 1103,
+    "share_of_motorised": 0.039
+   },
+   "tour_for": {
+    "riders_day": 68055,
+    "share_of_motorised": 0.2731
+   },
+   "hub": {
+    "riders_day": 17912,
+    "share_of_motorised": 0.1304
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 70.3,
+    "boardings_day": 27982,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 33.3,
+    "boardings_day": 5422,
+    "peak_load_pax_h": 223,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 47.4,
+    "boardings_day": 19960,
+    "peak_load_pax_h": 602,
+    "peak_capacity_pax_h": 600,
+    "fleet": 28
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 109.6,
+    "boardings_day": 43050,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 58.7,
+    "boardings_day": 10005,
+    "peak_load_pax_h": 198,
+    "peak_capacity_pax_h": 240,
+    "fleet": 14
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 50.8,
+    "boardings_day": 8624,
+    "peak_load_pax_h": 201,
+    "peak_capacity_pax_h": 240,
+    "fleet": 12
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 19.9,
+    "boardings_day": 1509,
+    "peak_load_pax_h": 85,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 25.7,
+    "boardings_day": 1432,
+    "peak_load_pax_h": 54,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R9",
+    "headway_min": 6,
+    "km_round_trip": 87.3,
+    "boardings_day": 25080,
+    "peak_load_pax_h": 601,
+    "peak_capacity_pax_h": 600,
+    "fleet": 35
+   }
+  ]
+ },
+ "b350_cap_shapepen2_greedy": {
+  "budget": 350,
+  "fleet_rl_routes": 138,
+  "within_budget": true,
+  "fleet_full_model": 136,
+  "fast_value": 47.3931677140328,
+  "full_saved": 43.6,
+  "full_pcu_trips_removed_peak": 1910.8,
+  "full_pcu_km_removed_peak": 9545,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 579,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 10527,
+   "res_moto:car:fuel": 141,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -1,
+   "res_none:taxi:ride": -633,
+   "tour_thai:taxi:street": 155,
+   "tour_thai:taxi:ride": 9,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -2,
+   "tour_thai:moto:rent": 2,
+   "tour_thai:hired": 212,
+   "tour_for:taxi:street": 11051,
+   "tour_for:taxi:ride": 8904,
+   "tour_for:car:rent": 5970,
+   "tour_for:moto:rent": 4550,
+   "tour_for:van": 6785,
+   "tour_for:hired": 15175,
+   "hub:taxi:street": 2631,
+   "hub:taxi:ride": 598,
+   "hub:van": 48,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 263,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 58,
+   "hub:hired": 854
+  },
+  "riders_day": 77510,
+  "boardings_day": 93900,
+  "bus_km_day": 24050,
+  "share_of_motorised": 0.04690962920423201,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1477,
+    "share_of_motorised": 0.0032
+   },
+   "res_moto": {
+    "riders_day": 12095,
+    "share_of_motorised": 0.0168
+   },
+   "res_none": {
+    "riders_day": 1222,
+    "share_of_motorised": 0.0197
+   },
+   "tour_thai": {
+    "riders_day": 837,
+    "share_of_motorised": 0.0296
+   },
+   "tour_for": {
+    "riders_day": 56484,
+    "share_of_motorised": 0.2267
+   },
+   "hub": {
+    "riders_day": 5395,
+    "share_of_motorised": 0.0393
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 70.3,
+    "boardings_day": 25913,
+    "peak_load_pax_h": 579,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 33.3,
+    "boardings_day": 8246,
+    "peak_load_pax_h": 205,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 53.9,
+    "boardings_day": 22548,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 32
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 115.7,
+    "boardings_day": 37194,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 59
+   }
+  ]
+ },
+ "b350_cap_shapepen5_s12_best": {
+  "budget": 350,
+  "fleet_rl_routes": 165,
+  "within_budget": true,
+  "fleet_full_model": 164,
+  "fast_value": 74.62896484964313,
+  "full_saved": 96.9,
+  "full_pcu_trips_removed_peak": 2314.4,
+  "full_pcu_km_removed_peak": 21587,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 760,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 10436,
+   "res_moto:car:fuel": 137,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 0,
+   "res_none:taxi:ride": -663,
+   "tour_thai:taxi:street": 162,
+   "tour_thai:taxi:ride": 11,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 5,
+   "tour_thai:moto:rent": 5,
+   "tour_thai:hired": 223,
+   "tour_for:taxi:street": 11534,
+   "tour_for:taxi:ride": 8889,
+   "tour_for:car:rent": 6034,
+   "tour_for:moto:rent": 4376,
+   "tour_for:van": 6084,
+   "tour_for:hired": 15839,
+   "hub:taxi:street": 7043,
+   "hub:taxi:ride": 2801,
+   "hub:van": 265,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2088,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 560,
+   "hub:hired": 2287
+  },
+  "riders_day": 88510,
+  "boardings_day": 124840,
+  "bus_km_day": 29515,
+  "share_of_motorised": 0.053566911119424264,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1657,
+    "share_of_motorised": 0.0036
+   },
+   "res_moto": {
+    "riders_day": 12000,
+    "share_of_motorised": 0.0166
+   },
+   "res_none": {
+    "riders_day": 1193,
+    "share_of_motorised": 0.0193
+   },
+   "tour_thai": {
+    "riders_day": 867,
+    "share_of_motorised": 0.0306
+   },
+   "tour_for": {
+    "riders_day": 56805,
+    "share_of_motorised": 0.228
+   },
+   "hub": {
+    "riders_day": 15987,
+    "share_of_motorised": 0.1164
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 90.8,
+    "boardings_day": 27491,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 41
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 71.8,
+    "boardings_day": 37667,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 60.5,
+    "boardings_day": 27982,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 32
+   },
+   {
+    "route": "R4",
+    "headway_min": 8,
+    "km_round_trip": 19.5,
+    "boardings_day": 5952,
+    "peak_load_pax_h": 319,
+    "peak_capacity_pax_h": 450,
+    "fleet": 9
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 18.9,
+    "boardings_day": 4096,
+    "peak_load_pax_h": 128,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R6",
+    "headway_min": 8,
+    "km_round_trip": 77.3,
+    "boardings_day": 18901,
+    "peak_load_pax_h": 414,
+    "peak_capacity_pax_h": 450,
+    "fleet": 34
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 18.6,
+    "boardings_day": 2752,
+    "peak_load_pax_h": 73,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   }
+  ]
+ },
+ "b350_cap_shapepen5_s12_greedy": {
+  "budget": 350,
+  "fleet_rl_routes": 153,
+  "within_budget": true,
+  "fleet_full_model": 152,
+  "fast_value": 56.44636812383554,
+  "full_saved": 74.5,
+  "full_pcu_trips_removed_peak": 1915.6,
+  "full_pcu_km_removed_peak": 18794,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 99,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 6818,
+   "res_moto:car:fuel": 50,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -1,
+   "res_none:taxi:ride": -1072,
+   "tour_thai:taxi:street": 90,
+   "tour_thai:taxi:ride": 8,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -31,
+   "tour_thai:moto:rent": 2,
+   "tour_thai:hired": 124,
+   "tour_for:taxi:street": 8553,
+   "tour_for:taxi:ride": 7539,
+   "tour_for:car:rent": 4715,
+   "tour_for:moto:rent": 3889,
+   "tour_for:van": 6216,
+   "tour_for:hired": 11745,
+   "hub:taxi:street": 6569,
+   "hub:taxi:ride": 3023,
+   "hub:van": 327,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1811,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 596,
+   "hub:hired": 2133
+  },
+  "riders_day": 72833,
+  "boardings_day": 90576,
+  "bus_km_day": 28265,
+  "share_of_motorised": 0.044079073975381626,
+  "over_capacity": [
+   [
+    "R2",
+    603,
+    600
+   ]
+  ],
+  "segments": {
+   "res_car": {
+    "riders_day": 996,
+    "share_of_motorised": 0.0022
+   },
+   "res_moto": {
+    "riders_day": 8294,
+    "share_of_motorised": 0.0115
+   },
+   "res_none": {
+    "riders_day": 784,
+    "share_of_motorised": 0.0127
+   },
+   "tour_thai": {
+    "riders_day": 653,
+    "share_of_motorised": 0.0231
+   },
+   "tour_for": {
+    "riders_day": 46706,
+    "share_of_motorised": 0.1874
+   },
+   "hub": {
+    "riders_day": 15401,
+    "share_of_motorised": 0.1122
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 102.8,
+    "boardings_day": 26790,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 46
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 104.5,
+    "boardings_day": 40463,
+    "peak_load_pax_h": 603,
+    "peak_capacity_pax_h": 600,
+    "fleet": 55
+   },
+   {
+    "route": "R3",
+    "headway_min": 8,
+    "km_round_trip": 52.2,
+    "boardings_day": 8543,
+    "peak_load_pax_h": 313,
+    "peak_capacity_pax_h": 450,
+    "fleet": 22
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 43.1,
+    "boardings_day": 2023,
+    "peak_load_pax_h": 85,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   },
+   {
+    "route": "R5",
+    "headway_min": 10,
+    "km_round_trip": 56.4,
+    "boardings_day": 12757,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 360,
+    "fleet": 19
+   }
+  ]
+ },
+ "b150_cap_shape_s2_best": {
+  "budget": 150,
+  "fleet_rl_routes": 148,
+  "within_budget": true,
+  "fleet_full_model": 145,
+  "fast_value": 72.47691147730771,
+  "full_saved": 82.7,
+  "full_pcu_trips_removed_peak": 1903.1,
+  "full_pcu_km_removed_peak": 19917,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 213,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 6956,
+   "res_moto:car:fuel": 43,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -1029,
+   "tour_thai:taxi:street": 91,
+   "tour_thai:taxi:ride": 8,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -26,
+   "tour_thai:moto:rent": 2,
+   "tour_thai:hired": 126,
+   "tour_for:taxi:street": 8349,
+   "tour_for:taxi:ride": 7312,
+   "tour_for:car:rent": 4605,
+   "tour_for:moto:rent": 3793,
+   "tour_for:van": 5795,
+   "tour_for:hired": 11465,
+   "hub:taxi:street": 6473,
+   "hub:taxi:ride": 3434,
+   "hub:van": 561,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1805,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 617,
+   "hub:hired": 2101
+  },
+  "riders_day": 72329,
+  "boardings_day": 83088,
+  "bus_km_day": 28235,
+  "share_of_motorised": 0.04377404942217645,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1110,
+    "share_of_motorised": 0.0024
+   },
+   "res_moto": {
+    "riders_day": 8426,
+    "share_of_motorised": 0.0117
+   },
+   "res_none": {
+    "riders_day": 828,
+    "share_of_motorised": 0.0134
+   },
+   "tour_thai": {
+    "riders_day": 662,
+    "share_of_motorised": 0.0234
+   },
+   "tour_for": {
+    "riders_day": 45369,
+    "share_of_motorised": 0.1821
+   },
+   "hub": {
+    "riders_day": 15934,
+    "share_of_motorised": 0.116
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 48.0,
+    "boardings_day": 1807,
+    "peak_load_pax_h": 49,
+    "peak_capacity_pax_h": 240,
+    "fleet": 8
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 66.2,
+    "boardings_day": 27331,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 35
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 19.3,
+    "boardings_day": 1439,
+    "peak_load_pax_h": 33,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 127.1,
+    "boardings_day": 32165,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 56
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 64.5,
+    "boardings_day": 20343,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 35
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 15.6,
+    "boardings_day": 1,
+    "peak_load_pax_h": 0,
+    "peak_capacity_pax_h": 240,
+    "fleet": 3
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 15.6,
+    "boardings_day": 3,
+    "peak_load_pax_h": 0,
+    "peak_capacity_pax_h": 240,
+    "fleet": 3
+   }
+  ]
+ },
+ "b150_cap_shape_s2_greedy": {
+  "budget": 150,
+  "fleet_rl_routes": 144,
+  "within_budget": true,
+  "fleet_full_model": 142,
+  "fast_value": 24.549076605732807,
+  "full_saved": 55.0,
+  "full_pcu_trips_removed_peak": 1703.5,
+  "full_pcu_km_removed_peak": 13008,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 987,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 8207,
+   "res_moto:car:fuel": 110,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -913,
+   "tour_thai:taxi:street": 96,
+   "tour_thai:taxi:ride": 8,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -13,
+   "tour_thai:moto:rent": 4,
+   "tour_thai:hired": 132,
+   "tour_for:taxi:street": 8425,
+   "tour_for:taxi:ride": 6958,
+   "tour_for:car:rent": 4501,
+   "tour_for:moto:rent": 3509,
+   "tour_for:van": 4930,
+   "tour_for:hired": 11570,
+   "hub:taxi:street": 5475,
+   "hub:taxi:ride": 1074,
+   "hub:van": 50,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 1359,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 283,
+   "hub:hired": 1777
+  },
+  "riders_day": 68162,
+  "boardings_day": 83089,
+  "bus_km_day": 26947,
+  "share_of_motorised": 0.04125214999121225,
+  "over_capacity": [
+   [
+    "R2",
+    602,
+    600
+   ]
+  ],
+  "segments": {
+   "res_car": {
+    "riders_day": 1884,
+    "share_of_motorised": 0.0041
+   },
+   "res_moto": {
+    "riders_day": 9744,
+    "share_of_motorised": 0.0135
+   },
+   "res_none": {
+    "riders_day": 944,
+    "share_of_motorised": 0.0153
+   },
+   "tour_thai": {
+    "riders_day": 687,
+    "share_of_motorised": 0.0243
+   },
+   "tour_for": {
+    "riders_day": 43942,
+    "share_of_motorised": 0.1763
+   },
+   "hub": {
+    "riders_day": 10961,
+    "share_of_motorised": 0.0798
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 56.4,
+    "boardings_day": 7185,
+    "peak_load_pax_h": 238,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 90.7,
+    "boardings_day": 35174,
+    "peak_load_pax_h": 602,
+    "peak_capacity_pax_h": 600,
+    "fleet": 48
+   },
+   {
+    "route": "R3",
+    "headway_min": 8,
+    "km_round_trip": 53.5,
+    "boardings_day": 9567,
+    "peak_load_pax_h": 419,
+    "peak_capacity_pax_h": 450,
+    "fleet": 21
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 78.0,
+    "boardings_day": 10449,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 15
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 27.9,
+    "boardings_day": 6427,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R6",
+    "headway_min": 15,
+    "km_round_trip": 93.0,
+    "boardings_day": 6268,
+    "peak_load_pax_h": 232,
+    "peak_capacity_pax_h": 240,
+    "fleet": 19
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 12.8,
+    "boardings_day": 200,
+    "peak_load_pax_h": 14,
+    "peak_capacity_pax_h": 240,
+    "fleet": 3
+   },
+   {
+    "route": "R8",
+    "headway_min": 15,
+    "km_round_trip": 58.7,
+    "boardings_day": 2194,
+    "peak_load_pax_h": 75,
+    "peak_capacity_pax_h": 240,
+    "fleet": 9
+   },
+   {
+    "route": "R9",
+    "headway_min": 15,
+    "km_round_trip": 17.0,
+    "boardings_day": 5165,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 4
+   },
+   {
+    "route": "R10",
+    "headway_min": 15,
+    "km_round_trip": 38.2,
+    "boardings_day": 460,
+    "peak_load_pax_h": 9,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   }
+  ]
+ },
+ "b200_cap_shape_s2_best": {
+  "budget": 200,
+  "fleet_rl_routes": 200,
+  "within_budget": true,
+  "fleet_full_model": 198,
+  "fast_value": 96.08939713066823,
+  "full_saved": 107.8,
+  "full_pcu_trips_removed_peak": 2342.0,
+  "full_pcu_km_removed_peak": 23641,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1739,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 11298,
+   "res_moto:car:fuel": 183,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 4,
+   "res_none:taxi:ride": -645,
+   "tour_thai:taxi:street": 204,
+   "tour_thai:taxi:ride": 21,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 46,
+   "tour_thai:moto:rent": 18,
+   "tour_thai:hired": 280,
+   "tour_for:taxi:street": 10769,
+   "tour_for:taxi:ride": 8483,
+   "tour_for:car:rent": 6123,
+   "tour_for:moto:rent": 4555,
+   "tour_for:van": 6305,
+   "tour_for:hired": 14788,
+   "hub:taxi:street": 7225,
+   "hub:taxi:ride": 2748,
+   "hub:van": 232,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2272,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 623,
+   "hub:hired": 2345
+  },
+  "riders_day": 89250,
+  "boardings_day": 111734,
+  "bus_km_day": 37743,
+  "share_of_motorised": 0.05401476463008265,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 2636,
+    "share_of_motorised": 0.0058
+   },
+   "res_moto": {
+    "riders_day": 12908,
+    "share_of_motorised": 0.0179
+   },
+   "res_none": {
+    "riders_day": 1215,
+    "share_of_motorised": 0.0196
+   },
+   "tour_thai": {
+    "riders_day": 1030,
+    "share_of_motorised": 0.0364
+   },
+   "tour_for": {
+    "riders_day": 55073,
+    "share_of_motorised": 0.221
+   },
+   "hub": {
+    "riders_day": 16387,
+    "share_of_motorised": 0.1193
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 62.8,
+    "boardings_day": 17406,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 33
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 65.3,
+    "boardings_day": 17312,
+    "peak_load_pax_h": 578,
+    "peak_capacity_pax_h": 600,
+    "fleet": 34
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 79.8,
+    "boardings_day": 18700,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 46
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 117.4,
+    "boardings_day": 38493,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 54
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 120.0,
+    "boardings_day": 7018,
+    "peak_load_pax_h": 162,
+    "peak_capacity_pax_h": 240,
+    "fleet": 21
+   },
+   {
+    "route": "R6",
+    "headway_min": 8,
+    "km_round_trip": 31.9,
+    "boardings_day": 12805,
+    "peak_load_pax_h": 450,
+    "peak_capacity_pax_h": 450,
+    "fleet": 10
+   }
+  ]
+ },
+ "b200_cap_shape_s2_greedy": {
+  "budget": 200,
+  "fleet_rl_routes": 90,
+  "within_budget": true,
+  "fleet_full_model": 89,
+  "fast_value": 11.876029521031114,
+  "full_saved": 19.7,
+  "full_pcu_trips_removed_peak": 1216.2,
+  "full_pcu_km_removed_peak": 5652,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 144,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 5261,
+   "res_moto:car:fuel": 25,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -1196,
+   "tour_thai:taxi:street": 56,
+   "tour_thai:taxi:ride": 5,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -47,
+   "tour_thai:moto:rent": -1,
+   "tour_thai:hired": 77,
+   "tour_for:taxi:street": 7633,
+   "tour_for:taxi:ride": 6578,
+   "tour_for:car:rent": 4017,
+   "tour_for:moto:rent": 3270,
+   "tour_for:van": 5036,
+   "tour_for:hired": 10482,
+   "hub:taxi:street": 902,
+   "hub:taxi:ride": 317,
+   "hub:van": 27,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -106,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 24,
+   "hub:hired": 293
+  },
+  "riders_day": 52428,
+  "boardings_day": 58752,
+  "bus_km_day": 17315,
+  "share_of_motorised": 0.03172981602269998,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1041,
+    "share_of_motorised": 0.0023
+   },
+   "res_moto": {
+    "riders_day": 6712,
+    "share_of_motorised": 0.0093
+   },
+   "res_none": {
+    "riders_day": 661,
+    "share_of_motorised": 0.0107
+   },
+   "tour_thai": {
+    "riders_day": 551,
+    "share_of_motorised": 0.0195
+   },
+   "tour_for": {
+    "riders_day": 41064,
+    "share_of_motorised": 0.1648
+   },
+   "hub": {
+    "riders_day": 2399,
+    "share_of_motorised": 0.0175
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 85.7,
+    "boardings_day": 35777,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 43
+   },
+   {
+    "route": "R2",
+    "headway_min": 15,
+    "km_round_trip": 28.9,
+    "boardings_day": 586,
+    "peak_load_pax_h": 33,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 63.5,
+    "boardings_day": 7750,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 14
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 55.0,
+    "boardings_day": 8117,
+    "peak_load_pax_h": 230,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 94.0,
+    "boardings_day": 6521,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 17
+   }
+  ]
+ },
+ "b250_cap_shape_s2_best": {
+  "budget": 250,
+  "fleet_rl_routes": 248,
+  "within_budget": true,
+  "fleet_full_model": 243,
+  "fast_value": 116.67783588964866,
+  "full_saved": 130.3,
+  "full_pcu_trips_removed_peak": 3151.2,
+  "full_pcu_km_removed_peak": 30588,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 4015,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 17063,
+   "res_moto:car:fuel": 335,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 12,
+   "res_none:taxi:ride": -147,
+   "tour_thai:taxi:street": 291,
+   "tour_thai:taxi:ride": 28,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 77,
+   "tour_thai:moto:rent": 25,
+   "tour_thai:hired": 399,
+   "tour_for:taxi:street": 14221,
+   "tour_for:taxi:ride": 11052,
+   "tour_for:car:rent": 7946,
+   "tour_for:moto:rent": 5868,
+   "tour_for:van": 8423,
+   "tour_for:hired": 19528,
+   "hub:taxi:street": 8655,
+   "hub:taxi:ride": 3529,
+   "hub:van": 327,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2565,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 768,
+   "hub:hired": 2810
+  },
+  "riders_day": 117427,
+  "boardings_day": 151548,
+  "bus_km_day": 48210,
+  "share_of_motorised": 0.07106769485957104,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 4912,
+    "share_of_motorised": 0.0108
+   },
+   "res_moto": {
+    "riders_day": 18825,
+    "share_of_motorised": 0.0261
+   },
+   "res_none": {
+    "riders_day": 1722,
+    "share_of_motorised": 0.0278
+   },
+   "tour_thai": {
+    "riders_day": 1281,
+    "share_of_motorised": 0.0453
+   },
+   "tour_for": {
+    "riders_day": 71088,
+    "share_of_motorised": 0.2853
+   },
+   "hub": {
+    "riders_day": 19598,
+    "share_of_motorised": 0.1427
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 66.1,
+    "boardings_day": 31324,
+    "peak_load_pax_h": 590,
+    "peak_capacity_pax_h": 600,
+    "fleet": 33
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 108.3,
+    "boardings_day": 31821,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 52
+   },
+   {
+    "route": "R3",
+    "headway_min": 6,
+    "km_round_trip": 68.5,
+    "boardings_day": 25278,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 36
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 107.8,
+    "boardings_day": 27019,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 48
+   },
+   {
+    "route": "R5",
+    "headway_min": 15,
+    "km_round_trip": 65.6,
+    "boardings_day": 5224,
+    "peak_load_pax_h": 140,
+    "peak_capacity_pax_h": 240,
+    "fleet": 10
+   },
+   {
+    "route": "R6",
+    "headway_min": 12,
+    "km_round_trip": 17.2,
+    "boardings_day": 876,
+    "peak_load_pax_h": 37,
+    "peak_capacity_pax_h": 300,
+    "fleet": 4
+   },
+   {
+    "route": "R7",
+    "headway_min": 15,
+    "km_round_trip": 27.5,
+    "boardings_day": 321,
+    "peak_load_pax_h": 27,
+    "peak_capacity_pax_h": 240,
+    "fleet": 5
+   },
+   {
+    "route": "R8",
+    "headway_min": 8,
+    "km_round_trip": 113.5,
+    "boardings_day": 21056,
+    "peak_load_pax_h": 450,
+    "peak_capacity_pax_h": 450,
+    "fleet": 40
+   },
+   {
+    "route": "R9",
+    "headway_min": 15,
+    "km_round_trip": 64.1,
+    "boardings_day": 8628,
+    "peak_load_pax_h": 240,
+    "peak_capacity_pax_h": 240,
+    "fleet": 15
+   }
+  ]
+ },
+ "b250_cap_shape_s2_greedy": {
+  "budget": 250,
+  "fleet_rl_routes": 241,
+  "within_budget": true,
+  "fleet_full_model": 235,
+  "fast_value": 54.54386219117506,
+  "full_saved": 66.7,
+  "full_pcu_trips_removed_peak": 2677.4,
+  "full_pcu_km_removed_peak": 15581,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 2574,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 16770,
+   "res_moto:car:fuel": 331,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 2,
+   "res_none:taxi:ride": -126,
+   "tour_thai:taxi:street": 289,
+   "tour_thai:taxi:ride": 20,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 67,
+   "tour_thai:moto:rent": 13,
+   "tour_thai:hired": 396,
+   "tour_for:taxi:street": 14272,
+   "tour_for:taxi:ride": 11282,
+   "tour_for:car:rent": 8222,
+   "tour_for:moto:rent": 6081,
+   "tour_for:van": 8105,
+   "tour_for:hired": 19599,
+   "hub:taxi:street": 4326,
+   "hub:taxi:ride": 788,
+   "hub:van": 58,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 826,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 99,
+   "hub:hired": 1405
+  },
+  "riders_day": 105032,
+  "boardings_day": 139108,
+  "bus_km_day": 40953,
+  "share_of_motorised": 0.06356614855604303,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 3471,
+    "share_of_motorised": 0.0076
+   },
+   "res_moto": {
+    "riders_day": 18528,
+    "share_of_motorised": 0.0257
+   },
+   "res_none": {
+    "riders_day": 1732,
+    "share_of_motorised": 0.028
+   },
+   "tour_thai": {
+    "riders_day": 1246,
+    "share_of_motorised": 0.044
+   },
+   "tour_for": {
+    "riders_day": 71610,
+    "share_of_motorised": 0.2874
+   },
+   "hub": {
+    "riders_day": 8446,
+    "share_of_motorised": 0.0615
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 89.1,
+    "boardings_day": 37654,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 46
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 93.2,
+    "boardings_day": 21931,
+    "peak_load_pax_h": 422,
+    "peak_capacity_pax_h": 600,
+    "fleet": 51
+   },
+   {
+    "route": "R3",
+    "headway_min": 12,
+    "km_round_trip": 92.0,
+    "boardings_day": 9220,
+    "peak_load_pax_h": 300,
+    "peak_capacity_pax_h": 300,
+    "fleet": 22
+   },
+   {
+    "route": "R4",
+    "headway_min": 6,
+    "km_round_trip": 52.7,
+    "boardings_day": 16723,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 31
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 61.6,
+    "boardings_day": 19033,
+    "peak_load_pax_h": 556,
+    "peak_capacity_pax_h": 600,
+    "fleet": 39
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 88.4,
+    "boardings_day": 34548,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 46
+   }
+  ]
+ },
+ "b300_cap_shape_s2_best": {
+  "budget": 300,
+  "fleet_rl_routes": 46,
+  "within_budget": true,
+  "fleet_full_model": 46,
+  "fast_value": 8.332232444419787,
+  "full_saved": 10.6,
+  "full_pcu_trips_removed_peak": 490.4,
+  "full_pcu_km_removed_peak": 1730,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 1,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 4001,
+   "res_moto:car:fuel": 8,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -1285,
+   "tour_thai:taxi:street": -35,
+   "tour_thai:taxi:ride": -2,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -58,
+   "tour_thai:moto:rent": -5,
+   "tour_thai:hired": -48,
+   "tour_for:taxi:street": 3583,
+   "tour_for:taxi:ride": 3135,
+   "tour_for:car:rent": 1551,
+   "tour_for:moto:rent": 1331,
+   "tour_for:van": 1838,
+   "tour_for:hired": 4920,
+   "hub:taxi:street": 228,
+   "hub:taxi:ride": 35,
+   "hub:van": 4,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -294,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -34,
+   "hub:hired": 74
+  },
+  "riders_day": 28580,
+  "boardings_day": 36900,
+  "bus_km_day": 8092,
+  "share_of_motorised": 0.017296828830563164,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 898,
+    "share_of_motorised": 0.002
+   },
+   "res_moto": {
+    "riders_day": 5437,
+    "share_of_motorised": 0.0075
+   },
+   "res_none": {
+    "riders_day": 570,
+    "share_of_motorised": 0.0092
+   },
+   "tour_thai": {
+    "riders_day": 313,
+    "share_of_motorised": 0.0111
+   },
+   "tour_for": {
+    "riders_day": 20406,
+    "share_of_motorised": 0.0819
+   },
+   "hub": {
+    "riders_day": 956,
+    "share_of_motorised": 0.007
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 10,
+    "km_round_trip": 36.9,
+    "boardings_day": 9701,
+    "peak_load_pax_h": 360,
+    "peak_capacity_pax_h": 360,
+    "fleet": 12
+   },
+   {
+    "route": "R2",
+    "headway_min": 12,
+    "km_round_trip": 32.5,
+    "boardings_day": 12851,
+    "peak_load_pax_h": 300,
+    "peak_capacity_pax_h": 300,
+    "fleet": 10
+   },
+   {
+    "route": "R3",
+    "headway_min": 12,
+    "km_round_trip": 93.5,
+    "boardings_day": 14347,
+    "peak_load_pax_h": 300,
+    "peak_capacity_pax_h": 300,
+    "fleet": 24
+   }
+  ]
+ },
+ "b300_cap_shape_s2_greedy": {
+  "budget": 300,
+  "fleet_rl_routes": 31,
+  "within_budget": true,
+  "fleet_full_model": 31,
+  "fast_value": 0.7258788084957359,
+  "full_saved": 1.4,
+  "full_pcu_trips_removed_peak": 466.8,
+  "full_pcu_km_removed_peak": 1059,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": -513,
+   "res_car:moto:fuel": 0,
+   "res_moto:moto:fuel": 1830,
+   "res_moto:car:fuel": -62,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": -2,
+   "res_none:taxi:ride": -1563,
+   "tour_thai:taxi:street": -49,
+   "tour_thai:taxi:ride": -4,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -77,
+   "tour_thai:moto:rent": -10,
+   "tour_thai:hired": -67,
+   "tour_for:taxi:street": 3180,
+   "tour_for:taxi:ride": 3445,
+   "tour_for:car:rent": 1718,
+   "tour_for:moto:rent": 1700,
+   "tour_for:van": 2852,
+   "tour_for:hired": 4367,
+   "hub:taxi:street": 153,
+   "hub:taxi:ride": 39,
+   "hub:van": 5,
+   "hub:car:fuel": 0,
+   "hub:car:rent": -344,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": -38,
+   "hub:hired": 50
+  },
+  "riders_day": 26240,
+  "boardings_day": 27860,
+  "bus_km_day": 5954,
+  "share_of_motorised": 0.01588064340496772,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 383,
+    "share_of_motorised": 0.0008
+   },
+   "res_moto": {
+    "riders_day": 3195,
+    "share_of_motorised": 0.0044
+   },
+   "res_none": {
+    "riders_day": 290,
+    "share_of_motorised": 0.0047
+   },
+   "tour_thai": {
+    "riders_day": 253,
+    "share_of_motorised": 0.009
+   },
+   "tour_for": {
+    "riders_day": 21311,
+    "share_of_motorised": 0.0855
+   },
+   "hub": {
+    "riders_day": 806,
+    "share_of_motorised": 0.0059
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 40.6,
+    "boardings_day": 21832,
+    "peak_load_pax_h": 590,
+    "peak_capacity_pax_h": 600,
+    "fleet": 20
+   },
+   {
+    "route": "R2",
+    "headway_min": 12,
+    "km_round_trip": 44.1,
+    "boardings_day": 6028,
+    "peak_load_pax_h": 266,
+    "peak_capacity_pax_h": 300,
+    "fleet": 11
+   }
+  ]
+ },
+ "b300_cap_shape_s4_best": {
+  "budget": 300,
+  "fleet_rl_routes": 298,
+  "within_budget": true,
+  "fleet_full_model": 292,
+  "fast_value": 107.5478189819383,
+  "full_saved": 149.4,
+  "full_pcu_trips_removed_peak": 3428.1,
+  "full_pcu_km_removed_peak": 33536,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 3060,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 19226,
+   "res_moto:car:fuel": 376,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 6,
+   "res_none:taxi:ride": 39,
+   "tour_thai:taxi:street": 307,
+   "tour_thai:taxi:ride": 27,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": 77,
+   "tour_thai:moto:rent": 21,
+   "tour_thai:hired": 422,
+   "tour_for:taxi:street": 15080,
+   "tour_for:taxi:ride": 12115,
+   "tour_for:car:rent": 8601,
+   "tour_for:moto:rent": 6445,
+   "tour_for:van": 8560,
+   "tour_for:hired": 20709,
+   "hub:taxi:street": 10484,
+   "hub:taxi:ride": 4034,
+   "hub:van": 398,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 3294,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 905,
+   "hub:hired": 3403
+  },
+  "riders_day": 127222,
+  "boardings_day": 176113,
+  "bus_km_day": 53931,
+  "share_of_motorised": 0.07699570180132634,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 3957,
+    "share_of_motorised": 0.0087
+   },
+   "res_moto": {
+    "riders_day": 21029,
+    "share_of_motorised": 0.0292
+   },
+   "res_none": {
+    "riders_day": 1900,
+    "share_of_motorised": 0.0307
+   },
+   "tour_thai": {
+    "riders_day": 1315,
+    "share_of_motorised": 0.0465
+   },
+   "tour_for": {
+    "riders_day": 75558,
+    "share_of_motorised": 0.3032
+   },
+   "hub": {
+    "riders_day": 23462,
+    "share_of_motorised": 0.1709
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 15,
+    "km_round_trip": 74.3,
+    "boardings_day": 886,
+    "peak_load_pax_h": 21,
+    "peak_capacity_pax_h": 240,
+    "fleet": 12
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 118.2,
+    "boardings_day": 45702,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 60
+   },
+   {
+    "route": "R3",
+    "headway_min": 15,
+    "km_round_trip": 28.3,
+    "boardings_day": 1647,
+    "peak_load_pax_h": 38,
+    "peak_capacity_pax_h": 240,
+    "fleet": 7
+   },
+   {
+    "route": "R4",
+    "headway_min": 15,
+    "km_round_trip": 20.0,
+    "boardings_day": 4072,
+    "peak_load_pax_h": 144,
+    "peak_capacity_pax_h": 240,
+    "fleet": 6
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 96.9,
+    "boardings_day": 26706,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 43
+   },
+   {
+    "route": "R6",
+    "headway_min": 6,
+    "km_round_trip": 80.2,
+    "boardings_day": 20981,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R7",
+    "headway_min": 6,
+    "km_round_trip": 65.0,
+    "boardings_day": 15023,
+    "peak_load_pax_h": 471,
+    "peak_capacity_pax_h": 600,
+    "fleet": 37
+   },
+   {
+    "route": "R8",
+    "headway_min": 6,
+    "km_round_trip": 56.7,
+    "boardings_day": 25546,
+    "peak_load_pax_h": 539,
+    "peak_capacity_pax_h": 600,
+    "fleet": 32
+   },
+   {
+    "route": "R9",
+    "headway_min": 6,
+    "km_round_trip": 66.4,
+    "boardings_day": 23772,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 39
+   },
+   {
+    "route": "R10",
+    "headway_min": 12,
+    "km_round_trip": 70.6,
+    "boardings_day": 11776,
+    "peak_load_pax_h": 300,
+    "peak_capacity_pax_h": 300,
+    "fleet": 19
+   }
+  ]
+ },
+ "b300_cap_shape_s4_greedy": {
+  "budget": 300,
+  "fleet_rl_routes": 157,
+  "within_budget": true,
+  "fleet_full_model": 154,
+  "fast_value": 66.89673585432264,
+  "full_saved": 93.5,
+  "full_pcu_trips_removed_peak": 2158.5,
+  "full_pcu_km_removed_peak": 21627,
+  "riders_gained_by_mode_day": {
+   "res_car:car:fuel": 544,
+   "res_car:moto:fuel": 1,
+   "res_moto:moto:fuel": 9752,
+   "res_moto:car:fuel": 131,
+   "res_none:moto:fuel": 0,
+   "res_none:car:fuel": 1,
+   "res_none:taxi:ride": -664,
+   "tour_thai:taxi:street": 139,
+   "tour_thai:taxi:ride": 10,
+   "tour_thai:car:fuel": 0,
+   "tour_thai:car:rent": -6,
+   "tour_thai:moto:rent": 4,
+   "tour_thai:hired": 190,
+   "tour_for:taxi:street": 10429,
+   "tour_for:taxi:ride": 8096,
+   "tour_for:car:rent": 5514,
+   "tour_for:moto:rent": 4014,
+   "tour_for:van": 5724,
+   "tour_for:hired": 14321,
+   "hub:taxi:street": 6574,
+   "hub:taxi:ride": 3172,
+   "hub:van": 397,
+   "hub:car:fuel": 1,
+   "hub:car:rent": 2093,
+   "hub:moto:fuel": 0,
+   "hub:moto:rent": 610,
+   "hub:hired": 2134
+  },
+  "riders_day": 82811,
+  "boardings_day": 102020,
+  "bus_km_day": 29400,
+  "share_of_motorised": 0.05011783387990784,
+  "over_capacity": [],
+  "segments": {
+   "res_car": {
+    "riders_day": 1441,
+    "share_of_motorised": 0.0032
+   },
+   "res_moto": {
+    "riders_day": 11310,
+    "share_of_motorised": 0.0157
+   },
+   "res_none": {
+    "riders_day": 1193,
+    "share_of_motorised": 0.0193
+   },
+   "tour_thai": {
+    "riders_day": 799,
+    "share_of_motorised": 0.0282
+   },
+   "tour_for": {
+    "riders_day": 52147,
+    "share_of_motorised": 0.2093
+   },
+   "hub": {
+    "riders_day": 15923,
+    "share_of_motorised": 0.116
+   }
+  },
+  "routes": [
+   {
+    "route": "R1",
+    "headway_min": 6,
+    "km_round_trip": 95.6,
+    "boardings_day": 42949,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 48
+   },
+   {
+    "route": "R2",
+    "headway_min": 6,
+    "km_round_trip": 124.6,
+    "boardings_day": 20967,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 54
+   },
+   {
+    "route": "R3",
+    "headway_min": 10,
+    "km_round_trip": 36.1,
+    "boardings_day": 13155,
+    "peak_load_pax_h": 330,
+    "peak_capacity_pax_h": 360,
+    "fleet": 13
+   },
+   {
+    "route": "R4",
+    "headway_min": 12,
+    "km_round_trip": 33.0,
+    "boardings_day": 8298,
+    "peak_load_pax_h": 247,
+    "peak_capacity_pax_h": 300,
+    "fleet": 9
+   },
+   {
+    "route": "R5",
+    "headway_min": 6,
+    "km_round_trip": 51.1,
+    "boardings_day": 16651,
+    "peak_load_pax_h": 600,
+    "peak_capacity_pax_h": 600,
+    "fleet": 30
+   }
+  ]
+ }
+}

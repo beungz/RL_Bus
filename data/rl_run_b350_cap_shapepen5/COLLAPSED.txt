@@ -1,0 +1,2 @@
+rl_run_b350_cap_shapepen5: COLLAPSED (1248 episodes, last 200: 17% of budget, 5.5 routes)
+Detected 2026-11-30 05:32 by tools/collapse_watch.py; stopped at episode 1232 (log.csv). Replacement: rl_run_b350_cap_shapepen5_s12 (budget 350, --shape=penalty --penalty=5, seed 12).

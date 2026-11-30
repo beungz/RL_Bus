@@ -1,0 +1,78 @@
+{
+ "bonus_ev": 100.45,
+ "bonus_lrt": 267.04,
+ "cases": {
+  "case1_existing": {
+   "total": 9631,
+   "res_car": 896,
+   "res_moto": 1427,
+   "res_none": 1856,
+   "tour_thai": 460,
+   "tour_for": 4049,
+   "hub": 942
+  },
+  "case2_existing_lrt": {
+   "total": 85282,
+   "res_car": 5907,
+   "res_moto": 46731,
+   "res_none": 1880,
+   "tour_thai": 857,
+   "tour_for": 22057,
+   "hub": 7851
+  },
+  "case3_otp_lrt_30": {
+   "total": 133231,
+   "res_car": 1599,
+   "res_moto": 17640,
+   "res_none": 2063,
+   "tour_thai": 1648,
+   "tour_for": 92350,
+   "hub": 17930
+  },
+  "case4_otp_lrt_0": {
+   "total": 565904,
+   "res_car": 82505,
+   "res_moto": 346084,
+   "res_none": 2614,
+   "tour_thai": 2871,
+   "tour_for": 109304,
+   "hub": 22526
+  },
+  "otp_lrt_15": {
+   "total": 217215,
+   "res_car": 13508,
+   "res_moto": 77418,
+   "res_none": 2219,
+   "tour_thai": 2233,
+   "tour_for": 101253,
+   "hub": 20584
+  },
+  "otp_nolrt_30": {
+   "total": 103259,
+   "res_car": 1253,
+   "res_moto": 1055,
+   "res_none": 2055,
+   "tour_thai": 1426,
+   "tour_for": 83957,
+   "hub": 13512
+  },
+  "otp_nolrt_0": {
+   "total": 465020,
+   "res_car": 41449,
+   "res_moto": 299617,
+   "res_none": 2346,
+   "tour_thai": 2418,
+   "tour_for": 101563,
+   "hub": 17627
+  },
+  "otp_nolrt_15": {
+   "total": 147811,
+   "res_car": 7905,
+   "res_moto": 27815,
+   "res_none": 2204,
+   "tour_thai": 1880,
+   "tour_for": 92450,
+   "hub": 15557
+  }
+ }
+}

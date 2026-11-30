@@ -1,0 +1,116 @@
+{
+ "route": "LRT",
+ "name": "Phuket mass transit, phase 1: Airport - Chalong (LRT / tram)",
+ "source": "MRTA Phuket light rail phase 1: 41.7 km, 21 stations, Airport - Hwy 4031 - Hwy 402 - Phuket Town - Thepsrisin Rd - Hwy 4021 - Chalong intersection (Bangkok Post 2020, 'Tram route modified to lessen impact on traffic'; station names and order from Wikipedia 'Phuket Island light rail transit'). Ridership forecast up to 70,000 a day (MRTA via Wikipedia). OTP FY2566 Phuket volume Table 5.2-1: in the existing plan (case 2), opening 2573.",
+ "note": "Station coordinates are approximate (placed at the named locality on the alignment; MRTA does not publish them in the sources used). Capacity 230 passengers per 30 m tram, 24 trams, fare 18 + 2.5 baht/km: OTP regional-city master plan (KMUTT / KKU / SUT for OTP), Final Report part 1, Table 2.2.4-2, citing the OTP 2557 Phuket LRT study (60 km, 20 stations, 23,500 M baht); OTP's 2567 Phuket volume also plans 24 Auto-tram units (2576-2580). Headway and speed are assumptions: 10 min (18 trams in service on phase 1), 35 km/h running speed + 25 s dwell. Runs on its own right of way: no PCU on the road links; lane take-up on Hwy 402 is not modelled.",
+ "headway_min": 10,
+ "speed_kmh": 35.0,
+ "cap": 230,
+ "stations": [
+  [
+   "S01 Phuket International Airport",
+   8.1086,
+   98.3066
+  ],
+  [
+   "S02 Thalang",
+   8.03,
+   98.336
+  ],
+  [
+   "S03 Heroines Monument",
+   7.981,
+   98.3639
+  ],
+  [
+   "S04 Koh Kaew",
+   7.956,
+   98.38
+  ],
+  [
+   "S05 Monument",
+   7.942,
+   98.384
+  ],
+  [
+   "S06 Tawe",
+   7.926,
+   98.386
+  ],
+  [
+   "S07 Phuket Bus Terminal 2",
+   7.9175,
+   98.387
+  ],
+  [
+   "S08 Phuket Rajabhat University",
+   7.911,
+   98.388
+  ],
+  [
+   "S09 Tung Ka",
+   7.898,
+   98.389
+  ],
+  [
+   "S10 Old Town (Meung Kao)",
+   7.888,
+   98.388
+  ],
+  [
+   "S11 Clock Tower",
+   7.884,
+   98.391
+  ],
+  [
+   "S12 Bang Neow",
+   7.877,
+   98.392
+  ],
+  [
+   "S13 Phuket Public Library",
+   7.8728,
+   98.3937
+  ],
+  [
+   "S14 Saphan Hin",
+   7.866,
+   98.396
+  ],
+  [
+   "S15 Sakdidet",
+   7.864,
+   98.387
+  ],
+  [
+   "S16 Dao Rung",
+   7.862,
+   98.38
+  ],
+  [
+   "S17 Wichit",
+   7.861,
+   98.373
+  ],
+  [
+   "S18 Chaofa (East)",
+   7.858,
+   98.365
+  ],
+  [
+   "S19 Palai",
+   7.852,
+   98.356
+  ],
+  [
+   "S20 Ban Kok Tanod",
+   7.847,
+   98.347
+  ],
+  [
+   "S21 Chalong intersection",
+   7.8434,
+   98.3388
+  ]
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "otp": {
+  "route_km_reproduced_share": 0.9976,
+  "design_full": {
+   "delay_saved_pcu_h": 231.6,
+   "pcu_trips_removed_peak": 5319.4,
+   "pcu_km_removed_peak": 49723,
+   "riders_day": 217215,
+   "fleet": 141,
+   "bus_km_day": 25260,
+   "over_capacity": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "8",
+    "10"
+   ]
+  },
+  "traced_full": {
+   "delay_saved_pcu_h": 230.4,
+   "pcu_trips_removed_peak": 5339.5,
+   "pcu_km_removed_peak": 49635,
+   "riders_day": 217841,
+   "fleet": 153,
+   "bus_km_day": 26709,
+   "over_capacity": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "8",
+    "10"
+   ]
+  },
+  "traced_fast": {
+   "delay_saved_pcu_h": 236.7,
+   "pcu_trips_removed_peak": 5496.1,
+   "pcu_km_removed_peak": 46282.8,
+   "riders_day": 237516.9,
+   "fleet": 153
+  }
+ },
+ "mahidol": {
+  "route_km_reproduced_share": 1.0,
+  "design_full": {
+   "delay_saved_pcu_h": 21.3,
+   "pcu_trips_removed_peak": 350.6,
+   "pcu_km_removed_peak": 2558,
+   "riders_day": 22901,
+   "fleet": 82,
+   "bus_km_day": 14948,
+   "over_capacity": [
+    "M3",
+    "1811",
+    "1812",
+    "1814",
+    "8357",
+    "8359",
+    "8411"
+   ]
+  },
+  "traced_full": {
+   "delay_saved_pcu_h": 21.3,
+   "pcu_trips_removed_peak": 350.6,
+   "pcu_km_removed_peak": 2558,
+   "riders_day": 22901,
+   "fleet": 82,
+   "bus_km_day": 14948,
+   "over_capacity": [
+    "M3",
+    "1811",
+    "1812",
+    "1814",
+    "8357",
+    "8359",
+    "8411"
+   ]
+  }
+ },
+ "existing": {
+  "delay_pcu_h_peak": 1016.3,
+  "riders_day": 9631,
+  "fleet": 73
+ }
+}
